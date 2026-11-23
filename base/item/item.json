@@ -128,6 +128,17 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 80,
+  "name": "地獄の蒼炎",
+  "type": "eventItem",
+  "detail": "【交換アイテム】\n地獄の試練を乗り越えた証。\n天使のバザールで貴重な品物と交換できる。",
+  "icon": "https://static.atlasacademy.io/JP/Items/80.png",
+  "background": "gold",
+  "priority": 8,
+  "dropPriority": 2008,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 17,
   "name": "無記名霊基",
   "type": "anonymous",
@@ -137,8 +148,8 @@
   }],
   "icon": "https://static.atlasacademy.io/JP/Items/17.png",
   "background": "gold",
-  "priority": 8,
-  "dropPriority": 9008,
+  "priority": 9,
+  "dropPriority": 9009,
   "startedAt": 1441033200,
   "endedAt": 1911308400
 }, {
@@ -148,8 +159,8 @@
   "detail": "【霊基召喚アイテム】\n召喚を補助する道具。\n時代を超えて輝く道しるべ。",
   "icon": "https://static.atlasacademy.io/JP/Items/4001.png",
   "background": "gold",
-  "priority": 9,
-  "dropPriority": 9009,
+  "priority": 10,
+  "dropPriority": 9010,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -163,8 +174,8 @@
   "icon": "https://static.atlasacademy.io/JP/Items/103.png",
   "background": "bronze",
   "value": 1,
-  "priority": 10,
-  "dropPriority": 9010,
+  "priority": 11,
+  "dropPriority": 9011,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -175,8 +186,8 @@
   "icon": "https://static.atlasacademy.io/JP/Items/102.png",
   "background": "bronze",
   "value": 10,
-  "priority": 11,
-  "dropPriority": 9011,
+  "priority": 12,
+  "dropPriority": 9012,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -187,8 +198,8 @@
   "icon": "https://static.atlasacademy.io/JP/Items/104.png",
   "background": "silver",
   "value": 40,
-  "priority": 12,
-  "dropPriority": 9012,
+  "priority": 13,
+  "dropPriority": 9013,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -199,8 +210,8 @@
   "icon": "https://static.atlasacademy.io/JP/Items/101.png",
   "background": "silver",
   "value": 500,
-  "priority": 13,
-  "dropPriority": 9013,
+  "priority": 14,
+  "dropPriority": 9014,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -211,8 +222,8 @@
   "icon": "https://static.atlasacademy.io/JP/Items/100.png",
   "background": "gold",
   "value": 1000,
-  "priority": 14,
-  "dropPriority": 9014,
+  "priority": 15,
+  "dropPriority": 9015,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -222,10 +233,13 @@
   "detail": "【クエスト実行アイテム】\nストーム・ボーダー用のエネルギータンク。\n白紙化地球の探索には欠かせない。",
   "icon": "https://static.atlasacademy.io/JP/Items/49.png",
   "background": "silver",
-  "priority": 15,
-  "dropPriority": 9005,
+  "priority": 16,
+  "dropPriority": 9006,
   "startedAt": 946652400,
-  "endedAt": 1910876400
+  "endedAt": 1910876400,
+  "script": {
+    "maxNum": 9
+  }
 }, {
   "id": 1,
   "name": "QP",
@@ -233,8 +247,8 @@
   "detail": "【強化資源】\n量子の欠片。\n多くの可能性を許容する霊子のゆらぎ。\n燃料として、さまざまな魔術に使われる。",
   "icon": "https://static.atlasacademy.io/JP/Items/5.png",
   "background": "zero",
-  "priority": 16,
-  "dropPriority": 516,
+  "priority": 17,
+  "dropPriority": 517,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -244,8 +258,8 @@
   "detail": "友情の証",
   "icon": "https://static.atlasacademy.io/JP/Items/12.png",
   "background": "zero",
-  "priority": 17,
-  "dropPriority": 9017,
+  "priority": 18,
+  "dropPriority": 9018,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -255,8 +269,8 @@
   "detail": "【強化資源】\n量子の欠片。\n多くの可能性を許容する霊子のゆらぎ。\n燃料として、さまざまな魔術に使われる。",
   "icon": "https://static.atlasacademy.io/JP/Items/5.png",
   "background": "questClearQPReward",
-  "priority": 18,
-  "dropPriority": 9018,
+  "priority": 19,
+  "dropPriority": 9019,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -884,6 +898,90 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 10610001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106100.png",
+  "background": "silver",
+  "value": 106100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 10620001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106200.png",
+  "background": "silver",
+  "value": 106200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 10630001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106300.png",
+  "background": "silver",
+  "value": 106300,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 10640001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106400.png",
+  "background": "silver",
+  "value": 106400,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 10650001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106500.png",
+  "background": "silver",
+  "value": 106500,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 10660001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106600.png",
+  "background": "silver",
+  "value": 106600,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 10670001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/106700.png",
+  "background": "silver",
+  "value": 106700,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 20010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -1472,6 +1570,42 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 20540001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/205400.png",
+  "background": "silver",
+  "value": 205400,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 20550001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/205500.png",
+  "background": "silver",
+  "value": 205500,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 20560001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/205600.png",
+  "background": "silver",
+  "value": 205600,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 30010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -2048,6 +2182,102 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 30570001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/305700.png",
+  "background": "silver",
+  "value": 305700,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30580001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/305800.png",
+  "background": "silver",
+  "value": 305800,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30590001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/305900.png",
+  "background": "silver",
+  "value": 305900,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30600001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/306000.png",
+  "background": "silver",
+  "value": 306000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30610001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/306100.png",
+  "background": "silver",
+  "value": 306100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30620001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/306200.png",
+  "background": "silver",
+  "value": 306200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30630001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/306300.png",
+  "background": "silver",
+  "value": 306300,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 30640001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/306400.png",
+  "background": "silver",
+  "value": 306400,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 40010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -2595,6 +2825,78 @@
   "icon": "https://static.atlasacademy.io/JP/Coins/405500.png",
   "background": "silver",
   "value": 405500,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 40560001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/405600.png",
+  "background": "silver",
+  "value": 405600,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 40570001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/405700.png",
+  "background": "silver",
+  "value": 405700,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 40580001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/405800.png",
+  "background": "silver",
+  "value": 405800,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 40590001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/405900.png",
+  "background": "silver",
+  "value": 405900,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 40600001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/406000.png",
+  "background": "silver",
+  "value": 406000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 40610001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/406100.png",
+  "background": "silver",
+  "value": 406100,
   "priority": 57,
   "dropPriority": 1003,
   "startedAt": 946652400,
@@ -3188,6 +3490,54 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 50560001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/505600.png",
+  "background": "silver",
+  "value": 505600,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 50580001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/505800.png",
+  "background": "silver",
+  "value": 505800,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 50590001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/505900.png",
+  "background": "silver",
+  "value": 505900,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 50600001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/506000.png",
+  "background": "silver",
+  "value": 506000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 60010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -3728,6 +4078,42 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 60510001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/605100.png",
+  "background": "silver",
+  "value": 605100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 60520001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/605200.png",
+  "background": "silver",
+  "value": 605200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 60530001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/605300.png",
+  "background": "silver",
+  "value": 605300,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 70010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -4256,6 +4642,66 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 70510001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/705100.png",
+  "background": "silver",
+  "value": 705100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 70520001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/705200.png",
+  "background": "silver",
+  "value": 705200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 70530001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/705300.png",
+  "background": "silver",
+  "value": 705300,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 70540001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/705400.png",
+  "background": "silver",
+  "value": 705400,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 70550001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/705500.png",
+  "background": "silver",
+  "value": 705500,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 80010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -4472,6 +4918,18 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 90190001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/901900.png",
+  "background": "silver",
+  "value": 901900,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 100010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -4671,6 +5129,42 @@
   "icon": "https://static.atlasacademy.io/JP/Coins/1001800.png",
   "background": "silver",
   "value": 1001800,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 100190001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1001900.png",
+  "background": "silver",
+  "value": 1001900,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 100200001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1002000.png",
+  "background": "silver",
+  "value": 1002000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 100220001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1002200.png",
+  "background": "silver",
+  "value": 1002200,
   "priority": 57,
   "dropPriority": 1003,
   "startedAt": 946652400,
@@ -4892,6 +5386,54 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 110200001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1102000.png",
+  "background": "silver",
+  "value": 1102000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 110210001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1102100.png",
+  "background": "silver",
+  "value": 1102100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 110220001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1102200.png",
+  "background": "silver",
+  "value": 1102200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 110230001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/1102300.png",
+  "background": "silver",
+  "value": 1102300,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 230010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -5007,6 +5549,30 @@
   "icon": "https://static.atlasacademy.io/JP/Coins/2301000.png",
   "background": "silver",
   "value": 2301000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 230110001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2301100.png",
+  "background": "silver",
+  "value": 2301100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 230120001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2301200.png",
+  "background": "silver",
+  "value": 2301200,
   "priority": 57,
   "dropPriority": 1003,
   "startedAt": 946652400,
@@ -5192,6 +5758,18 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 250170001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2501700.png",
+  "background": "silver",
+  "value": 2501700,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 280010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -5300,6 +5878,66 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 280100001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2801000.png",
+  "background": "silver",
+  "value": 2801000,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 280110001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2801100.png",
+  "background": "silver",
+  "value": 2801100,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 280120001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2801200.png",
+  "background": "silver",
+  "value": 2801200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 280130001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2801300.png",
+  "background": "silver",
+  "value": 2801300,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 280140001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/2801400.png",
+  "background": "silver",
+  "value": 2801400,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 330010001,
   "name": "サーヴァントコイン",
   "type": "svtCoin",
@@ -5319,6 +5957,18 @@
   "icon": "https://static.atlasacademy.io/JP/Coins/3300200.png",
   "background": "silver",
   "value": 3300200,
+  "priority": 57,
+  "dropPriority": 1003,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 400010001,
+  "name": "サーヴァントコイン",
+  "type": "svtCoin",
+  "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+  "icon": "https://static.atlasacademy.io/JP/Coins/4000100.png",
+  "background": "silver",
+  "value": 4000100,
   "priority": 57,
   "dropPriority": 1003,
   "startedAt": 946652400,
@@ -9317,6 +9967,1358 @@
     "requireNum": 1
   }]
 }, {
+  "id": 10089,
+  "name": "1月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1746025199,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 20801,
+      "objectId": 6509,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25644,
+      "objectId": 6553,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25529,
+      "objectId": 6543,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25666,
+      "objectId": 6555,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20201,
+      "objectId": 6516,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10090,
+  "name": "2月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1748703599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25576,
+      "objectId": 6547,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25362,
+      "objectId": 6532,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25299,
+      "objectId": 6526,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25633,
+      "objectId": 6552,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25599,
+      "objectId": 6549,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10091,
+  "name": "3月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1751295599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21301,
+      "objectId": 6501,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25688,
+      "objectId": 6557,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20701,
+      "objectId": 6515,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25622,
+      "objectId": 6551,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25384,
+      "objectId": 6534,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10092,
+  "name": "4月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1753973999,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25418,
+      "objectId": 6536,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 21101,
+      "objectId": 6511,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25279,
+      "objectId": 6524,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25309,
+      "objectId": 6527,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25655,
+      "objectId": 6554,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10093,
+  "name": "5月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1756652399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25677,
+      "objectId": 6556,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25551,
+      "objectId": 6545,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20601,
+      "objectId": 6508,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 20401,
+      "objectId": 6505,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20301,
+      "objectId": 6512,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10094,
+  "name": "6月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1759244399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25709,
+      "objectId": 6559,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25407,
+      "objectId": 6537,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 21001,
+      "objectId": 6510,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25340,
+      "objectId": 6530,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20201,
+      "objectId": 6516,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10095,
+  "name": "7月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1761922799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25644,
+      "objectId": 6553,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25507,
+      "objectId": 6541,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20501,
+      "objectId": 6502,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25373,
+      "objectId": 6533,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20101,
+      "objectId": 6503,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10096,
+  "name": "8月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1764514799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25473,
+      "objectId": 6538,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25299,
+      "objectId": 6526,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 21201,
+      "objectId": 6514,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25666,
+      "objectId": 6555,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25259,
+      "objectId": 6522,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10097,
+  "name": "9月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1767193199,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25677,
+      "objectId": 6556,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25576,
+      "objectId": 6547,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20901,
+      "objectId": 6513,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 20301,
+      "objectId": 6512,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25633,
+      "objectId": 6552,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10098,
+  "name": "10月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1769871599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25688,
+      "objectId": 6557,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25362,
+      "objectId": 6532,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20701,
+      "objectId": 6515,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 20401,
+      "objectId": 6505,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25622,
+      "objectId": 6551,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10099,
+  "name": "11月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1772290799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 20801,
+      "objectId": 6509,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25709,
+      "objectId": 6559,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20601,
+      "objectId": 6508,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25309,
+      "objectId": 6527,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25384,
+      "objectId": 6534,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10100,
+  "name": "12月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1774969199,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25395,
+      "objectId": 6535,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25279,
+      "objectId": 6524,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25655,
+      "objectId": 6554,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25599,
+      "objectId": 6549,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25373,
+      "objectId": 6533,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10101,
+  "name": "2月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1759136399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25576,
+      "objectId": 6547,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25362,
+      "objectId": 6532,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25299,
+      "objectId": 6526,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25633,
+      "objectId": 6552,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25599,
+      "objectId": 6549,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10102,
+  "name": "3月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1759136399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21301,
+      "objectId": 6501,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25688,
+      "objectId": 6557,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20701,
+      "objectId": 6515,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25622,
+      "objectId": 6551,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25384,
+      "objectId": 6534,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10103,
+  "name": "4月交換券(2025)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1759136399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25418,
+      "objectId": 6536,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 21101,
+      "objectId": 6511,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25279,
+      "objectId": 6524,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25309,
+      "objectId": 6527,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25655,
+      "objectId": 6554,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10104,
+  "name": "1月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1777561199,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21301,
+      "objectId": 6501,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25732,
+      "objectId": 6561,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25529,
+      "objectId": 6543,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25340,
+      "objectId": 6530,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20201,
+      "objectId": 6516,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10105,
+  "name": "2月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1780239599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25610,
+      "objectId": 6550,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25418,
+      "objectId": 6536,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 21101,
+      "objectId": 6511,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25633,
+      "objectId": 6552,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20101,
+      "objectId": 6503,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10106,
+  "name": "3月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1782831599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25551,
+      "objectId": 6545,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25299,
+      "objectId": 6526,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 21001,
+      "objectId": 6510,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25666,
+      "objectId": 6555,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25259,
+      "objectId": 6522,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10107,
+  "name": "4月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1785509999,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25644,
+      "objectId": 6553,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25407,
+      "objectId": 6537,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20501,
+      "objectId": 6502,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25309,
+      "objectId": 6527,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20301,
+      "objectId": 6512,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10108,
+  "name": "5月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1788188399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25677,
+      "objectId": 6556,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25507,
+      "objectId": 6541,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20901,
+      "objectId": 6513,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25622,
+      "objectId": 6551,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25384,
+      "objectId": 6534,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10109,
+  "name": "6月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1790780399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25688,
+      "objectId": 6557,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25576,
+      "objectId": 6547,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 21201,
+      "objectId": 6514,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25655,
+      "objectId": 6554,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25599,
+      "objectId": 6549,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10110,
+  "name": "7月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1793458799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25709,
+      "objectId": 6559,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25473,
+      "objectId": 6538,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20701,
+      "objectId": 6515,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 20401,
+      "objectId": 6505,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25373,
+      "objectId": 6533,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10111,
+  "name": "8月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1796050799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25299,
+      "objectId": 6526,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25362,
+      "objectId": 6532,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25732,
+      "objectId": 6561,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 20101,
+      "objectId": 6503,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25340,
+      "objectId": 6530,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10112,
+  "name": "9月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1798729199,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25610,
+      "objectId": 6550,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25395,
+      "objectId": 6535,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 20601,
+      "objectId": 6508,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25309,
+      "objectId": 6527,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25633,
+      "objectId": 6552,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10113,
+  "name": "10月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1801407599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 20801,
+      "objectId": 6509,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25644,
+      "objectId": 6553,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25279,
+      "objectId": 6524,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 20301,
+      "objectId": 6512,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 20201,
+      "objectId": 6516,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 10114,
+  "name": "11月交換券(2026)",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/10000.png",
+  "background": "silver",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1443625200,
+  "endedAt": 1803826799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21301,
+      "objectId": 6501,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25529,
+      "objectId": 6543,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25418,
+      "objectId": 6536,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25666,
+      "objectId": 6555,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25259,
+      "objectId": 6522,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
   "id": 94092201,
   "name": "2024年お正月限定素材交換券",
   "type": "itemSelect",
@@ -9364,6 +11366,526 @@
     "gifts": [{
       "id": 25562,
       "objectId": 6546,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94140001,
+  "name": "2025年お正月限定素材交換券",
+  "type": "itemSelect",
+  "detail": "5種類の素材アイテムの中から一つと交換ができます。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94092201.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1735657200,
+  "endedAt": 1738335599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25351,
+      "objectId": 6531,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25496,
+      "objectId": 6540,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25518,
+      "objectId": 6542,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25540,
+      "objectId": 6544,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25587,
+      "objectId": 6548,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94145401,
+  "name": "セイバー育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nセイバークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1746802800,
+  "endedAt": 1749221999,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21801,
+      "objectId": 7001,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 22501,
+      "objectId": 7101,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23201,
+      "objectId": 6001,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 23901,
+      "objectId": 6101,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 24601,
+      "objectId": 6201,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94146501,
+  "name": "バーサーカー育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nバーサーカークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1749481200,
+  "endedAt": 1751900399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 22401,
+      "objectId": 7007,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 23101,
+      "objectId": 7107,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23801,
+      "objectId": 6007,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24501,
+      "objectId": 6107,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25201,
+      "objectId": 6207,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94146801,
+  "name": "ランサー育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nランサークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1751727600,
+  "endedAt": 1754146799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 22001,
+      "objectId": 7003,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 22701,
+      "objectId": 7103,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23401,
+      "objectId": 6003,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24101,
+      "objectId": 6103,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 24801,
+      "objectId": 6203,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94146802,
+  "name": "ランサー育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nランサークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1751727600,
+  "endedAt": 1759136399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 22001,
+      "objectId": 7003,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 22701,
+      "objectId": 7103,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23401,
+      "objectId": 6003,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24101,
+      "objectId": 6103,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 24801,
+      "objectId": 6203,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94149801,
+  "name": "ライダー育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nライダークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1756911600,
+  "endedAt": 1759330799,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 22101,
+      "objectId": 7004,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 22801,
+      "objectId": 7104,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23501,
+      "objectId": 6004,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24201,
+      "objectId": 6104,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 24901,
+      "objectId": 6204,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94150501,
+  "name": "アサシン育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nアサシンクラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1759590000,
+  "endedAt": 1762009199,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 22301,
+      "objectId": 7006,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 23001,
+      "objectId": 7106,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23701,
+      "objectId": 6006,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24401,
+      "objectId": 6106,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25101,
+      "objectId": 6206,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94150801,
+  "name": "アーチャー育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nアーチャークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1762354800,
+  "endedAt": 1764773999,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21901,
+      "objectId": 7002,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 22601,
+      "objectId": 7102,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23301,
+      "objectId": 6002,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24001,
+      "objectId": 6102,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 24701,
+      "objectId": 6202,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94151201,
+  "name": "キャスター育成交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\nキャスタークラスの強化素材を\n獲得できる交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94138506.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1763996400,
+  "endedAt": 1766415599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 22201,
+      "objectId": 7005,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 22901,
+      "objectId": 7105,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 23601,
+      "objectId": 6005,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 24301,
+      "objectId": 6105,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25001,
+      "objectId": 6205,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94152601,
+  "name": "お正月2026交換券",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\n2026年のお正月を祝う、めでたい交換券。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94092201.png",
+  "background": "gold",
+  "priority": 200,
+  "dropPriority": 9001,
+  "startedAt": 1767193200,
+  "endedAt": 1769871599,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 21501,
+      "objectId": 6517,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25229,
+      "objectId": 6519,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25319,
+      "objectId": 6528,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25699,
+      "objectId": 6558,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 25719,
+      "objectId": 6560,
       "num": 1
     }],
     "requireNum": 1
@@ -9552,7 +12074,7 @@
   "id": 6555,
   "name": "狂気の残滓",
   "type": "skillLvUp",
-  "uses": ["skill", "appendSkill", "ascension"],
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
   "detail": "【スキル強化＆霊基再臨素材】\nこの未知なる石を手にした者はたちまち\n底知れぬ狂気に囚われてしまうであろう。",
   "individuality": [{
     "id": 20088
@@ -9914,7 +12436,7 @@
   "id": 6557,
   "name": "終の花",
   "type": "skillLvUp",
-  "uses": ["skill", "appendSkill", "ascension"],
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
   "detail": "【スキル強化＆霊基再臨素材】\nかつて美しく咲き誇っていた花、\nその終の姿を留めた幻影。",
   "individuality": [{
     "id": 20090
@@ -9929,7 +12451,7 @@
   "id": 6559,
   "name": "ユニバーサルキューブ",
   "type": "skillLvUp",
-  "uses": ["skill", "appendSkill", "ascension"],
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
   "detail": "【スキル強化＆霊基再臨素材】\n任意のデータをインプットすることで\nあらゆる形態・材質に変化する半物質。\nリセット状態ではキューブ状になる。",
   "individuality": [{
     "id": 20092
@@ -9938,6 +12460,36 @@
   "background": "silver",
   "priority": 255,
   "dropPriority": 8323,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 6561,
+  "name": "神彩のレンズ",
+  "type": "skillLvUp",
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
+  "detail": "【スキル強化＆霊基再臨素材】\n疑似的な魔眼として機能するレンズ。\nあらゆる見えざる存在を可視化する。",
+  "individuality": [{
+    "id": 20094
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/6561.png",
+  "background": "silver",
+  "priority": 256,
+  "dropPriority": 8324,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 6564,
+  "name": "創生の真珠",
+  "type": "skillLvUp",
+  "uses": ["skill", "appendSkill", "costume"],
+  "detail": "【スキル強化＆霊基再臨素材】\n遥か古代の貝の中で生成された真珠。\nその輝きは産まれたばかりの星のよう。",
+  "individuality": [{
+    "id": 20097
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/6564.png",
+  "background": "silver",
+  "priority": 257,
+  "dropPriority": 8325,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -10229,7 +12781,7 @@
   "id": 6560,
   "name": "月光核",
   "type": "skillLvUp",
-  "uses": ["skill", "appendSkill", "costume"],
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
   "detail": "【スキル強化＆霊基再臨素材】\n月の輝きが結晶となり\n大地に零れ落ちたものとされる石。\n膨大な魔力を秘めている。",
   "individuality": [{
     "id": 20093
@@ -10238,6 +12790,51 @@
   "background": "gold",
   "priority": 289,
   "dropPriority": 8511,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 6562,
+  "name": "天命の聖水",
+  "type": "skillLvUp",
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
+  "detail": "【スキル強化＆霊基再臨素材】\nこの世ならざる超常の水。\n膨大な魔力を一切の損失なく伝導できる。",
+  "individuality": [{
+    "id": 20095
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/6562.png",
+  "background": "gold",
+  "priority": 290,
+  "dropPriority": 8513,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 6563,
+  "name": "遺霊箱",
+  "type": "skillLvUp",
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
+  "detail": "【スキル強化＆霊基再臨素材】\nいにしえの遺物を収めた小箱。\n固く閉ざされたその箱の中身を\n知る者はもはやいない。",
+  "individuality": [{
+    "id": 20096
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/6563.png",
+  "background": "gold",
+  "priority": 291,
+  "dropPriority": 8514,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 6565,
+  "name": "黎溟琥珀",
+  "type": "skillLvUp",
+  "uses": ["skill", "appendSkill", "ascension", "costume"],
+  "detail": "【スキル強化＆霊基再臨素材】\n深海のように深く暗く青い色をした琥珀。\n太古の樹木の枝が閉じ込められている。",
+  "individuality": [{
+    "id": 20098
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/6565.png",
+  "background": "gold",
+  "priority": 292,
+  "dropPriority": 8515,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -10513,6 +13110,28 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
+  "id": 1000,
+  "name": "カルデアの夢火",
+  "type": "skillLvUp",
+  "detail": "【絆上限開放素材】\n本来、ありえない奇蹟を見せる灯火。\n人理を見守る天文台でのみ、\n座の定めた刻限を上回る事があるという。",
+  "icon": "https://static.atlasacademy.io/JP/Items/1000.png",
+  "background": "gold",
+  "priority": 500,
+  "dropPriority": 8950,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 1001,
+  "name": "カルデアの大夢火",
+  "type": "skillLvUp",
+  "detail": "【絆上限開放素材】\n奇蹟を超える奇蹟を現出させる篝火。\n人理を見守る天文台のはるか頂で、\n極限のその先を照らし出す。",
+  "icon": "https://static.atlasacademy.io/JP/Items/1001.png",
+  "background": "gold",
+  "priority": 501,
+  "dropPriority": 8951,
+  "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
   "id": 5000,
   "name": "クイック・コード・オープナー",
   "type": "skillLvUp",
@@ -10557,17 +13176,6 @@
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
-  "id": 1000,
-  "name": "カルデアの夢火",
-  "type": "skillLvUp",
-  "detail": "【絆上限開放素材】\n本来、ありえない奇蹟を見せる灯火。\n人理を見守る天文台でのみ、\n座の定めた刻限を上回る事があるという。",
-  "icon": "https://static.atlasacademy.io/JP/Items/1000.png",
-  "background": "gold",
-  "priority": 1004,
-  "dropPriority": 9004,
-  "startedAt": 946652400,
-  "endedAt": 1910876400
-}, {
   "id": 2000,
   "name": "獣の足跡",
   "type": "commandCardPrmUp",
@@ -10580,14 +13188,149 @@
   "startedAt": 1564912800,
   "endedAt": 1910876400
 }, {
+  "id": 2101,
+  "name": "獣の足跡〔セイバー〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2101.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1006,
+  "dropPriority": 9006,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [1]
+  }
+}, {
+  "id": 2102,
+  "name": "獣の足跡〔アーチャー〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2102.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1007,
+  "dropPriority": 9007,
+  "startedAt": 1763110800,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [2]
+  }
+}, {
+  "id": 2103,
+  "name": "獣の足跡〔ランサー〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2103.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1008,
+  "dropPriority": 9008,
+  "startedAt": 1752656400,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [3]
+  }
+}, {
+  "id": 2104,
+  "name": "獣の足跡〔ライダー〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2104.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1009,
+  "dropPriority": 9009,
+  "startedAt": 1757408400,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [4]
+  }
+}, {
+  "id": 2105,
+  "name": "獣の足跡〔キャスター〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2105.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1010,
+  "dropPriority": 9010,
+  "startedAt": 1764752400,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [5]
+  }
+}, {
+  "id": 2106,
+  "name": "獣の足跡〔アサシン〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2106.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1011,
+  "dropPriority": 9011,
+  "startedAt": 1760518800,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [6]
+  }
+}, {
+  "id": 2107,
+  "name": "獣の足跡〔バーサーカー〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2107.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1012,
+  "dropPriority": 9012,
+  "startedAt": 1750410000,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [7]
+  }
+}, {
+  "id": 2108,
+  "name": "獣の足跡〔エクストラⅠ〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2108.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1013,
+  "dropPriority": 9013,
+  "startedAt": 1754470800,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [8, 9, 11, 23]
+  }
+}, {
+  "id": 2109,
+  "name": "獣の足跡〔エクストラⅡ〕",
+  "type": "commandCardPrmUp",
+  "detail": "【コマンドカード強化素材】\nちいさな白い獣が駆けたその跡に残るのは、\n果て無き災いか、大いなる祝福か。",
+  "icon": "https://static.atlasacademy.io/JP/Items/2109.png",
+  "background": "gold",
+  "value": 20,
+  "priority": 1014,
+  "dropPriority": 9014,
+  "startedAt": 1754470800,
+  "endedAt": 1910876400,
+  "script": {
+    "validClassIds": [10, 25, 28, 33, 38, 40]
+  }
+}, {
   "id": 50,
   "name": "星光の砂",
   "type": "skillLvUp",
   "detail": "【サイン解放アイテム】\n銀河の星々のように瞬き輝く砂。\nその輝きは暗き宙に航路を刻む。",
   "icon": "https://static.atlasacademy.io/JP/Items/50.png",
   "background": "silver",
-  "priority": 1006,
-  "dropPriority": 8006,
+  "priority": 1020,
+  "dropPriority": 8000,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -10597,8 +13340,8 @@
   "detail": "【ツアーロック解放アイテム】\n強く輝き始めたその星は、\n新たな航路を切り開く篝火となる。",
   "icon": "https://static.atlasacademy.io/JP/Items/51.png",
   "background": "gold",
-  "priority": 1007,
-  "dropPriority": 8007,
+  "priority": 1021,
+  "dropPriority": 8001,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -10608,8 +13351,8 @@
   "detail": "【ツアーロック解放アイテム】\n一際眩しく輝くその星は、\n未知の航路を照らし出す灯台となる。",
   "icon": "https://static.atlasacademy.io/JP/Items/52.png",
   "background": "gold",
-  "priority": 1008,
-  "dropPriority": 8008,
+  "priority": 1022,
+  "dropPriority": 8002,
   "startedAt": 946652400,
   "endedAt": 1910876400
 }, {
@@ -10619,9 +13362,218 @@
   "detail": "【ツアーロック解放アイテム】\n決して動かぬその星は、\n最果ての航路へと向かう道標となる。",
   "icon": "https://static.atlasacademy.io/JP/Items/53.png",
   "background": "gold",
-  "priority": 1009,
-  "dropPriority": 8009,
+  "priority": 1023,
+  "dropPriority": 8003,
   "startedAt": 946652400,
+  "endedAt": 1910876400
+}, {
+  "id": 71,
+  "name": "回帰の砂時計〔セイバー〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/71.png",
+  "background": "gold",
+  "priority": 1030,
+  "dropPriority": 9000,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 72,
+  "name": "回帰の砂時計〔アーチャー〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/72.png",
+  "background": "gold",
+  "priority": 1031,
+  "dropPriority": 9001,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 73,
+  "name": "回帰の砂時計〔ランサー〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/73.png",
+  "background": "gold",
+  "priority": 1032,
+  "dropPriority": 9002,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 74,
+  "name": "回帰の砂時計〔ライダー〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/74.png",
+  "background": "gold",
+  "priority": 1033,
+  "dropPriority": 9003,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 75,
+  "name": "回帰の砂時計〔キャスター〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/75.png",
+  "background": "gold",
+  "priority": 1034,
+  "dropPriority": 9004,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 76,
+  "name": "回帰の砂時計〔アサシン〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/76.png",
+  "background": "gold",
+  "priority": 1035,
+  "dropPriority": 9005,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 77,
+  "name": "回帰の砂時計〔バーサーカー〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/77.png",
+  "background": "gold",
+  "priority": 1036,
+  "dropPriority": 9006,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 78,
+  "name": "回帰の砂時計〔エクストラⅠ〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/78.png",
+  "background": "gold",
+  "priority": 1037,
+  "dropPriority": 9007,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 79,
+  "name": "回帰の砂時計〔エクストラⅡ〕",
+  "type": "classBoardResetItem",
+  "detail": "【クラススコアリセットアイテム】\nクラススコアのサインとツアーロックの\n解放状態を未解放状態にリセットし、\n解放に使用していた素材とQPの\n返還を受けることができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/79.png",
+  "background": "gold",
+  "priority": 1038,
+  "dropPriority": 9008,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 55,
+  "name": "星冠の結晶〔セイバー〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/55.png",
+  "background": "gold",
+  "priority": 1040,
+  "dropPriority": 8000,
+  "startedAt": 1747825200,
+  "endedAt": 1910876400
+}, {
+  "id": 56,
+  "name": "星冠の結晶〔アーチャー〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/56.png",
+  "background": "gold",
+  "priority": 1041,
+  "dropPriority": 8001,
+  "startedAt": 1763110800,
+  "endedAt": 1910876400
+}, {
+  "id": 57,
+  "name": "星冠の結晶〔ランサー〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/57.png",
+  "background": "gold",
+  "priority": 1042,
+  "dropPriority": 8002,
+  "startedAt": 1752656400,
+  "endedAt": 1910876400
+}, {
+  "id": 58,
+  "name": "星冠の結晶〔ライダー〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/58.png",
+  "background": "gold",
+  "priority": 1043,
+  "dropPriority": 8003,
+  "startedAt": 1757408400,
+  "endedAt": 1910876400
+}, {
+  "id": 59,
+  "name": "星冠の結晶〔キャスター〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/59.png",
+  "background": "gold",
+  "priority": 1044,
+  "dropPriority": 8004,
+  "startedAt": 1764752400,
+  "endedAt": 1910876400
+}, {
+  "id": 60,
+  "name": "星冠の結晶〔アサシン〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/60.png",
+  "background": "gold",
+  "priority": 1045,
+  "dropPriority": 8005,
+  "startedAt": 1760518800,
+  "endedAt": 1910876400
+}, {
+  "id": 61,
+  "name": "星冠の結晶〔バーサーカー〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/61.png",
+  "background": "gold",
+  "priority": 1046,
+  "dropPriority": 8006,
+  "startedAt": 1750410000,
+  "endedAt": 1910876400
+}, {
+  "id": 62,
+  "name": "星冠の結晶〔エクストラⅠ〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/62.png",
+  "background": "gold",
+  "priority": 1047,
+  "dropPriority": 8007,
+  "startedAt": 1754470800,
+  "endedAt": 1910876400
+}, {
+  "id": 63,
+  "name": "星冠の結晶〔エクストラⅡ〕",
+  "type": "skillLvUp",
+  "detail": "【グランドサイン解放アイテム】\n一等星のように強く輝く結晶。\nその輝きは眩き宙に星冠を描く。",
+  "icon": "https://static.atlasacademy.io/JP/Items/63.png",
+  "background": "gold",
+  "priority": 1048,
+  "dropPriority": 8008,
+  "startedAt": 1754470800,
+  "endedAt": 1910876400
+}, {
+  "id": 70,
+  "name": "遡行の羅針盤",
+  "type": "skillLvUp",
+  "detail": "【冠位選定解除アイテム】\nグランドサーヴァントの選定を解除し\n未選定の状態に戻すことができるアイテム。",
+  "icon": "https://static.atlasacademy.io/JP/Items/70.png",
+  "background": "gold",
+  "priority": 1049,
+  "dropPriority": 8009,
+  "startedAt": 1747825200,
   "endedAt": 1910876400
 }, {
   "id": 200,
@@ -10644,6 +13596,39 @@
   "priority": 9001,
   "dropPriority": 2001,
   "startedAt": 1712912400,
+  "endedAt": 1910876400
+}, {
+  "id": 202,
+  "name": "Ｕピース〔地〕",
+  "type": "eventItem",
+  "detail": "【？？？】\n地の力を宿した謎の金属片。\n寛大、慢心。これぞ僕らの大統領。",
+  "icon": "https://static.atlasacademy.io/JP/Items/202.png",
+  "background": "gold",
+  "priority": 9002,
+  "dropPriority": 2002,
+  "startedAt": 1740733200,
+  "endedAt": 1910876400
+}, {
+  "id": 203,
+  "name": "Ｕピース〔風〕",
+  "type": "eventItem",
+  "detail": "【？？？】\n風の力を宿した謎の金属片。\n大統領の闇から目を背けない貴方へ。",
+  "icon": "https://static.atlasacademy.io/JP/Items/203.png",
+  "background": "gold",
+  "priority": 9003,
+  "dropPriority": 2003,
+  "startedAt": 1753434000,
+  "endedAt": 1910876400
+}, {
+  "id": 204,
+  "name": "Ｕメダル",
+  "type": "eventItem",
+  "detail": "【スペシャルアイテム】\n火・水・地・風。\n4元素の力を持つ金属片が融合し\n完成したウルトラなメダル。",
+  "icon": "https://static.atlasacademy.io/JP/Items/204.png",
+  "background": "gold",
+  "priority": 9004,
+  "dropPriority": 2004,
+  "startedAt": 1754470800,
   "endedAt": 1910876400
 }, {
   "id": 80059,
@@ -13130,7 +16115,11 @@
   "priority": 94011304,
   "dropPriority": 3004,
   "startedAt": 1491386400,
-  "endedAt": 1493182799
+  "endedAt": 1493182799,
+  "script": {
+    "eventId": 80050,
+    "eventGroupId": 8005002
+  }
 }, {
   "id": 94011305,
   "name": "織田幕府ポイント",
@@ -13146,7 +16135,11 @@
   "priority": 94011305,
   "dropPriority": 3005,
   "startedAt": 1491386400,
-  "endedAt": 1493182799
+  "endedAt": 1493182799,
+  "script": {
+    "eventId": 80050,
+    "eventGroupId": 8005001
+  }
 }, {
   "id": 94011306,
   "name": "蘭奢待",
@@ -15117,7 +18110,11 @@
   "priority": 94024004,
   "dropPriority": 3004,
   "startedAt": 1526634000,
-  "endedAt": 1528257599
+  "endedAt": 1528257599,
+  "script": {
+    "eventId": 80104,
+    "eventGroupId": 8010405
+  }
 }, {
   "id": 94024005,
   "name": "織田幕府ポイント",
@@ -15133,7 +18130,11 @@
   "priority": 94024005,
   "dropPriority": 3005,
   "startedAt": 1526634000,
-  "endedAt": 1528257599
+  "endedAt": 1528257599,
+  "script": {
+    "eventId": 80104,
+    "eventGroupId": 8010404
+  }
 }, {
   "id": 94024007,
   "name": "日輪扇子",
@@ -15481,7 +18482,11 @@
   "priority": 94027504,
   "dropPriority": 3004,
   "startedAt": 1533805200,
-  "endedAt": 1536119999
+  "endedAt": 1536119999,
+  "script": {
+    "eventId": 80112,
+    "eventGroupId": 8011201
+  }
 }, {
   "id": 94027505,
   "name": "同人探求力",
@@ -15497,7 +18502,11 @@
   "priority": 94027505,
   "dropPriority": 3005,
   "startedAt": 1533805200,
-  "endedAt": 1536119999
+  "endedAt": 1536119999,
+  "script": {
+    "eventId": 80112,
+    "eventGroupId": 8011202
+  }
 }, {
   "id": 94027506,
   "name": "同人空想力",
@@ -15513,7 +18522,11 @@
   "priority": 94027506,
   "dropPriority": 3006,
   "startedAt": 1533805200,
-  "endedAt": 1536119999
+  "endedAt": 1536119999,
+  "script": {
+    "eventId": 80112,
+    "eventGroupId": 8011203
+  }
 }, {
   "id": 94027507,
   "name": "漆黒の羽根ペン",
@@ -17390,7 +20403,11 @@
   "priority": 94039104,
   "dropPriority": 3004,
   "startedAt": 1563354000,
-  "endedAt": 1565409599
+  "endedAt": 1565409599,
+  "script": {
+    "eventId": 80251,
+    "eventGroupId": 8025101
+  }
 }, {
   "id": 94039105,
   "name": "同人探求力",
@@ -17406,7 +20423,11 @@
   "priority": 94039105,
   "dropPriority": 3005,
   "startedAt": 1563354000,
-  "endedAt": 1565409599
+  "endedAt": 1565409599,
+  "script": {
+    "eventId": 80251,
+    "eventGroupId": 8025102
+  }
 }, {
   "id": 94039106,
   "name": "同人空想力",
@@ -17422,7 +20443,11 @@
   "priority": 94039106,
   "dropPriority": 3006,
   "startedAt": 1563354000,
-  "endedAt": 1565409599
+  "endedAt": 1565409599,
+  "script": {
+    "eventId": 80251,
+    "eventGroupId": 8025103
+  }
 }, {
   "id": 94040101,
   "name": "ラッキーダイス",
@@ -20904,7 +23929,11 @@
   "priority": 94057904,
   "dropPriority": 3004,
   "startedAt": 1619436600,
-  "endedAt": 1621223999
+  "endedAt": 1621223999,
+  "script": {
+    "eventId": 80319,
+    "eventGroupId": 8031902
+  }
 }, {
   "id": 94057905,
   "name": "アイドリウムポイント〔ダンス〕",
@@ -20920,7 +23949,11 @@
   "priority": 94057905,
   "dropPriority": 3005,
   "startedAt": 1619436600,
-  "endedAt": 1621223999
+  "endedAt": 1621223999,
+  "script": {
+    "eventId": 80319,
+    "eventGroupId": 8031903
+  }
 }, {
   "id": 94057904,
   "name": "アイドリウムポイント〔ボーカル〕",
@@ -20936,7 +23969,11 @@
   "priority": 94057906,
   "dropPriority": 3006,
   "startedAt": 1619436600,
-  "endedAt": 1621223999
+  "endedAt": 1621223999,
+  "script": {
+    "eventId": 80319,
+    "eventGroupId": 8031901
+  }
 }, {
   "id": 94057907,
   "name": "アイドル霊衣開放チケット",
@@ -21173,7 +24210,11 @@
   "priority": 94060408,
   "dropPriority": 3008,
   "startedAt": 1631102400,
-  "endedAt": 1633492799
+  "endedAt": 1633492799,
+  "script": {
+    "eventId": 80331,
+    "eventGroupId": 0
+  }
 }, {
   "id": 94060409,
   "name": "ジーニアスエッグ",
@@ -21537,7 +24578,11 @@
   "priority": 94062804,
   "dropPriority": 3006,
   "startedAt": 1634729400,
-  "endedAt": 1636516799
+  "endedAt": 1636516799,
+  "script": {
+    "eventId": 80343,
+    "eventGroupId": 8034301
+  }
 }, {
   "id": 94062805,
   "name": "メルヘンポイント〔白雪姫〕",
@@ -21553,7 +24598,11 @@
   "priority": 94062805,
   "dropPriority": 3005,
   "startedAt": 1634729400,
-  "endedAt": 1636516799
+  "endedAt": 1636516799,
+  "script": {
+    "eventId": 80343,
+    "eventGroupId": 8034302
+  }
 }, {
   "id": 94062806,
   "name": "メルヘンポイント〔赤ずきん〕",
@@ -21569,7 +24618,11 @@
   "priority": 94062806,
   "dropPriority": 3004,
   "startedAt": 1634729400,
-  "endedAt": 1636516799
+  "endedAt": 1636516799,
+  "script": {
+    "eventId": 80343,
+    "eventGroupId": 8034303
+  }
 }, {
   "id": 94062807,
   "name": "アイドル・シンデレラ・シューズ",
@@ -24260,7 +27313,11 @@
   "priority": 94096708,
   "dropPriority": 3008,
   "startedAt": 1715936400,
-  "endedAt": 1718337599
+  "endedAt": 1718337599,
+  "script": {
+    "eventId": 80474,
+    "eventGroupId": 0
+  }
 }, {
   "id": 94096704,
   "name": "秘密の地図〔廃墟の財宝〕",
@@ -24752,7 +27809,11 @@
   "priority": 94099504,
   "dropPriority": 3004,
   "startedAt": 1723633200,
-  "endedAt": 1728446399
+  "endedAt": 1728446399,
+  "script": {
+    "eventId": 80485,
+    "eventGroupId": 8048501
+  }
 }, {
   "id": 94099505,
   "name": "ドバイ観光ポイント",
@@ -24768,7 +27829,11 @@
   "priority": 94099505,
   "dropPriority": 3005,
   "startedAt": 1723633200,
-  "endedAt": 1728446399
+  "endedAt": 1728446399,
+  "script": {
+    "eventId": 80485,
+    "eventGroupId": 8048502
+  }
 }, {
   "id": 94101201,
   "name": "おおきなキャンディー",
@@ -24924,7 +27989,10 @@
   "priority": 94136610,
   "dropPriority": 9000,
   "startedAt": 1731495600,
-  "endedAt": 1733889599
+  "endedAt": 1733889599,
+  "script": {
+    "eventId": 80494
+  }
 }, {
   "id": 94136611,
   "name": "マイナーメット",
@@ -25134,10 +28202,24 @@
   "startedAt": 1735052400,
   "endedAt": 1736222399
 }, {
+  "id": 94138904,
+  "name": "ムーンそば",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『スペース・ファンタズムーン\nアナザー・クリスマス』\nで手に入れた、年越しそば。\nこの一年の邪気を祓おう！",
+  "individuality": [{
+    "id": 10914
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94138904.png",
+  "background": "gold",
+  "priority": 94138904,
+  "dropPriority": 2004,
+  "startedAt": 1735117200,
+  "endedAt": 1736222399
+}, {
   "id": 94138905,
   "name": "月見のティーポット",
   "type": "friendshipUpItem",
-  "detail": "【絆ブーストアイテム】\n『スペース・ファンタズムーン\nアナザー・クリスマス』\nで手に入れた、スーパーなお茶。\n別名「スパ茶」。\n\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を3倍にする。\n(絆を獲得できないクエストでは消費されない)\n※クエスト使用期限は2024/12/31(火) 23:59まで。\n※ショップ使用期限は2025/1/7(火) 12:59まで。",
+  "detail": "【絆ブーストアイテム】\n『スペース・ファンタズムーン\nアナザー・クリスマス』\nで手に入れた、スーパーなお茶。\n別名「スパ茶」。\n\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を3倍にする。\n(絆を獲得できないクエストでは消費されない)\n※クエスト使用期限は2025/1/3(金) 23:59まで。\n※ショップ使用期限は2025/1/7(火) 12:59まで。",
   "individuality": [{
     "id": 10915
   }],
@@ -25147,6 +28229,2023 @@
   "dropPriority": 9005,
   "startedAt": 1735052400,
   "endedAt": 1736222399
+}, {
+  "id": 94139301,
+  "name": "ドラゴンフード",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『育て！ マイ・リトル・ドラゴン』\nで手に入れた、\nドラゴン用のペットフード。\nドラゴンまっしぐら。",
+  "individuality": [{
+    "id": 10916
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94139301.png",
+  "background": "bronze",
+  "priority": 94139301,
+  "dropPriority": 2001,
+  "startedAt": 1736931600,
+  "endedAt": 1739332799
+}, {
+  "id": 94139302,
+  "name": "ドラゴンディスク",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『育て！ マイ・リトル・ドラゴン』\nで手に入れた、\nドラゴンの特訓用のフリスビー。\n戦士の盾を流用したものらしい。\n",
+  "individuality": [{
+    "id": 10917
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94139302.png",
+  "background": "silver",
+  "priority": 94139302,
+  "dropPriority": 2002,
+  "startedAt": 1736931600,
+  "endedAt": 1739332799
+}, {
+  "id": 94139303,
+  "name": "ドラゴンスフィア",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『育て！ マイ・リトル・ドラゴン』\nで手に入れた、\nドラゴンの遊戯用のボール。\nたくさん集めれば願いが叶いそう。",
+  "individuality": [{
+    "id": 10918
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94139303.png",
+  "background": "gold",
+  "priority": 94139303,
+  "dropPriority": 2003,
+  "startedAt": 1736931600,
+  "endedAt": 1739332799
+}, {
+  "id": 94139403,
+  "name": "スピドラポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『育て！ マイ・リトル・ドラゴン』\nで手に入れた、\nスピーディなドラゴンを\n育てるために必要なポイント。",
+  "individuality": [{
+    "id": 10921
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94139403.png",
+  "background": "silver",
+  "eventId": 80511,
+  "eventGroupId": 8051103,
+  "priority": 94139401,
+  "dropPriority": 3001,
+  "startedAt": 1736931600,
+  "endedAt": 1739332799,
+  "script": {
+    "eventId": 80511,
+    "eventGroupId": 8051103
+  }
+}, {
+  "id": 94139402,
+  "name": "テクドラポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『育て！ マイ・リトル・ドラゴン』\nで手に入れた、\nテクニカルなドラゴンを\n育てるために必要なポイント。",
+  "individuality": [{
+    "id": 10920
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94139402.png",
+  "background": "silver",
+  "eventId": 80511,
+  "eventGroupId": 8051102,
+  "priority": 94139402,
+  "dropPriority": 3002,
+  "startedAt": 1736931600,
+  "endedAt": 1739332799,
+  "script": {
+    "eventId": 80511,
+    "eventGroupId": 8051102
+  }
+}, {
+  "id": 94139401,
+  "name": "パワドラポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『育て！ マイ・リトル・ドラゴン』\nで手に入れた、\nパワフルなドラゴンを\n育てるために必要なポイント。",
+  "individuality": [{
+    "id": 10919
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94139401.png",
+  "background": "silver",
+  "eventId": 80511,
+  "eventGroupId": 8051101,
+  "priority": 94139403,
+  "dropPriority": 3003,
+  "startedAt": 1736931600,
+  "endedAt": 1739332799,
+  "script": {
+    "eventId": 80511,
+    "eventGroupId": 8051101
+  }
+}, {
+  "id": 94140201,
+  "name": "そよめき栞",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『小野小町古今抄』\nで手に入れた、風流な栞。\nお気に入りの頁にそっと挟もう。",
+  "individuality": [{
+    "id": 10922
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140201.png",
+  "background": "bronze",
+  "priority": 94140201,
+  "dropPriority": 2001,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140202,
+  "name": "ささめき短冊",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『小野小町古今抄』\nで手に入れた、オシャレな短冊。\n気になる相手にひそやかに贈ろう。",
+  "individuality": [{
+    "id": 10923
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140202.png",
+  "background": "silver",
+  "priority": 94140202,
+  "dropPriority": 2002,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140203,
+  "name": "ときめき書筆",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『小野小町古今抄』\nで手に入れた、ハイカラな書筆。\n想いを歌にのせて綴ろう。",
+  "individuality": [{
+    "id": 10924
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140203.png",
+  "background": "gold",
+  "priority": 94140203,
+  "dropPriority": 2003,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140204,
+  "name": "きらめきポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『小野小町古今抄』\nで手に入れた、恋に恋する乙女のパワー。",
+  "individuality": [{
+    "id": 10925
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140204.png",
+  "background": "gold",
+  "priority": 94140204,
+  "dropPriority": 3004,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140302,
+  "name": "三大ロックオンチョコ〔翠〕",
+  "type": "eventPassiveSkillGiven",
+  "detail": "【イベント交換アイテム】\n『小野小町古今抄』\nで手に入れた、三大パワーを得られる\n超特別製のチョコレート。\n\nこのチョコをプレゼントした相手は\nイベント限定の特効スキルを獲得する。\n３種類あり、それぞれ１つしかないので\n慎重に相手を選んでプレゼントしよう。",
+  "individuality": [{
+    "id": 10927
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140302.png",
+  "background": "gold",
+  "value": 940382,
+  "priority": 94140301,
+  "dropPriority": 2003,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140303,
+  "name": "三大ロックオンチョコ〔藍〕",
+  "type": "eventPassiveSkillGiven",
+  "detail": "【イベント交換アイテム】\n『小野小町古今抄』\nで手に入れた、三大パワーを得られる\n超特別製のチョコレート。\n\nこのチョコをプレゼントした相手は\nイベント限定の特効スキルを獲得する。\n３種類あり、それぞれ１つしかないので\n慎重に相手を選んでプレゼントしよう。",
+  "individuality": [{
+    "id": 10928
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140303.png",
+  "background": "gold",
+  "value": 940383,
+  "priority": 94140302,
+  "dropPriority": 2002,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140301,
+  "name": "三大ロックオンチョコ〔紅〕",
+  "type": "eventPassiveSkillGiven",
+  "detail": "【イベント交換アイテム】\n『小野小町古今抄』\nで手に入れた、三大パワーを得られる\n超特別製のチョコレート。\n\nこのチョコをプレゼントした相手は\nイベント限定の特効スキルを獲得する。\n３種類あり、それぞれ１つしかないので\n慎重に相手を選んでプレゼントしよう。",
+  "individuality": [{
+    "id": 10926
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140301.png",
+  "background": "gold",
+  "value": 940384,
+  "priority": 94140303,
+  "dropPriority": 2001,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140305,
+  "name": "ロックオンチョコ",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『小野小町古今抄』\nで手に入れた、特別製のチョコレート。\n積極的なプレゼントに最適。",
+  "individuality": [{
+    "id": 10930
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140305.png",
+  "background": "gold",
+  "priority": 94140304,
+  "dropPriority": 2004,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94140304,
+  "name": "サプライズチョコ",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『小野小町古今抄』\nで手に入れた、特別製のチョコレート。\n突然のプレゼントに最適。",
+  "individuality": [{
+    "id": 10929
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94140304.png",
+  "background": "gold",
+  "priority": 94140305,
+  "dropPriority": 2005,
+  "startedAt": 1739350800,
+  "endedAt": 1741751999
+}, {
+  "id": 94141201,
+  "name": "幸せカウンターポイント",
+  "type": "eventPoint",
+  "detail": "マスターがドバイ観光を\n楽しめば楽しむほど上がるポイント。",
+  "individuality": [{
+    "id": 10931
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94099504.png",
+  "background": "gold",
+  "eventId": 80518,
+  "eventGroupId": 8051801,
+  "priority": 94141201,
+  "dropPriority": 3001,
+  "startedAt": 1738400400,
+  "endedAt": 1910876400,
+  "script": {
+    "eventId": 80518,
+    "eventGroupId": 8051801
+  }
+}, {
+  "id": 94141501,
+  "name": "クラシックタオル",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『彼の名はダンテ』\nで手に入れた、風格のあるタオル。\n清潔に保たれ綺麗に畳まれた生地が\nホテルの格式の高さを感じさせる。",
+  "individuality": [{
+    "id": 10932
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94141501.png",
+  "background": "bronze",
+  "priority": 94141501,
+  "dropPriority": 2001,
+  "startedAt": 1741172400,
+  "endedAt": 1743566399
+}, {
+  "id": 94141502,
+  "name": "ビンテージクローシュ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『彼の名はダンテ』\nで手に入れた、年代物のクローシュ。\nよく手入れされた銀のカバーが\nホテルで食べる料理の特別感を演出する。",
+  "individuality": [{
+    "id": 10933
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94141502.png",
+  "background": "silver",
+  "priority": 94141502,
+  "dropPriority": 2002,
+  "startedAt": 1741172400,
+  "endedAt": 1743566399
+}, {
+  "id": 94141503,
+  "name": "レトロルームキー",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『彼の名はダンテ』\nで手に入れた、古風なルームキー。\nホテルの部屋から出る時は鍵を忘れずに。",
+  "individuality": [{
+    "id": 10934
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94141503.png",
+  "background": "gold",
+  "priority": 94141503,
+  "dropPriority": 2003,
+  "startedAt": 1741172400,
+  "endedAt": 1743566399
+}, {
+  "id": 94141504,
+  "name": "CBC2025特別交換券",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『カルデアボーイズコレクション2025』\nで届けられた、特別な宿泊客用の交換券。",
+  "individuality": [{
+    "id": 10935
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94141504.png",
+  "background": "gold",
+  "priority": 94141504,
+  "dropPriority": 2004,
+  "startedAt": 1741172400,
+  "endedAt": 1743566399
+}, {
+  "id": 94141505,
+  "name": "CBC2024特別交換券",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『カルデアボーイズコレクション2024』\nで届けられた、VIP席のお客様用の交換券。",
+  "individuality": [{
+    "id": 10836
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94093304.png",
+  "background": "gold",
+  "priority": 94141505,
+  "dropPriority": 2005,
+  "startedAt": 1741172400,
+  "endedAt": 1910876400
+}, {
+  "id": 94143701,
+  "name": "ＭＩＳＯポテト",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:ぐだぐだ龍馬危機一髪！ ライト版』\nで手に入れた、素朴な食べ物。\nジャガイモの天ぷらに甘い味噌ダレをかけたもの。\nＣＨＩＣＨＩＢＵ山地から密輸され、\n手軽な食料として闇市で流通している。",
+  "individuality": [{
+    "id": 10936
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94063701.png",
+  "background": "bronze",
+  "priority": 94143701,
+  "dropPriority": 2001,
+  "startedAt": 1743584400,
+  "endedAt": 1745985599
+}, {
+  "id": 94143702,
+  "name": "ＦＵＫＡＹＡネギ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:ぐだぐだ龍馬危機一髪！ ライト版』\nで手に入れた、高級なネギ。\n柔らかく、甘く、白く美しい。\nちょっと贅沢をしたい民衆に大人気。",
+  "individuality": [{
+    "id": 10937
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94063702.png",
+  "background": "silver",
+  "priority": 94143702,
+  "dropPriority": 2002,
+  "startedAt": 1743584400,
+  "endedAt": 1745985599
+}, {
+  "id": 94143703,
+  "name": "維新まんじゅう",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:ぐだぐだ龍馬危機一髪！ ライト版』\nで手に入れた、面白すぎるまんじゅう。\n一口頬張れば誰しもが\n面白いと叫ばずにはいられない。\n面白い、面白すぎる！",
+  "individuality": [{
+    "id": 10938
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94063703.png",
+  "background": "gold",
+  "priority": 94143703,
+  "dropPriority": 2003,
+  "startedAt": 1743584400,
+  "endedAt": 1745985599
+}, {
+  "id": 94144701,
+  "name": "ギアユニット",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『落涙の翼』で手に入れた、\n何かの機械の残骸。\n穴を開けての軽量化はほどほどに。",
+  "individuality": [{
+    "id": 10939
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94144701.png",
+  "background": "bronze",
+  "priority": 94144701,
+  "dropPriority": 2001,
+  "startedAt": 1749034800,
+  "endedAt": 1751428799
+}, {
+  "id": 94144702,
+  "name": "モーターユニット",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『落涙の翼』で手に入れた、\n何かの機械の残骸。\n油を注せばまだまだ使えそう。",
+  "individuality": [{
+    "id": 10940
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94144702.png",
+  "background": "silver",
+  "priority": 94144702,
+  "dropPriority": 2002,
+  "startedAt": 1749034800,
+  "endedAt": 1751428799
+}, {
+  "id": 94144703,
+  "name": "バッテリーユニット",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『落涙の翼』で手に入れた、\n何かの機械の残骸。\nバッテリーの処分は慎重に。",
+  "individuality": [{
+    "id": 10941
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94144703.png",
+  "background": "gold",
+  "priority": 94144703,
+  "dropPriority": 2003,
+  "startedAt": 1749034800,
+  "endedAt": 1751428799
+}, {
+  "id": 94144704,
+  "name": "スーパーボルト",
+  "type": "eventItem",
+  "detail": "【イベント改修アイテム】\n『落涙の翼』で手に入れた、\nテュフォン改修の必需品。",
+  "individuality": [{
+    "id": 10942
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94144704.png",
+  "background": "gold",
+  "priority": 94144704,
+  "dropPriority": 2004,
+  "startedAt": 1749034800,
+  "endedAt": 1751428799
+}, {
+  "id": 94144705,
+  "name": "材料収集ポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『落涙の翼』で手に入れた、\nテュフォン改修に必要な材料を\n集めることで得られるポイント。",
+  "individuality": [{
+    "id": 10943
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94144705.png",
+  "background": "silver",
+  "priority": 94144705,
+  "dropPriority": 3005,
+  "startedAt": 1749034800,
+  "endedAt": 1751428799
+}, {
+  "id": 94145801,
+  "name": "レイニーグライダー",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『インドラの大試練』で手に入れた、\n雨模様の大空を飛ぶ紙飛行機。\n耐水仕様で雨でもへっちゃら。",
+  "individuality": [{
+    "id": 10944
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145801.png",
+  "background": "bronze",
+  "priority": 94145801,
+  "dropPriority": 2001,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399
+}, {
+  "id": 94145802,
+  "name": "クラウディバルーン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『インドラの大試練』で手に入れた、\n曇天の大空を漂う風船。\nどこから来てどこへ行くのか。",
+  "individuality": [{
+    "id": 10945
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145802.png",
+  "background": "silver",
+  "priority": 94145802,
+  "dropPriority": 2002,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399
+}, {
+  "id": 94145803,
+  "name": "サニーフェザー",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『インドラの大試練』で手に入れた、\n快晴の大空を舞う羽根。\n太陽の温もりを感じる。",
+  "individuality": [{
+    "id": 10946
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145803.png",
+  "background": "gold",
+  "priority": 94145803,
+  "dropPriority": 2003,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399
+}, {
+  "id": 94145804,
+  "name": "空の砕片",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『インドラの大試練』で手に入れた、\n空の概念の破片。",
+  "individuality": [{
+    "id": 10947
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145804.png",
+  "background": "gold",
+  "priority": 94145804,
+  "dropPriority": 2004,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399
+}, {
+  "id": 94145805,
+  "name": "インドラチケット",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\n『インドラの大試練』で\nインドラから貰った特別な交換券。",
+  "individuality": [{
+    "id": 10948
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145805.png",
+  "background": "gold",
+  "priority": 94145805,
+  "dropPriority": 9001,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25742,
+      "objectId": 6562,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25540,
+      "objectId": 6544,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25518,
+      "objectId": 6542,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25219,
+      "objectId": 6518,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 21601,
+      "objectId": 6506,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94145806,
+  "name": "美味い酒",
+  "type": "eventItem",
+  "detail": "【？？？】\n宝物庫から出てくる謎のお酒。",
+  "individuality": [{
+    "id": 10948
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145806.png",
+  "background": "gold",
+  "priority": 94145806,
+  "dropPriority": 9001,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399
+}, {
+  "id": 94145807,
+  "name": "美味い酒",
+  "type": "eventItem",
+  "detail": "【？？？】\n宝物庫から出てくる謎のお酒。\nたいそう美味しいらしく、\nインドラチケットと交換してもらえる。",
+  "individuality": [{
+    "id": 10948
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145807.png",
+  "background": "gold",
+  "priority": 94145807,
+  "dropPriority": 9001,
+  "startedAt": 1751454000,
+  "endedAt": 1753070399
+}, {
+  "id": 94145808,
+  "name": "インドラチケット",
+  "type": "itemSelect",
+  "detail": "【イベント交換アイテム】\n『インドラの大試練』で\nインドラから貰った特別な交換券。",
+  "individuality": [{
+    "id": 10948
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94145805.png",
+  "background": "gold",
+  "priority": 94145808,
+  "dropPriority": 9001,
+  "startedAt": 1751454000,
+  "endedAt": 1759136399,
+  "itemSelects": [{
+    "idx": 1,
+    "gifts": [{
+      "id": 25742,
+      "objectId": 6562,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 2,
+    "gifts": [{
+      "id": 25540,
+      "objectId": 6544,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 3,
+    "gifts": [{
+      "id": 25518,
+      "objectId": 6542,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 4,
+    "gifts": [{
+      "id": 25219,
+      "objectId": 6518,
+      "num": 1
+    }],
+    "requireNum": 1
+  }, {
+    "idx": 5,
+    "gifts": [{
+      "id": 21601,
+      "objectId": 6506,
+      "num": 1
+    }],
+    "requireNum": 1
+  }]
+}, {
+  "id": 94146601,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔JUNE〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/7/21(月) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146601,
+  "dropPriority": 9001,
+  "startedAt": 1751274000,
+  "endedAt": 1753070399
+}, {
+  "id": 94148801,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔JULY〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/8/18(月) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146602,
+  "dropPriority": 9001,
+  "startedAt": 1753693200,
+  "endedAt": 1755489599
+}, {
+  "id": 94146901,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔ALL〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で全クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146901.png",
+  "background": "gold",
+  "priority": 94146901,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146902,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔セイバー〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔セイバー〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146902.png",
+  "background": "gold",
+  "priority": 94146902,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146903,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔アーチャー〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔アーチャー〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146903.png",
+  "background": "gold",
+  "priority": 94146903,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146904,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔ランサー〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔ランサー〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146904.png",
+  "background": "gold",
+  "priority": 94146904,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146905,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔ライダー〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔ライダー〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146905.png",
+  "background": "gold",
+  "priority": 94146905,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146906,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔キャスター〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔キャスター〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146906.png",
+  "background": "gold",
+  "priority": 94146906,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146907,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔アサシン〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔アサシン〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146907.png",
+  "background": "gold",
+  "priority": 94146907,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146908,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔バーサーカー〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔バーサーカー〕クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146908.png",
+  "background": "gold",
+  "priority": 94146908,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146909,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔エクストラⅠ〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔エクストラⅠ〕\nグループのクラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146909.png",
+  "background": "gold",
+  "priority": 94146909,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94146910,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔エクストラⅡ〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で〔エクストラⅡ〕\nグループのクラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2025/8/27(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146910.png",
+  "background": "gold",
+  "priority": 94146910,
+  "dropPriority": 9001,
+  "startedAt": 1753866000,
+  "endedAt": 1756267199
+}, {
+  "id": 94149201,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔AUGUST〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/9/8(月) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146911,
+  "dropPriority": 9001,
+  "startedAt": 1755507600,
+  "endedAt": 1757303999
+}, {
+  "id": 94149901,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔SEPTEMBER〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/10/13(月) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146911,
+  "dropPriority": 9001,
+  "startedAt": 1758531600,
+  "endedAt": 1760327999
+}, {
+  "id": 94150701,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔OCTOBER〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/11/17(月) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146911,
+  "dropPriority": 9001,
+  "startedAt": 1761555600,
+  "endedAt": 1763351999
+}, {
+  "id": 94151601,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔NOVEMBER〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/12/15(月) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146911,
+  "dropPriority": 9001,
+  "startedAt": 1763974800,
+  "endedAt": 1765771199
+}, {
+  "id": 94146602,
+  "name": "OVER THE SAME SKY 英霊星行チケット〔JUNE〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『OVER THE SAME SKY』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊星行概念礼装と交換できる。\n\n※交換期限は2025/9/29(月) 17:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146601.png",
+  "background": "gold",
+  "priority": 94146912,
+  "dropPriority": 9001,
+  "startedAt": 1751274000,
+  "endedAt": 1759136399
+}, {
+  "id": 94147201,
+  "name": "スーパー麦わら帽",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、ハイテクな麦わら帽。\n正面に取り付けられた強力なファンが\n夏の日差しで温まった頭を効率的に冷却。",
+  "individuality": [{
+    "id": 10949
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147201.png",
+  "background": "bronze",
+  "priority": 94147201,
+  "dropPriority": 2001,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799
+}, {
+  "id": 94147202,
+  "name": "ハイパー虫取り網",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、ハイテクな虫取り網。\n振るだけでターゲットに向かって\n自動追尾する機能付き。",
+  "individuality": [{
+    "id": 10950
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147202.png",
+  "background": "silver",
+  "priority": 94147202,
+  "dropPriority": 2002,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799
+}, {
+  "id": 94147203,
+  "name": "ウルトラ浮き輪",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、ハイテクな浮き輪。\nジェット付きで、いざという時には\n海から緊急離脱が可能。",
+  "individuality": [{
+    "id": 10951
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147203.png",
+  "background": "gold",
+  "priority": 94147203,
+  "dropPriority": 2003,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799
+}, {
+  "id": 94147204,
+  "name": "夏の夢の宝箱〔銅〕",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、銅色のファンシーな宝箱。\nグレートなものが入っていそう！",
+  "individuality": [{
+    "id": 10952
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147204.png",
+  "background": "bronze",
+  "priority": 94147204,
+  "dropPriority": 2004,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799
+}, {
+  "id": 94147205,
+  "name": "夏の夢の宝箱〔銀〕",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、銀色のファンシーな宝箱。\nエクセレントなものが入っていそう！",
+  "individuality": [{
+    "id": 10953
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147205.png",
+  "background": "silver",
+  "priority": 94147205,
+  "dropPriority": 2005,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799
+}, {
+  "id": 94147206,
+  "name": "夏の夢の宝箱〔金〕",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、金色のファンシーな宝箱。\nワンダフルなものが入っていそう！",
+  "individuality": [{
+    "id": 10954
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147206.png",
+  "background": "gold",
+  "priority": 94147206,
+  "dropPriority": 2006,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799
+}, {
+  "id": 94147207,
+  "name": "プレジデントポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、\nプレジデントを満足させることで\n与えられる素敵なポイント。",
+  "individuality": [{
+    "id": 10955
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147207.png",
+  "background": "silver",
+  "eventId": 80558,
+  "priority": 94147207,
+  "dropPriority": 3007,
+  "startedAt": 1755082800,
+  "endedAt": 1757476799,
+  "script": {
+    "eventId": 80558,
+    "eventGroupId": 0
+  }
+}, {
+  "id": 94147208,
+  "name": "エンプーサ・グラス",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『カルデア・Ｕ－サマーアイランド』\nで手に入れた、\nカマキリの眼のような大きなレンズの眼鏡。",
+  "individuality": [{
+    "id": 10956
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94147208.png",
+  "background": "gold",
+  "priority": 94147208,
+  "dropPriority": 2008,
+  "startedAt": 1755082800,
+  "endedAt": 1910876400
+}, {
+  "id": 94149301,
+  "name": "なまなま八ツ橋",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ぐだぐだ新選組・ジ・エンド』\nで手に入れた、京都の定番土産。\nニッキに抹茶にイチゴなど、\n色々な味があって楽しい。\n沖田さんもニコニコ。",
+  "individuality": [{
+    "id": 10957
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94149301.png",
+  "background": "bronze",
+  "priority": 94149301,
+  "dropPriority": 2001,
+  "startedAt": 1758711600,
+  "endedAt": 1761105599
+}, {
+  "id": 94149302,
+  "name": "あつあつ湯豆腐",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ぐだぐだ新選組・ジ・エンド』\nで手に入れた、京を代表する名物料理。\nやけどしないように注意！\n永倉さんもアチアチ。",
+  "individuality": [{
+    "id": 10958
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94149302.png",
+  "background": "silver",
+  "priority": 94149302,
+  "dropPriority": 2002,
+  "startedAt": 1758711600,
+  "endedAt": 1761105599
+}, {
+  "id": 94149303,
+  "name": "てかてかばらずし",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ぐだぐだ新選組・ジ・エンド』\nで手に入れた、京丹後地方の郷土料理。\n艶やかで雅な、ハレの日の味。\n山南さんもパクパク。",
+  "individuality": [{
+    "id": 10959
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94149303.png",
+  "background": "gold",
+  "priority": 94149303,
+  "dropPriority": 2003,
+  "startedAt": 1758711600,
+  "endedAt": 1761105599
+}, {
+  "id": 94149304,
+  "name": "無頼の槍先",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『ぐだぐだ新選組・ジ・エンド』\nで手に入れた、五節槍の槍先。\n仕組みは内緒っす。",
+  "individuality": [{
+    "id": 10960
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94149304.png",
+  "background": "gold",
+  "priority": 94149304,
+  "dropPriority": 2004,
+  "startedAt": 1758711600,
+  "endedAt": 1910876400
+}, {
+  "id": 94150001,
+  "name": "デスピック",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ファイナル・ハロウィン2025』\nで手に入れた、\n絶叫歌姫グッズのギターピック。\nさり気なく推しをアピールしよう！",
+  "individuality": [{
+    "id": 10961
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94150001.png",
+  "background": "bronze",
+  "priority": 94150001,
+  "dropPriority": 2001,
+  "startedAt": 1761130800,
+  "endedAt": 1763524799
+}, {
+  "id": 94150002,
+  "name": "ヘルＴシャツ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ファイナル・ハロウィン2025』\nで手に入れた、\n絶叫歌姫グッズのＴシャツ。\nみんなこれを着てゴートゥーヘル！",
+  "individuality": [{
+    "id": 10962
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94150002.png",
+  "background": "silver",
+  "priority": 94150002,
+  "dropPriority": 2002,
+  "startedAt": 1761130800,
+  "endedAt": 1763524799
+}, {
+  "id": 94150003,
+  "name": "パンクロックドラゴン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ファイナル・ハロウィン2025』\nで手に入れた、\n絶叫歌姫グッズのぬいぐるみ。\nカッコカワイイ！",
+  "individuality": [{
+    "id": 10963
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94150003.png",
+  "background": "gold",
+  "priority": 94150003,
+  "dropPriority": 2003,
+  "startedAt": 1761130800,
+  "endedAt": 1763524799
+}, {
+  "id": 94150004,
+  "name": "ディーバポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『ファイナル・ハロウィン2025』\nで手に入れた、絶叫歌姫の\nパンクでメタルでロックなパワー。",
+  "individuality": [{
+    "id": 10964
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94150004.png",
+  "background": "silver",
+  "priority": 94150004,
+  "dropPriority": 3004,
+  "startedAt": 1761130800,
+  "endedAt": 1763524799
+}, {
+  "id": 94150005,
+  "name": "終焉のカチューシャ",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『ファイナル・ハロウィン2025』\nで手に入れた、\nカ星の巫女が身に着けるカチューシャ。",
+  "individuality": [{
+    "id": 10965
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94150005.png",
+  "background": "gold",
+  "priority": 94150005,
+  "dropPriority": 2005,
+  "startedAt": 1761130800,
+  "endedAt": 1910876400
+}, {
+  "id": 94151101,
+  "name": "魔芒石",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『冠位戴冠戦：Caster』または\n『最終物資補給作戦』で手に入れた、\n資源生成のリソースとなる魔力の結晶体。",
+  "individuality": [{
+    "id": 10966
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94151101.png",
+  "background": "gold",
+  "priority": 94151101,
+  "dropPriority": 2001,
+  "startedAt": 1764752400,
+  "endedAt": 1765943999
+}, {
+  "id": 94152401,
+  "name": "英霊極点交換チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『「第2部 終章」開幕直前キャンペーン』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊極点概念礼装と交換できる。\n\n※交換期限は2025/12/25(木) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94152401.png",
+  "background": "gold",
+  "priority": 94152401,
+  "dropPriority": 9001,
+  "startedAt": 1765357200,
+  "endedAt": 1766635199
+}, {
+  "id": 94152801,
+  "name": "すくすく肥料",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデアン・フロラリア』\nで手に入れた、腐葉土を用いた肥料。\n通気性、保肥性、保水性に優れ\n土壌改良に効果抜群。",
+  "individuality": [{
+    "id": 10967
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94152801.png",
+  "background": "bronze",
+  "priority": 94152801,
+  "dropPriority": 2001,
+  "startedAt": 1769158800,
+  "endedAt": 1771559999
+}, {
+  "id": 94152802,
+  "name": "のびのび肥料",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデアン・フロラリア』\nで手に入れた、草木灰の肥料。\nミネラルが豊富で、\n花つきがよくなる効果がある。",
+  "individuality": [{
+    "id": 10968
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94152802.png",
+  "background": "silver",
+  "priority": 94152802,
+  "dropPriority": 2002,
+  "startedAt": 1769158800,
+  "endedAt": 1771559999
+}, {
+  "id": 94152803,
+  "name": "ぐんぐん肥料",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデアン・フロラリア』\nで手に入れた、栄養価の高い肥料。\n干鰯、油粕、糠などから作られ\nお金を払って購入するものであることから\n金肥とも呼ばれる。",
+  "individuality": [{
+    "id": 10969
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94152803.png",
+  "background": "gold",
+  "priority": 94152803,
+  "dropPriority": 2003,
+  "startedAt": 1769158800,
+  "endedAt": 1771559999
+}, {
+  "id": 94152804,
+  "name": "はなさかポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『カルデアン・フロラリア』\nで手に入れた、\n花を咲かせることで得られるポイント。",
+  "individuality": [{
+    "id": 10970
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94152804.png",
+  "background": "silver",
+  "priority": 94152804,
+  "dropPriority": 3004,
+  "startedAt": 1769158800,
+  "endedAt": 1771559999
+}, {
+  "id": 94152805,
+  "name": "花園のコサージュ",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『カルデアン・フロラリア』\nで手に入れた、\n花の女神が胸につけている大きな花飾り。",
+  "individuality": [{
+    "id": 10971
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94152805.png",
+  "background": "gold",
+  "priority": 94152805,
+  "dropPriority": 2005,
+  "startedAt": 1769158800,
+  "endedAt": 1910876400
+}, {
+  "id": 94153901,
+  "name": "恵愛の三角巾",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『アフタータイム・バレンタイン2026』\nで手に入れた、母の優しさを感じる三角巾。",
+  "individuality": [{
+    "id": 10972
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153901.png",
+  "background": "bronze",
+  "priority": 94153901,
+  "dropPriority": 2001,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94153902,
+  "name": "慈愛のエプロン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『アフタータイム・バレンタイン2026』\nで手に入れた、母の温もりを感じるエプロン。",
+  "individuality": [{
+    "id": 10973
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153902.png",
+  "background": "silver",
+  "priority": 94153902,
+  "dropPriority": 2002,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94153903,
+  "name": "親愛のミトン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『アフタータイム・バレンタイン2026』\nで手に入れた、母の愛を感じるミトン。",
+  "individuality": [{
+    "id": 10974
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153903.png",
+  "background": "gold",
+  "priority": 94153903,
+  "dropPriority": 2003,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94153904,
+  "name": "豊穣ポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『アフタータイム・バレンタイン2026』\nで手に入れた、頑張ってくれたみんなに\nご褒美として与えられるポイント。",
+  "individuality": [{
+    "id": 10975
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153904.png",
+  "background": "silver",
+  "priority": 94153904,
+  "dropPriority": 3004,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94153905,
+  "name": "母なるロックオンチョコ",
+  "type": "eventPassiveSkillGiven",
+  "detail": "【イベント交換アイテム】\n『アフタータイム・バレンタイン2026』\nで手に入れた、母なるパワーを得られる\n超特別製のチョコレート。\n\nこのチョコをプレゼントした相手は\nイベント限定の特効スキルを獲得する。\n１つしかないので\n慎重に相手を選んでプレゼントしよう。",
+  "individuality": [{
+    "id": 10976
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153905.png",
+  "background": "gold",
+  "priority": 94153905,
+  "dropPriority": 2004,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94153906,
+  "name": "ロックオンチョコ",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『アフタータイム・バレンタイン2026』\nで手に入れた、特別製のチョコレート。\n積極的なプレゼントに最適。",
+  "individuality": [{
+    "id": 10977
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153906.png",
+  "background": "gold",
+  "priority": 94153906,
+  "dropPriority": 2005,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94153907,
+  "name": "サプライズチョコ",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『アフタータイム・バレンタイン2026』\nで手に入れた、特別製のチョコレート。\n突然のプレゼントに最適。",
+  "individuality": [{
+    "id": 10978
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94153907.png",
+  "background": "gold",
+  "priority": 94153907,
+  "dropPriority": 2006,
+  "startedAt": 1770973200,
+  "endedAt": 1773374399
+}, {
+  "id": 94154401,
+  "name": "CBC2026特別交換券",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『カルデアボーイズコレクション2026』\nで届けられた、特別な賓客用の交換券。",
+  "individuality": [{
+    "id": 10979
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94154401.png",
+  "background": "gold",
+  "priority": 94154401,
+  "dropPriority": 2001,
+  "startedAt": 1773219600,
+  "endedAt": 1775015999
+}, {
+  "id": 94154402,
+  "name": "CBC2025特別交換券",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『カルデアボーイズコレクション2025』\nで届けられた、特別な宿泊客用の交換券。",
+  "individuality": [{
+    "id": 10935
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94141504.png",
+  "background": "gold",
+  "priority": 94154402,
+  "dropPriority": 2002,
+  "startedAt": 1773219600,
+  "endedAt": 1910876400
+}, {
+  "id": 94154901,
+  "name": "神秘蔦",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:水怪クライシス\n　無垢なる者たちの浮島 ライト版』\nで手に入れた、特異な植物の蔦。\nわずかに魔力を帯びており、\n強靭なロープとして利用したり\n繊維質を取り出して糸としても利用できる。",
+  "individuality": [{
+    "id": 10980
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94068801.png",
+  "background": "bronze",
+  "priority": 94154901,
+  "dropPriority": 2001,
+  "startedAt": 1773910800,
+  "endedAt": 1776311999
+}, {
+  "id": 94154902,
+  "name": "万能岩",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:水怪クライシス\n　無垢なる者たちの浮島 ライト版』\nで手に入れた、特異な鉱石。\n宝石並に魔力に対する親和性が高く、\n優れた魔術触媒にもなる。",
+  "individuality": [{
+    "id": 10981
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94068802.png",
+  "background": "silver",
+  "priority": 94154902,
+  "dropPriority": 2002,
+  "startedAt": 1773910800,
+  "endedAt": 1776311999
+}, {
+  "id": 94154903,
+  "name": "魔生木",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:水怪クライシス\n　無垢なる者たちの浮島 ライト版』\nで手に入れた、特異な木材。\n魔力を吸って育ったせいか\n魔術による細やかな加工が容易。",
+  "individuality": [{
+    "id": 10982
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94068803.png",
+  "background": "gold",
+  "priority": 94154903,
+  "dropPriority": 2003,
+  "startedAt": 1773910800,
+  "endedAt": 1776311999
+}, {
+  "id": 94154904,
+  "name": "元気なコン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:水怪クライシス\n　無垢なる者たちの浮島 ライト版』\nで救出したコン。\n体は小さいけど力持ち。",
+  "individuality": [{
+    "id": 10983
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94068804.png",
+  "background": "silver",
+  "priority": 94154904,
+  "dropPriority": 2004,
+  "startedAt": 1773910800,
+  "endedAt": 1776311999
+}, {
+  "id": 94154905,
+  "name": "陽気なコン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:水怪クライシス\n　無垢なる者たちの浮島 ライト版』\nで救出したコン。\n手先の器用さに自信あり。",
+  "individuality": [{
+    "id": 10984
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94068805.png",
+  "background": "silver",
+  "priority": 94154905,
+  "dropPriority": 2005,
+  "startedAt": 1773910800,
+  "endedAt": 1776311999
+}, {
+  "id": 94154906,
+  "name": "健気なコン",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻:水怪クライシス\n　無垢なる者たちの浮島 ライト版』\nで救出したコン。\nコツコツ働く頑張り屋さん。",
+  "individuality": [{
+    "id": 10985
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94068806.png",
+  "background": "silver",
+  "priority": 94154906,
+  "dropPriority": 2006,
+  "startedAt": 1773910800,
+  "endedAt": 1776311999
+}, {
+  "id": 94155601,
+  "name": "褪せたマント",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『Fate/strange Fakeコラボイベント』\nで手に入れた、ボロボロになったマント。\n名もなき兵士の激しい戦いの痕跡が\nうかがい知れる。",
+  "individuality": [{
+    "id": 10986
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94155601.png",
+  "background": "bronze",
+  "priority": 94155601,
+  "dropPriority": 2001,
+  "startedAt": 1777114800,
+  "endedAt": 1779508799
+}, {
+  "id": 94155602,
+  "name": "古びた鉄兜",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『Fate/strange Fakeコラボイベント』\nで手に入れた、傷だらけの兜。\n名もなき戦士の苛烈な戦いの痕跡が\nうかがい知れる。",
+  "individuality": [{
+    "id": 10987
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94155602.png",
+  "background": "silver",
+  "priority": 94155602,
+  "dropPriority": 2002,
+  "startedAt": 1777114800,
+  "endedAt": 1779508799
+}, {
+  "id": 94155603,
+  "name": "朽ちた大剣",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『Fate/strange Fakeコラボイベント』\nで手に入れた、欠け錆びついた剣。\n名もなき騎士の勇猛な戦いの痕跡が\nうかがい知れる。",
+  "individuality": [{
+    "id": 10988
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94155603.png",
+  "background": "gold",
+  "priority": 94155603,
+  "dropPriority": 2003,
+  "startedAt": 1777114800,
+  "endedAt": 1779508799
+}, {
+  "id": 94155604,
+  "name": "カリオンの額帯",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『Fate/strange Fakeコラボイベント』\nで手に入れた、天妖馬カリオンの馬具。",
+  "individuality": [{
+    "id": 10989
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94155604.png",
+  "background": "gold",
+  "priority": 94155604,
+  "dropPriority": 2004,
+  "startedAt": 1777114800,
+  "endedAt": 1910876400
+}, {
+  "id": 94157301,
+  "name": "山の幸",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、山の恵み。\nフキノトウ、コゴミ、タラノメ\nヒメタケ、行者ニンニクなど\n春薫る山菜が盛りだくさん。",
+  "individuality": [{
+    "id": 10990
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032201.png",
+  "background": "bronze",
+  "priority": 94157301,
+  "dropPriority": 2001,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94157302,
+  "name": "川の幸",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、川の恵み。\nイワナ、ヤマメ、アユ\n沢ガニ、川エビなど\n活きのいい魚介が躍る。",
+  "individuality": [{
+    "id": 10991
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032202.png",
+  "background": "silver",
+  "priority": 94157302,
+  "dropPriority": 2002,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94157303,
+  "name": "雀の幸",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、雀たちの感謝の気持ち。\n朝、家の玄関の戸を叩く音がして外に出ると、\n地面にひっそりと置かれている系のお返し。",
+  "individuality": [{
+    "id": 10992
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032203.png",
+  "background": "gold",
+  "priority": 94157303,
+  "dropPriority": 2003,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94157304,
+  "name": "スギの材木",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、杉の木を加工した材木。\n軽く加工しやすいことから、\n足場や屋根材などに用いられる。",
+  "individuality": [{
+    "id": 10993
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032204.png",
+  "background": "bronze",
+  "priority": 94157304,
+  "dropPriority": 2004,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94157305,
+  "name": "ヒノキの材木",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、檜の木を加工した材木。\n清潔感があることから、内装や家具、\nまな板、浴槽などに用いられる。",
+  "individuality": [{
+    "id": 10994
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032205.png",
+  "background": "silver",
+  "priority": 94157305,
+  "dropPriority": 2005,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94157306,
+  "name": "ケヤキの材木",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、欅の木を加工した材木。\n堅く強靭で模様が美しいことから\n大黒柱や装飾に用いられる。",
+  "individuality": [{
+    "id": 10995
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032206.png",
+  "background": "gold",
+  "priority": 94157306,
+  "dropPriority": 2006,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94157307,
+  "name": "奉納ポイント",
+  "type": "eventPoint",
+  "detail": "【イベント収集アイテム】\n『夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～』\nで手に入れた、\nお宿を訪れたお客様の感謝の気持ち。",
+  "individuality": [{
+    "id": 10996
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94032207.png",
+  "background": "silver",
+  "priority": 94157307,
+  "dropPriority": 3007,
+  "startedAt": 1781226000,
+  "endedAt": 1783051199
+}, {
+  "id": 94158001,
+  "name": "おしごとバンド",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『春の終わりに君を待つ』\nで手に入れた、セキュリティリストバンド。\nしっかりと腕に巻いてカルデニアに入場しよう！",
+  "individuality": [{
+    "id": 10997
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94158001.png",
+  "background": "bronze",
+  "priority": 94158001,
+  "dropPriority": 2001,
+  "startedAt": 1782903600,
+  "endedAt": 1785297599
+}, {
+  "id": 94158002,
+  "name": "おしごとストラップ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『春の終わりに君を待つ』\nで手に入れた、クリップ付きストラップ。\n紙やカードを挟んでカルデニアを巡ろう！",
+  "individuality": [{
+    "id": 10998
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94158002.png",
+  "background": "silver",
+  "priority": 94158002,
+  "dropPriority": 2002,
+  "startedAt": 1782903600,
+  "endedAt": 1785297599
+}, {
+  "id": 94158003,
+  "name": "おしごとウォレット",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『春の終わりに君を待つ』\nで手に入れた、カルデ用の財布。\nカルデをたくさん稼いで詰め込もう！",
+  "individuality": [{
+    "id": 10999
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94158003.png",
+  "background": "gold",
+  "priority": 94158003,
+  "dropPriority": 2003,
+  "startedAt": 1782903600,
+  "endedAt": 1785297599
+}, {
+  "id": 94158004,
+  "name": "カルデポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『春の終わりに君を待つ』\nで手に入れた、カルデニアの通貨\n『カルデ』を稼いだ量を表すポイント。",
+  "individuality": [{
+    "id": 11000
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94158004.png",
+  "background": "silver",
+  "priority": 94158004,
+  "dropPriority": 3004,
+  "startedAt": 1782903600,
+  "endedAt": 1785297599
+}, {
+  "id": 94158005,
+  "name": "アッドリュック",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『春の終わりに君を待つ』\nで手に入れた、アッド型のリュック。",
+  "individuality": [{
+    "id": 11001
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94158005.png",
+  "background": "gold",
+  "priority": 94158005,
+  "dropPriority": 2005,
+  "startedAt": 1782903600,
+  "endedAt": 1910876400
+}, {
+  "id": 94158802,
+  "name": "FGO Fes. 2017 英霊正装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order Fes. 2017 ～2nd Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊正装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94014701.png",
+  "background": "gold",
+  "priority": 94158802,
+  "dropPriority": 9001,
+  "startedAt": 1784710800,
+  "endedAt": 1786507199
+}, {
+  "id": 94158803,
+  "name": "FGO Fes. 2018 英霊旅装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order Fes. 2018 ～3rd Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊旅装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94026901.png",
+  "background": "gold",
+  "priority": 94158803,
+  "dropPriority": 9001,
+  "startedAt": 1784797200,
+  "endedAt": 1786507199
+}, {
+  "id": 94158804,
+  "name": "FGO Fes. 2019 英霊祭装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order Fes. 2019 ～4th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊祭装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94040501.png",
+  "background": "gold",
+  "priority": 94158804,
+  "dropPriority": 9001,
+  "startedAt": 1784883600,
+  "endedAt": 1786507199
+}, {
+  "id": 94158805,
+  "name": "FGO 5th Anniversary 英霊紀行チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～5th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊紀行概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94051301.png",
+  "background": "gold",
+  "priority": 94158805,
+  "dropPriority": 9001,
+  "startedAt": 1784970000,
+  "endedAt": 1786507199
+}, {
+  "id": 94158806,
+  "name": "FGO 6th Anniversary 英霊巡遊チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～6th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊巡遊概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94061501.png",
+  "background": "gold",
+  "priority": 94158806,
+  "dropPriority": 9001,
+  "startedAt": 1785056400,
+  "endedAt": 1786507199
+}, {
+  "id": 94158807,
+  "name": "FGO 7th Anniversary 英霊夢装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～7th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊夢装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94074102.png",
+  "background": "gold",
+  "priority": 94158807,
+  "dropPriority": 9001,
+  "startedAt": 1785142800,
+  "endedAt": 1786507199
+}, {
+  "id": 94158808,
+  "name": "FGO 8th Anniversary 英霊催装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～8th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊催装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94084401.png",
+  "background": "gold",
+  "priority": 94158808,
+  "dropPriority": 9001,
+  "startedAt": 1785229200,
+  "endedAt": 1786507199
+}, {
+  "id": 94158809,
+  "name": "FGO 9th Anniversary 英霊博装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～9th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊博装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94099301.png",
+  "background": "gold",
+  "priority": 94158809,
+  "dropPriority": 9001,
+  "startedAt": 1785315600,
+  "endedAt": 1786507199
+}, {
+  "id": 94158810,
+  "name": "FGO 10th Anniversary 英霊祝装チケット〔ALL〕",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～10th Anniversary～』\nで届けられたチケット。\nダ・ヴィンチ工房で全クラスの\n英霊祝装概念礼装と交換できる。\n\n※交換期限は2026/8/12(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94146901.png",
+  "background": "gold",
+  "priority": 94158810,
+  "dropPriority": 9001,
+  "startedAt": 1785402000,
+  "endedAt": 1786507199
+}, {
+  "id": 94158801,
+  "name": "FGO 11th Anniversary 英霊学装チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『Fate/Grand Order ～11th Anniversary～』\nで届けられたチケット。\nカルデア生徒会で英霊学装概念礼装と交換できる。\n\n※交換期限は2026/8/19(水) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94158801.png",
+  "background": "gold",
+  "priority": 94158811,
+  "dropPriority": 9001,
+  "startedAt": 1785542400,
+  "endedAt": 1787111999
+}, {
+  "id": 94159001,
+  "name": "怪々みんさー",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア南海大決戦！』\nで手に入れた、沖縄の織物。\n模様がたくさんの目のように見える。",
+  "individuality": [{
+    "id": 11002
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159001.png",
+  "background": "bronze",
+  "priority": 94159001,
+  "dropPriority": 2001,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159002,
+  "name": "人魂ぐらす",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア南海大決戦！』\nで手に入れた、沖縄のグラス。\n模様が飛び交う人魂のように見える。",
+  "individuality": [{
+    "id": 11003
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159002.png",
+  "background": "silver",
+  "priority": 94159002,
+  "dropPriority": 2002,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159003,
+  "name": "百鬼やちむん",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『カルデア南海大決戦！』\nで手に入れた、沖縄の焼き物。\n楽しそうなマジムンたちが描かれている。",
+  "individuality": [{
+    "id": 11004
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159003.png",
+  "background": "gold",
+  "priority": 94159003,
+  "dropPriority": 2003,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159004,
+  "name": "うちなー野菜盛り",
+  "type": "eventItem",
+  "detail": "【料理食材アイテム】\n『カルデア南海大決戦！』\nで手に入れた、沖縄の野菜食材。",
+  "individuality": [{
+    "id": 11005
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159004.png",
+  "background": "silver",
+  "priority": 94159004,
+  "dropPriority": 2004,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159005,
+  "name": "うちなー海鮮盛り",
+  "type": "eventItem",
+  "detail": "【料理食材アイテム】\n『カルデア南海大決戦！』\nで手に入れた、沖縄の海鮮食材。",
+  "individuality": [{
+    "id": 11006
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159005.png",
+  "background": "silver",
+  "priority": 94159005,
+  "dropPriority": 2005,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159006,
+  "name": "うちなーお肉盛り",
+  "type": "eventItem",
+  "detail": "【料理食材アイテム】\n『カルデア南海大決戦！』\nで手に入れた、沖縄のお肉食材。",
+  "individuality": [{
+    "id": 11007
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159006.png",
+  "background": "silver",
+  "priority": 94159006,
+  "dropPriority": 2006,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159007,
+  "name": "くらくらポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『カルデア南海大決戦！』\nで手に入れた、『海の家くらくら』で\n料理を作ることで得られるポイント。",
+  "individuality": [{
+    "id": 11008
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159007.png",
+  "background": "silver",
+  "priority": 94159007,
+  "dropPriority": 3007,
+  "startedAt": 1786532400,
+  "endedAt": 1788926399
+}, {
+  "id": 94159008,
+  "name": "肉球アームリング",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『カルデア南海大決戦！』\nで手に入れた、腕につける浮き輪。\nハベトロットのお気に入り。",
+  "individuality": [{
+    "id": 11009
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94159008.png",
+  "background": "gold",
+  "priority": 94159008,
+  "dropPriority": 2008,
+  "startedAt": 1786532400,
+  "endedAt": 1910876400
+}, {
+  "id": 94160901,
+  "name": "けもみみクッキー",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『くたばれ！ パンプキンファーム・スローター』\nで手に入れた、ハロウィンのお菓子。\n猫のクッキーの中に紛れている\n狼のクッキーを探し出そう。",
+  "individuality": [{
+    "id": 11010
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94160901.png",
+  "background": "bronze",
+  "priority": 94160901,
+  "dropPriority": 2001,
+  "startedAt": 1789556400,
+  "endedAt": 1791950399
+}, {
+  "id": 94160902,
+  "name": "首輪ドーナッツ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『くたばれ！ パンプキンファーム・スローター』\nで手に入れた、ハロウィンのお菓子。\n狂暴な獣につける首輪の形をしたドーナッツ。",
+  "individuality": [{
+    "id": 11011
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94160902.png",
+  "background": "silver",
+  "priority": 94160902,
+  "dropPriority": 2002,
+  "startedAt": 1789556400,
+  "endedAt": 1791950399
+}, {
+  "id": 94160903,
+  "name": "三日月パイ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『くたばれ！ パンプキンファーム・スローター』\nで手に入れた、ハロウィンのお菓子。\n怪物たちを呼び覚ます月の形をしたパイ。",
+  "individuality": [{
+    "id": 11012
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94160903.png",
+  "background": "gold",
+  "priority": 94160903,
+  "dropPriority": 2003,
+  "startedAt": 1789556400,
+  "endedAt": 1791950399
+}, {
+  "id": 94160904,
+  "name": "パンプキン収穫ポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『くたばれ！ パンプキンファーム・スローター』\nで手に入れた、\nパンプキンの収穫量を表すポイント。",
+  "individuality": [{
+    "id": 11013
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94160904.png",
+  "background": "gold",
+  "priority": 94160904,
+  "dropPriority": 3004,
+  "startedAt": 1789556400,
+  "endedAt": 1791950399
+}, {
+  "id": 94161801,
+  "name": "3500万DL記念チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『3500万DL突破キャンペーン』で\n届けられたチケット。\nダ・ヴィンチ工房で対象の\n「★4(SR)サーヴァント」1騎と交換できる。\n\n※「特異点F」クリア後に交換可能となります。\n※交換期限は2026/9/11(金) 12:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94161801.png",
+  "background": "gold",
+  "priority": 94161801,
+  "dropPriority": 2001,
+  "startedAt": 1788339600,
+  "endedAt": 1789099199
+}, {
+  "id": 94162301,
+  "name": "東干し柿",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻版:盈月剣風帖』\nで手に入れた、ほどよく甘い干し柿。\n渋柿を干すと甘い干し柿に化けることは\n古くから知られており、\n江戸の冬の貴重な保存食となっている。",
+  "individuality": [{
+    "id": 11014
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94162301.png",
+  "background": "bronze",
+  "priority": 94162301,
+  "dropPriority": 2001,
+  "startedAt": 1791968400,
+  "endedAt": 1794369599
+}, {
+  "id": 94162302,
+  "name": "江戸むすび",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻版:盈月剣風帖』\nで手に入れた、焼きおむすび。\n江戸のおむすびは三角形が定番。\n焼くことで携帯性が増し、\n美味しくもなるという一石二鳥な一品。",
+  "individuality": [{
+    "id": 11015
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94162302.png",
+  "background": "silver",
+  "priority": 94162302,
+  "dropPriority": 2002,
+  "startedAt": 1791968400,
+  "endedAt": 1794369599
+}, {
+  "id": 94162303,
+  "name": "武蔵うどん",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『復刻版:盈月剣風帖』\nで手に入れた、野性味あふれる肉うどん。\n江戸一帯は古くは武蔵の国と呼ばれており、\n宮本武蔵の「武蔵」もこの地名に由来している。",
+  "individuality": [{
+    "id": 11016
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94162303.png",
+  "background": "gold",
+  "priority": 94162303,
+  "dropPriority": 2003,
+  "startedAt": 1791968400,
+  "endedAt": 1794369599
+}, {
+  "id": 94163901,
+  "name": "英霊極点交換チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『「FGO THE DRAMALOGUE\n-Cosmos in the Lostbelt-」\n公演記念キャンペーン』\nで届けられたチケット。\nダ・ヴィンチ工房で英霊極点概念礼装と交換できる。\n\n※交換期限は2026/11/13(金) 3:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94152401.png",
+  "background": "gold",
+  "priority": 94163901,
+  "dropPriority": 9001,
+  "startedAt": 1793350800,
+  "endedAt": 1794509999
+}, {
+  "id": 94164000,
+  "name": "MISOおでん",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ぐだぐだぷにぷにウォーズ！』\nで手に入れた、GUNMA名物のおでん。\nGUNMAで\"みそおでん\"と言ったら、\n一般的なおでんではなく\nこんにゃくに甘いみそだれをかけたもの。",
+  "individuality": [{
+    "id": 11017
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94164000.png",
+  "background": "bronze",
+  "priority": 94164000,
+  "dropPriority": 2000,
+  "startedAt": 1794394800,
+  "endedAt": 1796788799
+}, {
+  "id": 94164001,
+  "name": "SHIMONITAネギ",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ぐだぐだぷにぷにウォーズ！』\nで手に入れた、GUNMA名物のネギ。\n太くて短い姿が特徴。\nすき焼きや鍋物に最の高。",
+  "individuality": [{
+    "id": 11018
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94164001.png",
+  "background": "silver",
+  "priority": 94164001,
+  "dropPriority": 2001,
+  "startedAt": 1794394800,
+  "endedAt": 1796788799
+}, {
+  "id": 94164002,
+  "name": "YAKIまんじゅう",
+  "type": "eventItem",
+  "detail": "【イベント収集アイテム】\n『ぐだぐだぷにぷにウォーズ！』\nで手に入れた、GUNMA名物のまんじゅう。\n具の入っていない素まんじゅうに\n甘いみそだれを塗って焼いたもの。\n餡が入っているバージョンもある。\nGUNMAの民のソウルフード。",
+  "individuality": [{
+    "id": 11019
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94164002.png",
+  "background": "gold",
+  "priority": 94164002,
+  "dropPriority": 2002,
+  "startedAt": 1794394800,
+  "endedAt": 1796788799
+}, {
+  "id": 94164003,
+  "name": "GUNMA温泉ポイント",
+  "type": "eventPoint",
+  "detail": "【イベントポイント】\n『ぐだぐだぷにぷにウォーズ！』\nで手に入れた、\nGUNMAの温泉地を巡ることで\n得られるポイント。",
+  "individuality": [{
+    "id": 11020
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94164003.png",
+  "background": "silver",
+  "priority": 94164003,
+  "dropPriority": 3003,
+  "startedAt": 1794394800,
+  "endedAt": 1796788799
+}, {
+  "id": 94164004,
+  "name": "ヒラグモちゃん",
+  "type": "eventItem",
+  "uses": ["ascension"],
+  "detail": "【霊基再臨素材】\n『ぐだぐだぷにぷにウォーズ！』\nで手に入れた、弾正ちゃんが\nぶら下げている平蜘蛛。\nバッグっぽくぶら下げているが、\n伝説の古天明平蜘蛛そのものである。",
+  "individuality": [{
+    "id": 11021
+  }],
+  "icon": "https://static.atlasacademy.io/JP/Items/94164004.png",
+  "background": "gold",
+  "priority": 94164004,
+  "dropPriority": 2004,
+  "startedAt": 1794394800,
+  "endedAt": 1910876400
+}, {
+  "id": 94162101,
+  "name": "全世界1億DL突破記念チケット",
+  "type": "eventItem",
+  "detail": "【イベント交換アイテム】\n『全世界1億DL突破キャンペーン』で\n届けられたチケット。\nダ・ヴィンチ工房で対象の\n「★5(SSR)サーヴァント」1騎と交換できる。\n\n※「第一特異点 第1節」クリア後に交換可能となります。\n※交換期限は2026/12/14(月) 23:59までです。",
+  "icon": "https://static.atlasacademy.io/JP/Items/94162101.png",
+  "background": "gold",
+  "priority": 94164799,
+  "dropPriority": 2009,
+  "startedAt": 1794052800,
+  "endedAt": 1797260399
 }, {
   "id": 94088501,
   "name": "霊脈石",
@@ -25268,6 +30367,50 @@
   "dropPriority": 9000,
   "startedAt": 1733043600,
   "endedAt": 1735657199
+}, {
+  "id": 94140002,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 2025/1/31(金) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 100000000,
+  "dropPriority": 9000,
+  "startedAt": 1735657200,
+  "endedAt": 1738335599
+}, {
+  "id": 94142101,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 2025/2/28(金) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 100000000,
+  "dropPriority": 9000,
+  "startedAt": 1738400400,
+  "endedAt": 1740754799
+}, {
+  "id": 94143201,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 2025/5/31(土) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 100000000,
+  "dropPriority": 9000,
+  "startedAt": 1740819600,
+  "endedAt": 1748703599
+}, {
+  "id": 94146911,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 2025/12/31(水) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 100000000,
+  "dropPriority": 9000,
+  "startedAt": 1753866000,
+  "endedAt": 1767193199
 }, {
   "id": 94086301,
   "name": "星見のティーポット",
@@ -25434,6 +30577,127 @@
   "startedAt": 1733810400,
   "endedAt": 1734760799
 }, {
+  "id": 94564705,
+  "name": "Stargazer's Teapot",
+  "type": "friendshipUpItem",
+  "detail": "\"Bond Boost Item\"\nDoubles Bond gained for entire party (including sub-members) when completing quests.\n(Not consumed during quests where Bond cannot be obtained)\n*Can be used until 2025/12/26 19:59 PST",
+  "icon": "https://static.atlasacademy.io/NA/Items/94065901.png",
+  "background": "silver",
+  "priority": 100000001,
+  "dropPriority": 9001,
+  "startedAt": 1764907200,
+  "endedAt": 1766807999
+}, {
+  "id": 94564706,
+  "name": "Stargazer's Teapot",
+  "type": "friendshipUpItem",
+  "detail": "\"Bond Boost Item\"\nDoubles Bond gained for entire party (including sub-members) when completing quests.\n(Not consumed during quests where Bond cannot be obtained)\n*Can be used until 2026/10/31 16:59 PDT",
+  "icon": "https://static.atlasacademy.io/NA/Items/94065901.png",
+  "background": "silver",
+  "priority": 100000002,
+  "dropPriority": 9002,
+  "startedAt": 1788235200,
+  "endedAt": 1793491199
+}, {
+  "id": 94154811,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 2026/4/7(火) 12:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000000,
+  "dropPriority": 9000,
+  "startedAt": 1770368400,
+  "endedAt": 1775534399
+}, {
+  "id": 94155501,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 2026/5/31(日) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000001,
+  "dropPriority": 9001,
+  "startedAt": 1774861200,
+  "endedAt": 1780239599
+}, {
+  "id": 94157901,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000002,
+  "dropPriority": 9002,
+  "startedAt": 1777561200,
+  "endedAt": 1782831599
+}, {
+  "id": 94158601,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000003,
+  "dropPriority": 9003,
+  "startedAt": 1780239600,
+  "endedAt": 1785509999
+}, {
+  "id": 94158701,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000004,
+  "dropPriority": 9004,
+  "startedAt": 1782831600,
+  "endedAt": 1788188399
+}, {
+  "id": 94160401,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000005,
+  "dropPriority": 9005,
+  "startedAt": 1785510000,
+  "endedAt": 1790780399
+}, {
+  "id": 94161401,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000006,
+  "dropPriority": 9006,
+  "startedAt": 1788188400,
+  "endedAt": 1793458799
+}, {
+  "id": 94163601,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000007,
+  "dropPriority": 9007,
+  "startedAt": 1790780400,
+  "endedAt": 1796050799
+}, {
+  "id": 94164801,
+  "name": "霊脈石",
+  "type": "continueItem",
+  "detail": "【コンティニューアイテム】\n メインストーリーのバトルにおいて\n パーティ全滅時に使用することで、\n パーティを全員復活させることができる。\n \n ※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94054401.png",
+  "background": "gold",
+  "priority": 150000008,
+  "dropPriority": 9008,
+  "startedAt": 1793458800,
+  "endedAt": 1798729199
+}, {
   "id": 94137702,
   "name": "星見のティーポット",
   "type": "friendshipUpItem",
@@ -25466,6 +30730,292 @@
   "dropPriority": 9002,
   "startedAt": 1732978800,
   "endedAt": 1738335599
+}, {
+  "id": 694138203,
+  "name": "별을 보는 자의 티포트",
+  "type": "friendshipUpItem",
+  "detail": "【인연 부스트 아이템】\n\n퀘스트 클리어 시 파티 전체(후열 포함)의\n인연 포인트 획득량을 2배로 한다.\n\n※ 인연 포인트를 획득할 수 없는 퀘스트에서는 \n소비되지 않습니다.\n\n※ 사용 기한 : 2026/10/31(토) 23:59까지",
+  "icon": "https://static.atlasacademy.io/KR/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000002,
+  "dropPriority": 9002,
+  "startedAt": 1790190000,
+  "endedAt": 1793458799
+}, {
+  "id": 94138203,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/2/28(金) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000003,
+  "dropPriority": 9003,
+  "startedAt": 1735657200,
+  "endedAt": 1740754799
+}, {
+  "id": 94138204,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/3/31(月) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000004,
+  "dropPriority": 9004,
+  "startedAt": 1738335600,
+  "endedAt": 1743433199
+}, {
+  "id": 94138205,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/4/30(水) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000005,
+  "dropPriority": 9005,
+  "startedAt": 1740754800,
+  "endedAt": 1746025199
+}, {
+  "id": 94138207,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/5/31(土) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000006,
+  "dropPriority": 9006,
+  "startedAt": 1743325200,
+  "endedAt": 1748703599
+}, {
+  "id": 694138208,
+  "name": "별을 보는 자의 티포트",
+  "type": "friendshipUpItem",
+  "detail": "【인연 부스트 아이템】\n\n퀘스트 클리어 시 파티 전체(후열 포함)의\n인연 포인트 획득량을 2배로 한다.\n\n※인연 포인트를 획득할 수 없는 퀘스트에서는 \n소비되지 않습니다.\n\n※사용 기한 : ~ 2027/01/31(일) 23:59까지",
+  "icon": "https://static.atlasacademy.io/KR/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000006,
+  "dropPriority": 9006,
+  "startedAt": 1795057200,
+  "endedAt": 1801407599
+}, {
+  "id": 94138206,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/5/31(土) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000007,
+  "dropPriority": 9007,
+  "startedAt": 1743433200,
+  "endedAt": 1748703599
+}, {
+  "id": 94138208,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/6/30(月) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000008,
+  "dropPriority": 9008,
+  "startedAt": 1746025200,
+  "endedAt": 1751295599
+}, {
+  "id": 94138209,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/9/30(火) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000009,
+  "dropPriority": 9009,
+  "startedAt": 1748703600,
+  "endedAt": 1759244399
+}, {
+  "id": 94138210,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/9/30(火) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000010,
+  "dropPriority": 9010,
+  "startedAt": 1751295600,
+  "endedAt": 1759244399
+}, {
+  "id": 94138211,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/9/30(火) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000011,
+  "dropPriority": 9011,
+  "startedAt": 1753470000,
+  "endedAt": 1759244399
+}, {
+  "id": 94138212,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/10/31(金) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000012,
+  "dropPriority": 9012,
+  "startedAt": 1756652400,
+  "endedAt": 1761922799
+}, {
+  "id": 94138213,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/11/30(日) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000013,
+  "dropPriority": 9013,
+  "startedAt": 1759244400,
+  "endedAt": 1764514799
+}, {
+  "id": 94138214,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2025/12/31(水) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000014,
+  "dropPriority": 9014,
+  "startedAt": 1761901200,
+  "endedAt": 1767193199
+}, {
+  "id": 94138215,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2026/1/31(土) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000015,
+  "dropPriority": 9015,
+  "startedAt": 1764514800,
+  "endedAt": 1769871599
+}, {
+  "id": 94138216,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2026/2/28(土) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000016,
+  "dropPriority": 9016,
+  "startedAt": 1767193200,
+  "endedAt": 1772290799
+}, {
+  "id": 94138217,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2026/3/31(火) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000017,
+  "dropPriority": 9017,
+  "startedAt": 1769871600,
+  "endedAt": 1774969199
+}, {
+  "id": 94138218,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2026/4/30(木) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000018,
+  "dropPriority": 9018,
+  "startedAt": 1772290800,
+  "endedAt": 1777561199
+}, {
+  "id": 94138219,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 2026/5/31(日) 23:59",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000019,
+  "dropPriority": 9019,
+  "startedAt": 1774969200,
+  "endedAt": 1780239599
+}, {
+  "id": 94138220,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000020,
+  "dropPriority": 9020,
+  "startedAt": 1777561200,
+  "endedAt": 1782831599
+}, {
+  "id": 94138221,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000021,
+  "dropPriority": 9021,
+  "startedAt": 1780239600,
+  "endedAt": 1785509999
+}, {
+  "id": 94138222,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000022,
+  "dropPriority": 9022,
+  "startedAt": 1782831600,
+  "endedAt": 1788188399
+}, {
+  "id": 94138223,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000023,
+  "dropPriority": 9023,
+  "startedAt": 1784919600,
+  "endedAt": 1790780399
+}, {
+  "id": 94138224,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000024,
+  "dropPriority": 9024,
+  "startedAt": 1788188400,
+  "endedAt": 1793458799
+}, {
+  "id": 94138225,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000025,
+  "dropPriority": 9025,
+  "startedAt": 1790780400,
+  "endedAt": 1796050799
+}, {
+  "id": 94138226,
+  "name": "星見のティーポット",
+  "type": "friendshipUpItem",
+  "detail": "【絆ブーストアイテム】\nクエストクリア時のパーティ全体(控え含む)の\n絆獲得量を2倍にする。\n(絆を獲得できないクエストでは消費されない)\n\n※使用期限 [endedAt]",
+  "icon": "https://static.atlasacademy.io/JP/Items/94065901.png",
+  "background": "silver",
+  "priority": 200000026,
+  "dropPriority": 9026,
+  "startedAt": 1793458800,
+  "endedAt": 1798729199
 }, {
   "id": 990000000,
   "name": "期間限定★5サーヴァントコイン（補填）",

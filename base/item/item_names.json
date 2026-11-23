@@ -51,15 +51,29 @@
   "10月交換券(2023)": {
     "JP": null,
     "CN": "10月兑换券(2024)",
-    "TW": "10月交換券(2023 JP)",
-    "NA": "Exchange Ticket (OCT 2023)",
-    "KR": null
+    "TW": "7月兌換券(2025)",
+    "NA": "Exchange Ticket (OCT 2025)",
+    "KR": "10월 로그인 보너스 교환티켓"
   },
   "10月交換券(2024)": {
     "JP": null,
-    "CN": "10月交换券(2024 JP)",
-    "TW": "10月交換券(2024 JP)",
-    "NA": "Exchange Ticket (OCT 2024)",
+    "CN": "10月兑换券(2025)",
+    "TW": "7月兌換券(2026)",
+    "NA": "Exchange Ticket (OCT 2026)",
+    "KR": "10월 로그인 보너스 교환티켓"
+  },
+  "10月交換券(2025)": {
+    "JP": null,
+    "CN": "10月兑换券(2026)",
+    "TW": "10月交換券(2025 JP)",
+    "NA": "Exchange Ticket (OCT 2025)",
+    "KR": null
+  },
+  "10月交換券(2026)": {
+    "JP": null,
+    "CN": "10月交换券(2026 JP)",
+    "TW": "10月交換券(2026 JP)",
+    "NA": "Exchange Ticket (OCT 2026)",
     "KR": null
   },
   "11月交換券(2017)": {
@@ -107,15 +121,29 @@
   "11月交換券(2023)": {
     "JP": null,
     "CN": "11月兑换券(2024)",
-    "TW": "11月交換券(2023 JP)",
-    "NA": "Exchange Ticket (NOV 2023)",
-    "KR": null
+    "TW": "8月兌換券(2025)",
+    "NA": "Exchange Ticket (NOV 2025)",
+    "KR": "11월 로그인 보너스 교환티켓"
   },
   "11月交換券(2024)": {
     "JP": null,
-    "CN": "11月交换券(2024 JP)",
-    "TW": "11月交換券(2024 JP)",
-    "NA": "Exchange Ticket (NOV 2024)",
+    "CN": "11月兑换券(2025)",
+    "TW": "8月兌換券(2026)",
+    "NA": "Exchange Ticket (NOV 2026)",
+    "KR": "11월 로그인 보너스 교환티켓"
+  },
+  "11月交換券(2025)": {
+    "JP": null,
+    "CN": "11月兑换券(2026)",
+    "TW": "11月交換券(2025 JP)",
+    "NA": "Exchange Ticket (NOV 2025)",
+    "KR": null
+  },
+  "11月交換券(2026)": {
+    "JP": null,
+    "CN": "11月交换券(2026 JP)",
+    "TW": "11月交換券(2026 JP)",
+    "NA": null,
     "KR": null
   },
   "123ダイス": {
@@ -170,15 +198,22 @@
   "12月交換券(2023)": {
     "JP": null,
     "CN": "12月兑换券(2024)",
-    "TW": "12月交換券(2023 JP)",
-    "NA": "Exchange Ticket (DEC 2023)",
-    "KR": null
+    "TW": "9月兌換券(2025)",
+    "NA": "Exchange Ticket (DEC 2025)",
+    "KR": "12월 로그인 보너스 교환티켓"
   },
   "12月交換券(2024)": {
     "JP": null,
-    "CN": "12月交换券(2024 JP)",
-    "TW": "12月交換券(2024 JP)",
-    "NA": "Exchange Ticket (DEC 2024)",
+    "CN": "12月兑换券(2025)",
+    "TW": "9月兌換券(2026)",
+    "NA": "Exchange Ticket (DEC 2026)",
+    "KR": "12월 로그인 보너스 교환티켓"
+  },
+  "12月交換券(2025)": {
+    "JP": null,
+    "CN": "12月兑换券(2026)",
+    "TW": "12月交換券(2025 JP)",
+    "NA": "Exchange Ticket (DEC 2025)",
     "KR": null
   },
   "1500万DL記念チケット": {
@@ -234,14 +269,28 @@
     "JP": null,
     "CN": "1月兑换券(2024)",
     "TW": "10月交換券(2024)",
-    "NA": "Exchange Ticket (JAN 2023)",
+    "NA": "Exchange Ticket (JAN 2025)",
     "KR": "1월 로그인 보너스 교환티켓"
   },
   "1月交換券(2024)": {
     "JP": null,
     "CN": "1月兑换券(2025)",
-    "TW": "1月交換券(2024 JP)",
-    "NA": "Exchange Ticket (JAN 2024)",
+    "TW": "10月兌換券(2025)",
+    "NA": "Exchange Ticket (JAN 2026)",
+    "KR": "1월 로그인 보너스 교환티켓"
+  },
+  "1月交換券(2025)": {
+    "JP": null,
+    "CN": "1月兑换券(2026)",
+    "TW": "10月兌換券(2026)",
+    "NA": "Exchange Ticket (JAN 2025)",
+    "KR": null
+  },
+  "1月交換券(2026)": {
+    "JP": null,
+    "CN": "1月交换券(2026 JP)",
+    "TW": "1月交換券(2026 JP)",
+    "NA": "Exchange Ticket (JAN 2026)",
     "KR": null
   },
   "2000万DL記念チケット": {
@@ -254,9 +303,16 @@
   "2024年お正月限定素材交換券": {
     "JP": null,
     "CN": "2025年新年限定素材兑换券",
-    "TW": "2024年新年限定素材交換券",
-    "NA": "2024 New Year's Limited Material Exchange Ticket",
-    "KR": null
+    "TW": "2025年新年限定素材兌換券",
+    "NA": "2026 New Year's Limited Material Exchange Ticket",
+    "KR": "가을 축제 기념 특별 재료 교환권"
+  },
+  "2025年お正月限定素材交換券": {
+    "JP": null,
+    "CN": "2026年新年限定素材兑换券",
+    "TW": "2026年新年限定素材兌換券",
+    "NA": "2025 New Year's Limited Material Exchange Ticket",
+    "KR": "2026 여름 축제 특별 재료 교환권"
   },
   "2500万DL記念チケット〔サーヴァント〕": {
     "JP": null,
@@ -318,21 +374,42 @@
     "JP": null,
     "CN": "2月兑换券(2024)",
     "TW": "11月兌換券(2024)",
-    "NA": "Exchange Ticket (FEB 2023)",
-    "KR": null
+    "NA": "Exchange Ticket (FEB 2025)",
+    "KR": "2월 로그인 보너스 교환티켓"
   },
   "2月交換券(2024)": {
     "JP": null,
-    "CN": "2月交换券(2024 JP)",
-    "TW": "2月交換券(2024 JP)",
-    "NA": "Exchange Ticket (FEB 2024)",
+    "CN": "2月兑换券(2025)",
+    "TW": "11月兌換券(2025)",
+    "NA": "Exchange Ticket (FEB 2026)",
+    "KR": "2월 로그인 보너스 교환티켓"
+  },
+  "2月交換券(2025)": {
+    "JP": null,
+    "CN": "2月兑换券(2026)",
+    "TW": "11月兌換券(2026)",
+    "NA": "Exchange Ticket (FEB 2025)",
+    "KR": null
+  },
+  "2月交換券(2026)": {
+    "JP": null,
+    "CN": "2月交换券(2026 JP)",
+    "TW": "2月交換券(2026 JP)",
+    "NA": "Exchange Ticket (FEB 2026)",
     "KR": null
   },
   "3000万DL記念チケット": {
     "JP": null,
     "CN": "3000万DL纪念券",
-    "TW": "3000萬DL紀念券",
-    "NA": "30 Million Downloads Celebration Ticket",
+    "TW": "迦勒底小暑紀念券",
+    "NA": "25 Million Downloads Celebration Ticket",
+    "KR": "가정의 달 기념 티켓"
+  },
+  "3500万DL記念チケット": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "3ゾロダイス": {
@@ -381,14 +458,28 @@
     "JP": null,
     "CN": "3月兑换券(2024)",
     "TW": "12月兌換券(2024)",
-    "NA": "Exchange Ticket (MAR 2023)",
-    "KR": null
+    "NA": "Exchange Ticket (MAR 2025)",
+    "KR": "3월 로그인 보너스 교환티켓"
   },
   "3月交換券(2024)": {
     "JP": null,
-    "CN": "3月交换券(2024 JP)",
-    "TW": "3月交換券(2024 JP)",
-    "NA": "Exchange Ticket (MAR 2024)",
+    "CN": "3月兑换券(2025)",
+    "TW": "12月兌換券(2025)",
+    "NA": "Exchange Ticket (MAR 2026)",
+    "KR": "3월 로그인 보너스 교환티켓"
+  },
+  "3月交換券(2025)": {
+    "JP": null,
+    "CN": "3月兑换券(2026)",
+    "TW": "12月兌換券(2026)",
+    "NA": "Exchange Ticket (MAR 2025)",
+    "KR": null
+  },
+  "3月交換券(2026)": {
+    "JP": null,
+    "CN": "3月交换券(2026 JP)",
+    "TW": "3月交換券(2026 JP)",
+    "NA": "Exchange Ticket (MAR 2026)",
     "KR": null
   },
   "456ダイス": {
@@ -437,14 +528,28 @@
     "JP": null,
     "CN": "4月兑换券(2024)",
     "TW": "1月兌換券(2025)",
-    "NA": "Exchange Ticket (APR 2023)",
-    "KR": null
+    "NA": "Exchange Ticket (APR 2025)",
+    "KR": "4월 로그인 보너스 교환티켓"
   },
   "4月交換券(2024)": {
     "JP": null,
-    "CN": "4月交换券(2024 JP)",
-    "TW": "4月交換券(2024 JP)",
-    "NA": "Exchange Ticket (APR 2024)",
+    "CN": "4月兑换券(2025)",
+    "TW": "1月兌換券(2026)",
+    "NA": "Exchange Ticket (APR 2026)",
+    "KR": "4월 로그인 보너스 교환티켓"
+  },
+  "4月交換券(2025)": {
+    "JP": null,
+    "CN": "4月兑换券(2026)",
+    "TW": "1月兌換券(2027)",
+    "NA": "Exchange Ticket (APR 2025)",
+    "KR": null
+  },
+  "4月交換券(2026)": {
+    "JP": null,
+    "CN": "4月交换券(2026 JP)",
+    "TW": "4月交換券(2026 JP)",
+    "NA": "Exchange Ticket (APR 2026)",
     "KR": null
   },
   "5月交換券(2018)": {
@@ -486,14 +591,28 @@
     "JP": null,
     "CN": "5月兑换券(2024)",
     "TW": "2月兌換券(2025)",
-    "NA": "Exchange Ticket (MAY 2023)",
-    "KR": null
+    "NA": "Exchange Ticket (MAY 2025)",
+    "KR": "5월 로그인 보너스 교환티켓"
   },
   "5月交換券(2024)": {
     "JP": null,
-    "CN": "5月交换券(2024 JP)",
-    "TW": "5月交換券(2024 JP)",
-    "NA": "Exchange Ticket (MAY 2024)",
+    "CN": "5月兑换券(2025)",
+    "TW": "2月兌換券(2026)",
+    "NA": "Exchange Ticket (MAY 2026)",
+    "KR": "5월 로그인 보너스 교환티켓"
+  },
+  "5月交換券(2025)": {
+    "JP": null,
+    "CN": "5月兑换券(2026)",
+    "TW": "2月兌換券(2027)",
+    "NA": "Exchange Ticket (MAY 2025)",
+    "KR": null
+  },
+  "5月交換券(2026)": {
+    "JP": null,
+    "CN": "5月交换券(2026 JP)",
+    "TW": "5月交換券(2026 JP)",
+    "NA": "Exchange Ticket (MAY 2026)",
     "KR": null
   },
   "6月交換券(2018)": {
@@ -535,14 +654,28 @@
     "JP": null,
     "CN": "6月兑换券(2024)",
     "TW": "3月兌換券(2025)",
-    "NA": "Exchange Ticket (JUN 2023)",
-    "KR": null
+    "NA": "Exchange Ticket (JUN 2025)",
+    "KR": "6월 로그인 보너스 교환티켓"
   },
   "6月交換券(2024)": {
     "JP": null,
-    "CN": "6月交换券(2024 JP)",
-    "TW": "6月交換券(2024 JP)",
-    "NA": "Exchange Ticket (JUN 2024)",
+    "CN": "6月兑换券(2025)",
+    "TW": "3月兌換券(2026)",
+    "NA": "Exchange Ticket (JUN 2026)",
+    "KR": "6월 로그인 보너스 교환티켓"
+  },
+  "6月交換券(2025)": {
+    "JP": null,
+    "CN": "6月兑换券(2026)",
+    "TW": "3月兌換券(2027)",
+    "NA": "Exchange Ticket (JUN 2025)",
+    "KR": null
+  },
+  "6月交換券(2026)": {
+    "JP": null,
+    "CN": "6月交换券(2026 JP)",
+    "TW": "6月交換券(2026 JP)",
+    "NA": "Exchange Ticket (JUN 2026)",
     "KR": null
   },
   "7月交換券(2018)": {
@@ -576,22 +709,36 @@
   "7月交換券(2022)": {
     "JP": null,
     "CN": "FES2024预热兑换券Ⅱ",
-    "TW": "暫時廢用",
+    "TW": "春節驚喜材料兌換券Ⅰ",
     "NA": "Exchange Ticket (JUL 2024)",
     "KR": "7월 로그인 보너스 교환티켓"
   },
   "7月交換券(2023)": {
     "JP": null,
     "CN": "7月兑换券(2024)",
-    "TW": "7月交換券(2023 JP)",
-    "NA": "Exchange Ticket (JUL 2023)",
-    "KR": null
+    "TW": "4月兌換券(2025)",
+    "NA": "Exchange Ticket (JUL 2025)",
+    "KR": "7월 로그인 보너스 교환티켓"
   },
   "7月交換券(2024)": {
     "JP": null,
-    "CN": "7月交换券(2024 JP)",
-    "TW": "7月交換券(2024 JP)",
-    "NA": "Exchange Ticket (JUL 2024)",
+    "CN": "7月兑换券(2025)",
+    "TW": "4月兌換券(2026)",
+    "NA": "Exchange Ticket (JUL 2026)",
+    "KR": "7월 로그인 보너스 교환티켓"
+  },
+  "7月交換券(2025)": {
+    "JP": null,
+    "CN": "7月兑换券(2026)",
+    "TW": "4月兌換券(2027)",
+    "NA": "Exchange Ticket (JUL 2025)",
+    "KR": null
+  },
+  "7月交換券(2026)": {
+    "JP": null,
+    "CN": "7月交换券(2026 JP)",
+    "TW": "7月交換券(2026 JP)",
+    "NA": "Exchange Ticket (JUL 2026)",
     "KR": null
   },
   "8月交換券(2017)": {
@@ -632,22 +779,36 @@
   "8月交換券(2022)": {
     "JP": null,
     "CN": "FES2024预热兑换券Ⅲ",
-    "TW": "暫時廢用",
+    "TW": "春節驚喜材料兌換券Ⅱ",
     "NA": "Exchange Ticket (AUG 2024)",
     "KR": "8월 로그인 보너스 교환티켓"
   },
   "8月交換券(2023)": {
     "JP": null,
     "CN": "8月兑换券(2024)",
-    "TW": "8月交換券(2023 JP)",
-    "NA": "Exchange Ticket (AUG 2023)",
-    "KR": null
+    "TW": "5月兌換券(2025)",
+    "NA": "Exchange Ticket (AUG 2025)",
+    "KR": "8월 로그인 보너스 교환티켓"
   },
   "8月交換券(2024)": {
     "JP": null,
-    "CN": "8月交换券(2024 JP)",
-    "TW": "8月交換券(2024 JP)",
-    "NA": "Exchange Ticket (AUG 2024)",
+    "CN": "8月兑换券(2025)",
+    "TW": "5月兌換券(2026)",
+    "NA": "Exchange Ticket (AUG 2026)",
+    "KR": "8월 로그인 보너스 교환티켓"
+  },
+  "8月交換券(2025)": {
+    "JP": null,
+    "CN": "8月兑换券(2026)",
+    "TW": "8月交換券(2025 JP)",
+    "NA": "Exchange Ticket (AUG 2025)",
+    "KR": null
+  },
+  "8月交換券(2026)": {
+    "JP": null,
+    "CN": "8月交换券(2026 JP)",
+    "TW": "8月交換券(2026 JP)",
+    "NA": "Exchange Ticket (AUG 2026)",
     "KR": null
   },
   "9月交換券(2017)": {
@@ -695,15 +856,29 @@
   "9月交換券(2023)": {
     "JP": null,
     "CN": "9月兑换券(2024)",
-    "TW": "9月交換券(2023 JP)",
-    "NA": "Exchange Ticket (SEP 2023)",
-    "KR": null
+    "TW": "6月兌換券(2025)",
+    "NA": "Exchange Ticket (SEP 2025)",
+    "KR": "9월 로그인 보너스 교환티켓"
   },
   "9月交換券(2024)": {
     "JP": null,
-    "CN": "9月交换券(2024 JP)",
-    "TW": "9月交換券(2024 JP)",
-    "NA": "Exchange Ticket (SEP 2024)",
+    "CN": "9月兑换券(2025)",
+    "TW": "6月兌換券(2026)",
+    "NA": "Exchange Ticket (SEP 2026)",
+    "KR": "9월 로그인 보너스 교환티켓"
+  },
+  "9月交換券(2025)": {
+    "JP": null,
+    "CN": "9月兑换券(2026)",
+    "TW": "9月交換券(2025 JP)",
+    "NA": "Exchange Ticket (SEP 2025)",
+    "KR": null
+  },
+  "9月交換券(2026)": {
+    "JP": null,
+    "CN": "9月交换券(2026 JP)",
+    "TW": "9月交換券(2026 JP)",
+    "NA": "Exchange Ticket (SEP 2026)",
     "KR": null
   },
   "AUOくじ": {
@@ -737,35 +912,35 @@
   "CBC2016特別招待状": {
     "JP": null,
     "CN": "CBC2017特别邀请函",
-    "TW": "CBC2017特別邀請函",
+    "TW": "CBC2018特別邀請函",
     "NA": "CBC2018 Special Invitation",
-    "KR": "CBC 2018 특별초대장"
+    "KR": "CBC 2018 특별 초대장"
   },
   "CBC2017特別招待状": {
     "JP": null,
     "CN": "CBC2018特别邀请函",
     "TW": "CBC2018特別邀請函",
     "NA": "CBC2019 Special Invitation",
-    "KR": "CBC 2019 특별초대장"
+    "KR": "CBC 2019 특별 초대장"
   },
   "CBC2018特別招待状": {
     "JP": null,
     "CN": "CBC2019特别邀请函",
     "TW": "CBC2019特別邀請函",
     "NA": "CBC 2020 Special Invitation",
-    "KR": "CBC 2020 특별초대장"
+    "KR": "CBC 2020 특별 초대장"
   },
   "CBC2019特別招待状": {
     "JP": null,
     "CN": "CBC2020特别邀请函",
-    "TW": "CBC2021特別邀請函",
+    "TW": "CBC2020特別邀請函",
     "NA": "CBC2021 Special Invitation",
-    "KR": "CBC 2021 특별초대장"
+    "KR": "CBC 2021 특별 초대장"
   },
   "CBC2020特別招待状": {
     "JP": null,
     "CN": "CBC2021特别邀请函",
-    "TW": "CBC2022特別邀請函",
+    "TW": "CBC2021特別邀請函",
     "NA": "CBC 2022 Special Invitation",
     "KR": "CBC 2022 특별 초대장"
   },
@@ -780,14 +955,28 @@
     "JP": null,
     "CN": "CBC2024特别优待券",
     "TW": "CBC2024特別優待券",
-    "NA": "CBC2023 Special Coupon",
+    "NA": "CBC 2025 Shareholder Benefits Ticket",
     "KR": "CBC 2024 특별 우대권"
   },
   "CBC2024特別交換券": {
     "JP": null,
-    "CN": "CBC2024特别交换券",
-    "TW": "CBC2024特別交換券",
-    "NA": "CBC2024 Special Exchange Ticket",
+    "CN": "CBC2025特别兑换券",
+    "TW": "CBC2025特別兌換券",
+    "NA": "CBC 2026 Special Exchange Ticket",
+    "KR": "CBC 2025 특별 교환권"
+  },
+  "CBC2025特別交換券": {
+    "JP": null,
+    "CN": "CBC2026特别兑换券",
+    "TW": "CBC2026特別兌換券",
+    "NA": "CBC2025 Special Exchange Ticket",
+    "KR": "CBC 2026 특별 교환권"
+  },
+  "CBC2026特別交換券": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "EXTELLAチケット": {
@@ -803,6 +992,83 @@
     "TW": "E反應器",
     "NA": "E Reactor",
     "KR": "E 리액터"
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔ALL〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔ALL〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔ALL〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (All)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔アサシン〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Assassin〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Assassin〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Assassin)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔アーチャー〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Archer〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Archer〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Archer)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔エクストラⅠ〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔额外职阶Ⅰ〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Extra Ⅰ〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Extra I)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔エクストラⅡ〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔额外职阶Ⅱ〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Extra Ⅱ〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Extra II)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔キャスター〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Caster〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Caster〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Caster)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔セイバー〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Saber〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Saber〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Saber)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔バーサーカー〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Berserker〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Berserker〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Berserker)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔ライダー〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Rider〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Rider〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Rider)",
+    "KR": null
+  },
+  "FGO 10th Anniversary 英霊祝装チケット〔ランサー〕": {
+    "JP": null,
+    "CN": "FGO 10th Anniversary 英灵祝装兑换券〔Lancer〕",
+    "TW": "FGO 10週年英靈祝裝兌換券〔Lancer〕",
+    "NA": "FGO 10th Anniversary Heroic Spirit Celebratory Attire Ticket (Lancer)",
+    "KR": null
+  },
+  "FGO 11th Anniversary 英霊学装チケット": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "FGO 5th Anniversary 英霊紀行チケット": {
     "JP": null,
@@ -836,15 +1102,15 @@
     "JP": null,
     "CN": "FGO 8th Anniversary 英灵催装兑换券",
     "TW": "FGO 8th Anniversary 英靈催裝兌換券",
-    "NA": "FGO 8th Anniversary Event Portrait Ticket",
-    "KR": null
+    "NA": "FGO 8th Anniversary Celebration Portrait Ticket",
+    "KR": "2025 봄의 축제 영령최장 티켓"
   },
   "FGO 9th Anniversary 英霊博装チケット": {
     "JP": null,
     "CN": "FGO 9th Anniversary 英灵博装兑换券",
     "TW": "FGO 9th Anniversary 英靈博裝兌換券",
-    "NA": "FGO 9th Anniversary Exhibition Attire Ticket",
-    "KR": null
+    "NA": "FGO 9th Anniversary Expo Portrait Ticket",
+    "KR": "2026 봄의 축제 영령박장 티켓"
   },
   "FGO Fes. 2017 英霊正装チケット": {
     "JP": null,
@@ -870,9 +1136,16 @@
   "Fate/stay night 20th記念特別交換チケット": {
     "JP": null,
     "CN": "「Fate/stay night REMASTERED」纪念特别兑换券",
-    "TW": "「Fate/stay night REMASTERED」發售紀念特別兌換券",
+    "TW": "「Fate/stay night REMASTERED」紀念特別兌換券",
     "NA": "\"Fate/stay night\" 20th Anniversary Special Exchange Ticket",
     "KR": "Fate/stay night 20주년 기념 특별 교환 티켓"
+  },
+  "GUNMA温泉ポイント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "KP": {
     "JP": null,
@@ -881,12 +1154,75 @@
     "NA": "KP",
     "KR": "KP"
   },
+  "MISOおでん": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "OVER THE SAME SKY 英霊星行チケット〔AUGUST〕": {
+    "JP": null,
+    "CN": "OVER THE SAME SKY 英灵星行兑换券〔AUGUST〕",
+    "TW": "OVER THE SAME SKY 英靈星行券〔8月〕",
+    "NA": "OVER THE SAME SKY Heroic Spirit Stellar Journey Ticket (August)",
+    "KR": null
+  },
+  "OVER THE SAME SKY 英霊星行チケット〔JULY〕": {
+    "JP": null,
+    "CN": "OVER THE SAME SKY 英灵星行兑换券〔JULY〕",
+    "TW": "OVER THE SAME SKY 英靈星行券〔7月〕",
+    "NA": "OVER THE SAME SKY Heroic Spirit Stellar Journey Ticket (July)",
+    "KR": null
+  },
+  "OVER THE SAME SKY 英霊星行チケット〔JUNE〕": {
+    "JP": null,
+    "CN": "OVER THE SAME SKY 英灵星行兑换券〔JUNE〕",
+    "TW": "OVER THE SAME SKY 英靈星行兌換券〔JUNE〕",
+    "NA": "OVER THE SAME SKY Spirit Star Travel Ticket (June)",
+    "KR": null
+  },
+  "OVER THE SAME SKY 英霊星行チケット〔NOVEMBER〕": {
+    "JP": null,
+    "CN": "OVER THE SAME SKY 英灵星行兑换券〔NOVEMBER〕",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "OVER THE SAME SKY 英霊星行チケット〔OCTOBER〕": {
+    "JP": null,
+    "CN": "OVER THE SAME SKY 英灵星行兑换券〔OCTOBER〕",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "OVER THE SAME SKY 英霊星行チケット〔SEPTEMBER〕": {
+    "JP": null,
+    "CN": "OVER THE SAME SKY 英灵星行兑换券〔SEPTEMBER〕",
+    "TW": null,
+    "NA": "OVER THE SAME SKY Heroic Spirit Stellar Journey Ticket (September)",
+    "KR": null
+  },
   "QP": {
     "JP": null,
     "CN": "QP",
     "TW": "QP",
     "NA": "QP",
     "KR": "QP"
+  },
+  "SHIMONITAネギ": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "Stargazer's Teapot": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "TVアニメ「FGOバビロニア」放送記念チケット": {
     "JP": null,
@@ -901,6 +1237,20 @@
     "TW": "TV動畫「FGO巴比倫尼亞」★4從者兌換券",
     "NA": "Babylonia Anime Release Campaign: Part Two Ticket",
     "KR": "‘FGO - 바빌로니아’ 기념 소환티켓"
+  },
+  "YAKIまんじゅう": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "あつあつ湯豆腐": {
+    "JP": null,
+    "CN": "热乎乎汤豆腐",
+    "TW": null,
+    "NA": "Hot Tofu",
+    "KR": null
   },
   "いたずらコウモリ": {
     "JP": null,
@@ -918,31 +1268,52 @@
   },
   "いわくつきの御札": {
     "JP": null,
-    "CN": "来历神秘的符札",
-    "TW": "帶有咒語的神符",
-    "NA": "Talisman with a Shady History",
+    "CN": "有来历的符纸",
+    "TW": "有隱情的符紙",
+    "NA": "Shady Talisman",
+    "KR": "사연 있는 부적"
+  },
+  "うちなーお肉盛り": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "うちなー海鮮盛り": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "うちなー野菜盛り": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "おおきなキャンディー": {
     "JP": null,
-    "CN": "大大糖果",
-    "TW": "大大糖果",
-    "NA": null,
-    "KR": null
+    "CN": "巨大的糖果",
+    "TW": "巨大的糖果",
+    "NA": "Big Candy",
+    "KR": "커다란 캔디"
   },
   "おおきなクッキー": {
     "JP": null,
-    "CN": "大大饼干",
-    "TW": "大大餅乾",
-    "NA": null,
-    "KR": null
+    "CN": "巨大的饼干",
+    "TW": "巨大的餅乾",
+    "NA": "Big Cookie",
+    "KR": "커다란 쿠키"
   },
   "おおきなケーキ": {
     "JP": null,
-    "CN": "大大蛋糕",
-    "TW": "大大蛋糕",
-    "NA": null,
-    "KR": null
+    "CN": "巨大的蛋糕",
+    "TW": "巨大的蛋糕",
+    "NA": "Big Cake",
+    "KR": "커다란 케이크"
   },
   "おおぶり蛤": {
     "JP": null,
@@ -953,9 +1324,30 @@
   },
   "おしおきチョーカー": {
     "JP": null,
-    "CN": "惩罚颈环",
-    "TW": "懲罰頸圈",
+    "CN": "惩罚项圈",
+    "TW": "懲罰項圈",
     "NA": "Punishment Choker",
+    "KR": "징계 초커"
+  },
+  "おしごとウォレット": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "おしごとストラップ": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "おしごとバンド": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "おたまステッキ": {
@@ -986,6 +1378,13 @@
     "NA": "Treasure Points",
     "KR": "보물 포인트"
   },
+  "お正月2026交換券": {
+    "JP": null,
+    "CN": "正月2026交换券",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "お菓子の家": {
     "JP": null,
     "CN": "糖果屋",
@@ -1004,21 +1403,49 @@
     "JP": null,
     "CN": "机关护具",
     "TW": "機關護具",
-    "NA": "Mechanical Protector",
-    "KR": null
+    "NA": "Karakuri Kneepad",
+    "KR": "꼭두각시 프로텍터"
   },
   "からくりヘルメット": {
     "JP": null,
     "CN": "机关头盔",
     "TW": "機關頭盔",
-    "NA": "Mechanical Helmet",
-    "KR": null
+    "NA": "Karakuri Helmet",
+    "KR": "꼭두각시 헬멧"
   },
   "からくり水鉄砲": {
     "JP": null,
     "CN": "机关水枪",
     "TW": "機關水槍",
-    "NA": "Mechanical Water Gun",
+    "NA": "Karakuri Water Gun",
+    "KR": "꼭두각시 물총"
+  },
+  "きらめきポイント": {
+    "JP": null,
+    "CN": "闪耀点数",
+    "TW": "閃耀點數",
+    "NA": "Sparkle Point",
+    "KR": "반짝임 포인트"
+  },
+  "くらくらポイント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "ぐんぐん肥料": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "けもみみクッキー": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "こちょこちょアーム": {
@@ -1028,12 +1455,68 @@
     "NA": "Tickle Tickle Hand",
     "KR": "간질간질 핸드"
   },
+  "ささめき短冊": {
+    "JP": null,
+    "CN": "低语短笺",
+    "TW": "低語短箋",
+    "NA": "Whispering Tanzaku",
+    "KR": "속삭이는 탄자쿠"
+  },
+  "すくすく肥料": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "そよめき栞": {
+    "JP": null,
+    "CN": "轻风书签",
+    "TW": "輕風書籤",
+    "NA": "Gentle Bookmark",
+    "KR": "살랑이는 책갈피"
+  },
   "ちからのおにぎり": {
     "JP": null,
     "CN": "力量饭团",
     "TW": "力量飯糰",
     "NA": "Rice Ball of Power",
     "KR": "파워 주먹밥"
+  },
+  "てかてかばらずし": {
+    "JP": null,
+    "CN": "油亮亮散寿司",
+    "TW": null,
+    "NA": "Shiny Sushi",
+    "KR": null
+  },
+  "ときめき書筆": {
+    "JP": null,
+    "CN": "心动书笔",
+    "TW": "心動書筆",
+    "NA": "Exciting Caligraphy Brush",
+    "KR": "두근거리는 붓"
+  },
+  "なまなま八ツ橋": {
+    "JP": null,
+    "CN": "软嫩嫩生八桥",
+    "TW": null,
+    "NA": "Raw Yatsuhashi",
+    "KR": null
+  },
+  "のびのび肥料": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "はなさかポイント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "まじないのゴマ": {
     "JP": null,
@@ -1060,7 +1543,7 @@
     "JP": null,
     "CN": "甜甜蜜蜜钥匙扣",
     "TW": "甜甜蜜蜜鑰匙圈",
-    "NA": "Lovey-Dovey Keyholder",
+    "NA": "Lovey-Dovey Keychain",
     "KR": "러브러브 키홀더"
   },
   "らぶらぶコイン": {
@@ -1126,6 +1609,20 @@
     "NA": "Assassin Monument",
     "KR": "어쌔신 모뉴먼트"
   },
+  "アサシン育成交換券": {
+    "JP": null,
+    "CN": "暗匿者养成兑换券",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "アッドリュック": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "アッド・クッション": {
     "JP": null,
     "CN": "亚德靠枕",
@@ -1158,8 +1655,8 @@
     "JP": null,
     "CN": "阿尔镑",
     "TW": "阿爾鎊",
-    "NA": "Alpond",
-    "KR": null
+    "NA": "A.P. Pound",
+    "KR": "알파운드"
   },
   "アンティークリール": {
     "JP": null,
@@ -1188,6 +1685,13 @@
     "TW": "弓階金像",
     "NA": "Archer Monument",
     "KR": "아처 모뉴먼트"
+  },
+  "アーチャー育成交換券": {
+    "JP": null,
+    "CN": "弓兵养成兑换券",
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "アーツニトロ": {
     "JP": null,
@@ -1238,6 +1742,27 @@
     "NA": "Intellectual Paper",
     "KR": "인텔리 페이퍼"
   },
+  "インドラチケット": {
+    "JP": null,
+    "CN": "因陀罗兑换券",
+    "TW": "因陀羅兌換券",
+    "NA": "Indra Ticket",
+    "KR": null
+  },
+  "ウルトラ浮き輪": {
+    "JP": null,
+    "CN": "终极游泳圈",
+    "TW": "超大型游泳圈",
+    "NA": "Ultra Swim Floatie",
+    "KR": null
+  },
+  "エンプーサ・グラス": {
+    "JP": null,
+    "CN": "恩浦萨眼镜",
+    "TW": "恩浦薩眼鏡",
+    "NA": "Empusa Glasses",
+    "KR": null
+  },
   "エンペラーうちわ": {
     "JP": null,
     "CN": "皇帝团扇",
@@ -1248,9 +1773,9 @@
   "エーテル収光体": {
     "JP": null,
     "CN": "以太收光体",
-    "TW": "以太蓄光體",
-    "NA": "Ether Photon Converger",
-    "KR": null
+    "TW": "乙太收光體",
+    "NA": "Ether Converger",
+    "KR": "에테르 수광체"
   },
   "エードラム合金": {
     "JP": null,
@@ -1341,6 +1866,13 @@
     "CN": "鸭嘴兽饼干",
     "TW": "鴨嘴獸餅乾",
     "NA": "Platypus Cookie",
+    "KR": "오리너구리 쿠키"
+  },
+  "カリオンの額帯": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "カルデアの夢火": {
@@ -1349,6 +1881,20 @@
     "TW": "迦勒底夢火",
     "NA": "Lantern of Chaldea",
     "KR": "칼데아의 몽화"
+  },
+  "カルデアの大夢火": {
+    "JP": null,
+    "CN": "迦勒底大梦火",
+    "TW": null,
+    "NA": "Great Lantern of Chaldea",
+    "KR": null
+  },
+  "カルデポイント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "カロリーミート": {
     "JP": null,
@@ -1360,16 +1906,16 @@
   "カンガルーブーメラン": {
     "JP": null,
     "CN": "袋鼠回旋镖",
-    "TW": "袋鼠迴力鏢",
+    "TW": "袋鼠迴旋鏢",
     "NA": "Kangaroo Boomerang",
-    "KR": null
+    "KR": "캥거루 부메랑"
   },
   "ガイドロープ": {
     "JP": null,
-    "CN": null,
-    "TW": "導引繩",
-    "NA": null,
-    "KR": null
+    "CN": "引导绳索",
+    "TW": "引導繩索",
+    "NA": "Guide Rope",
+    "KR": "가이드 로프"
   },
   "ガツガツピッケル": {
     "JP": null,
@@ -1553,6 +2099,13 @@
     "NA": "Caster Monument ",
     "KR": "캐스터 모뉴먼트"
   },
+  "キャスター育成交換券": {
+    "JP": null,
+    "CN": "魔术师养成兑换券",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "キラキラポイント": {
     "JP": null,
     "CN": "闪耀点数",
@@ -1566,6 +2119,13 @@
     "TW": "帝王伊莉qin的通緝令",
     "NA": "Wanted Poster of King Elly-chan",
     "KR": "킹 에리 chan의 수배 전단"
+  },
+  "ギアユニット": {
+    "JP": null,
+    "CN": "齿轮单元",
+    "TW": "齒輪單元",
+    "NA": "Gear Unit",
+    "KR": null
   },
   "ギャラクシードッグ": {
     "JP": null,
@@ -1609,26 +2169,40 @@
     "NA": "Kukulcan Mask",
     "KR": "쿠쿨칸 마스크"
   },
+  "クラウディバルーン": {
+    "JP": null,
+    "CN": "多云气球",
+    "TW": "多雲氣球",
+    "NA": "Cloudy Balloon",
+    "KR": null
+  },
+  "クラシックタオル": {
+    "JP": null,
+    "CN": "经典毛巾",
+    "TW": "經典毛巾",
+    "NA": "Classic Towel",
+    "KR": "클래식 타월"
+  },
   "クラフトウッド": {
     "JP": null,
-    "CN": null,
-    "TW": "工藝木材",
-    "NA": null,
-    "KR": null
+    "CN": "建造用木材",
+    "TW": "建造用木材",
+    "NA": "Craft Wood",
+    "KR": "크래프트 우드"
   },
   "クラフトストーン": {
     "JP": null,
-    "CN": null,
-    "TW": "工藝石材",
-    "NA": null,
-    "KR": null
+    "CN": "建造用石材",
+    "TW": "建造用石材",
+    "NA": "Craft Stone",
+    "KR": "크래프트 스톤"
   },
   "クラフトメタル": {
     "JP": null,
-    "CN": null,
-    "TW": "工藝金屬",
-    "NA": null,
-    "KR": null
+    "CN": "建造用金属",
+    "TW": "建造用金屬",
+    "NA": "Craft Metal",
+    "KR": "크래프트 메탈"
   },
   "クリスタルリース": {
     "JP": null,
@@ -1654,7 +2228,7 @@
   "クリスマス2020交換券": {
     "JP": null,
     "CN": "圣诞节2021交换券",
-    "TW": "聖誕節2023交換券",
+    "TW": "聖誕節2022交換券",
     "NA": "Christmas 2022 Exchange Ticket",
     "KR": "크리스마스 2022 교환권"
   },
@@ -1668,16 +2242,16 @@
   "クリスマス2023交換券": {
     "JP": null,
     "CN": "圣诞节2024交换券",
-    "TW": "聖誕節2024交換券",
-    "NA": "Christmas 2023 Exchange Ticket",
-    "KR": null
+    "TW": "聖誕節2025交換券",
+    "NA": "Christmas 2025 Exchange Ticket",
+    "KR": "크리스마스 2025 교환권"
   },
   "クリスマス2024交換券": {
     "JP": null,
-    "CN": "圣诞节2024交换券",
-    "TW": "聖誕節2024交換券",
-    "NA": null,
-    "KR": null
+    "CN": "圣诞节2025交换券",
+    "TW": "聖誕節2026兌換券",
+    "NA": "Christmas 2024 Exchange Ticket",
+    "KR": "크리스마스 2026 교환권"
   },
   "クリスマスゴング": {
     "JP": null,
@@ -1688,24 +2262,24 @@
   },
   "クリスマストゥーシューズ": {
     "JP": null,
-    "CN": null,
+    "CN": "圣诞足尖鞋",
     "TW": "聖誕硬鞋",
-    "NA": null,
-    "KR": null
+    "NA": "Christmas Ballet Shoes",
+    "KR": "크리스마스 토슈즈"
   },
   "クリスマスハッピーチケット": {
     "JP": null,
     "CN": "圣诞节欢乐券",
-    "TW": "聖誕歡樂券",
-    "NA": "Christmas Happy Ticket",
-    "KR": null
+    "TW": "聖誕節歡樂券",
+    "NA": "Happy Christmas Ticket",
+    "KR": "크리스마스 해피 티켓"
   },
   "クロネコティーカップ": {
     "JP": null,
-    "CN": null,
+    "CN": "黑猫茶杯",
     "TW": "黑貓茶杯",
-    "NA": null,
-    "KR": null
+    "NA": "Black Cat Tea Cup",
+    "KR": "검은 고양이 티컵"
   },
   "クークーカカオ": {
     "JP": null,
@@ -1753,8 +2327,8 @@
     "JP": null,
     "CN": "凯尔特式修炼武具",
     "TW": "凱爾特式修練武具",
-    "NA": "Celtic-Style Training Weapon",
-    "KR": null
+    "NA": "Celtic Training Gear",
+    "KR": "켈트식 수련 무구"
   },
   "ゲート・キー（アンクル）": {
     "JP": null,
@@ -1859,7 +2433,7 @@
     "CN": "科纳咖啡豆",
     "TW": "科納咖啡豆",
     "NA": "Kona Beans",
-    "KR": null
+    "KR": "코나빈스"
   },
   "コノートコイン": {
     "JP": null,
@@ -1950,7 +2524,7 @@
     "CN": "黄金之壶",
     "TW": "黃金之壺",
     "NA": "Golden Pot",
-    "KR": null
+    "KR": "골든 포트"
   },
   "ゴールドスター": {
     "JP": null,
@@ -1978,7 +2552,7 @@
     "CN": "南方砂糖",
     "TW": "南方砂糖",
     "NA": "Southern Sugar",
-    "KR": null
+    "KR": "서던 슈가"
   },
   "サティスファクションＥ∴Ｔ∴Ｅ": {
     "JP": null,
@@ -1986,6 +2560,13 @@
     "TW": "心滿意足E∴T∴E",
     "NA": "Satisfaction H∴T∴E",
     "KR": "새티스팩션 E∴T∴E"
+  },
+  "サニーフェザー": {
+    "JP": null,
+    "CN": "晴朗羽毛",
+    "TW": "晴朗羽毛",
+    "NA": "Sunny Feather",
+    "KR": null
   },
   "サプライズチョコ": {
     "JP": null,
@@ -1996,17 +2577,17 @@
   },
   "サポートツール": {
     "JP": null,
-    "CN": null,
-    "TW": "支援工具",
-    "NA": null,
-    "KR": null
+    "CN": "辅助工具",
+    "TW": "輔助工具",
+    "NA": "Support Tool",
+    "KR": "서포트 툴"
   },
   "サンゴケイン": {
     "JP": null,
     "CN": "珊瑚杖",
-    "TW": "珊瑚手杖",
+    "TW": "珊瑚杖",
     "NA": "Coral Cane",
-    "KR": null
+    "KR": "산호 지팡이"
   },
   "サンタひげ": {
     "JP": null,
@@ -2025,58 +2606,58 @@
   "サンタボンバーハット": {
     "JP": null,
     "CN": "圣诞老人护耳冬帽",
-    "TW": "聖誕飛行員帽",
+    "TW": "聖誕老人護耳冬帽",
     "NA": "Santa Bomber Hat",
-    "KR": null
+    "KR": "산타 봄버 해트"
   },
   "サンタユーゴ": {
     "JP": null,
-    "CN": null,
-    "TW": "聖誕尤戈",
-    "NA": null,
-    "KR": null
+    "CN": "圣诞犹格",
+    "TW": "聖誕猶格",
+    "NA": "Santa Hugo",
+    "KR": "산타 유고"
   },
   "サークルA（美少年）": {
     "JP": null,
     "CN": "社团A（美少年）",
-    "TW": "社團A(美少年)",
-    "NA": "Circle A (Bishōnen)",
-    "KR": null
+    "TW": "社團A（美少年）",
+    "NA": "Club A (Bishonen)",
+    "KR": "서클A (미소년)"
   },
   "サークルB（ハタオリヤ）": {
     "JP": null,
     "CN": "社团B（机织店）",
-    "TW": "社團B(機織屋)",
-    "NA": "Circle B (Hataoriya)",
-    "KR": null
+    "TW": "社團B（機織店）",
+    "NA": "Club B (Clothiers)",
+    "KR": "서클B (베틀집)"
   },
   "サークルC（梁山泊）": {
     "JP": null,
     "CN": "社团C（请多关照梁山泊）",
-    "TW": "社團C(梁山泊)",
-    "NA": "Circle C (Mount Liang)",
-    "KR": null
+    "TW": "社團C（請多關照梁山泊）",
+    "NA": "Club C (Mount Liang)",
+    "KR": "서클C (양산박)"
   },
   "サークルD（たのしい保健室）": {
     "JP": null,
     "CN": "社团D（愉快的保健室）",
-    "TW": "社團D(愉快的保健室)",
-    "NA": "Circle D (Pleasant School Infirmary)",
-    "KR": null
+    "TW": "社團D（愉快的保健室）",
+    "NA": "Club D (Happy Infirmary)",
+    "KR": "서클D (즐거운 보건실)"
   },
   "サークルE（カルデアゲーム部）": {
     "JP": null,
     "CN": "社团E（迦勒底游戏部）",
-    "TW": "社團E(迦勒底遊戲部)",
-    "NA": "Circle E (Chaldea Game Club)",
-    "KR": null
+    "TW": "社團E（迦勒底遊戲部）",
+    "NA": "Club E (Chaldea Gamers)",
+    "KR": "서클E (칼데아 게임부)"
   },
   "サークルF（妖精國カルデア）": {
     "JP": null,
     "CN": "社团F（妖精国迦勒底）",
-    "TW": "社團F(妖精國迦勒底)",
-    "NA": "Circle F (Faerie Britain Chaldea)",
-    "KR": null
+    "TW": "社團F（妖精國迦勒底）",
+    "NA": "Club F (Faerie Britain Chaldea)",
+    "KR": "서클F (요정국 칼데아)"
   },
   "サーヴァントコイン": {
     "JP": null,
@@ -2095,9 +2676,9 @@
   "シェルクラッカー": {
     "JP": null,
     "CN": "螺贝拉炮",
-    "TW": "貝殼拉炮",
+    "TW": "螺貝拉炮",
     "NA": "Shell Cracker",
-    "KR": null
+    "KR": "셸 크래커"
   },
   "シガースティック（偽）": {
     "JP": null,
@@ -2111,7 +2692,7 @@
     "CN": "鲨鱼派",
     "TW": "鯊魚派",
     "NA": "Shark Pie",
-    "KR": null
+    "KR": "샤크 파이"
   },
   "シュガーフルーツ": {
     "JP": null,
@@ -2150,10 +2731,10 @@
   },
   "ジャーニーパウダー": {
     "JP": null,
-    "CN": "旅程面粉",
+    "CN": "旅行面粉",
     "TW": "旅程麵粉",
     "NA": "Journey Powder",
-    "KR": null
+    "KR": "저니 파우더"
   },
   "ジル・ド・レェ人形": {
     "JP": null,
@@ -2251,28 +2832,28 @@
     "CN": "风暴罐",
     "TW": "Storm Pod",
     "NA": "Storm Pod",
-    "KR": null
+    "KR": "스톰 포드"
   },
   "ストーリー限定★4サーヴァントコイン（補填）": {
     "JP": null,
-    "CN": null,
-    "TW": "劇情限定★4從者幣（補填）",
-    "NA": null,
+    "CN": "剧情限定★4从者币（补偿）",
+    "TW": "劇情限定★4從者幣（補償）",
+    "NA": "Story-Locked ★4 Servant Coin (Compensation)",
     "KR": null
   },
   "ストーリー限定★5サーヴァントコイン（補填）": {
     "JP": null,
-    "CN": null,
-    "TW": "劇情限定★5從者幣（補填）",
-    "NA": null,
+    "CN": "剧情限定★5从者币（补偿）",
+    "TW": "劇情限定★5從者幣（補償）",
+    "NA": "Story-Locked ★5 Servant Coin (Compensation)",
     "KR": null
   },
   "ストーンチョコポイント": {
     "JP": null,
     "CN": "岩石巧克力点数",
     "TW": "岩石巧克力點數",
-    "NA": "Choco Rocks Points",
-    "KR": null
+    "NA": "Chocolate Rock Points",
+    "KR": "스톤 초코 포인트"
   },
   "ストーンペンライト": {
     "JP": null,
@@ -2295,26 +2876,33 @@
     "NA": "Spicy Xocolatl",
     "KR": "스파이시 쇼콜라틀"
   },
+  "スピドラポイント": {
+    "JP": null,
+    "CN": "迅龙点数",
+    "TW": "迅龍點數",
+    "NA": "Speed Dragon Point",
+    "KR": "스피드 드래곤 포인트"
+  },
   "スペムンぬい": {
     "JP": null,
-    "CN": null,
-    "TW": "斯佩姆娜",
-    "NA": null,
-    "KR": null
+    "CN": "空月玩偶",
+    "TW": "Spamoon玩偶",
+    "NA": "SPM Doll",
+    "KR": "스페문 인형"
   },
   "スペムンアクキー": {
     "JP": null,
-    "CN": null,
-    "TW": "斯佩姆娜鑰匙",
-    "NA": null,
-    "KR": null
+    "CN": "空月亚钥扣",
+    "TW": "Spamoon壓克力鑰匙圈",
+    "NA": "SPM Keychain",
+    "KR": "스페문 키링"
   },
   "スペムンバッヂ": {
     "JP": null,
-    "CN": null,
-    "TW": "斯佩姆娜徽章",
-    "NA": null,
-    "KR": null
+    "CN": "空月徽章",
+    "TW": "Spamoon徽章",
+    "NA": "SPM Badge",
+    "KR": "스페문 배지"
   },
   "スペーストシゾーの手配書": {
     "JP": null,
@@ -2344,6 +2932,13 @@
     "NA": "Smart Pen",
     "KR": "스마트 펜"
   },
+  "スーパーボルト": {
+    "JP": null,
+    "CN": "超级螺栓",
+    "TW": "超級螺栓",
+    "NA": "Super Bolt",
+    "KR": null
+  },
   "スーパーロックオンチョコ〔ストロベリー〕": {
     "JP": null,
     "CN": "超级锁定巧克力〔草莓〕",
@@ -2358,6 +2953,13 @@
     "NA": "Super Lock-On Chocolate (Blueberry)",
     "KR": "슈퍼 록 온 초콜릿[블루베리]"
   },
+  "スーパー麦わら帽": {
+    "JP": null,
+    "CN": "超级麦秸帽",
+    "TW": "超級草帽",
+    "NA": "Super Straw Hat",
+    "KR": null
+  },
   "セイバーピース": {
     "JP": null,
     "CN": "剑阶银棋",
@@ -2371,6 +2973,13 @@
     "TW": "劍階金像",
     "NA": "Saber Monument",
     "KR": "세이버 모뉴먼트"
+  },
+  "セイバー育成交換券": {
+    "JP": null,
+    "CN": "剑士养成兑换券",
+    "TW": "Saber養成兌換券",
+    "NA": "Saber Training Exchange Ticket",
+    "KR": null
   },
   "セイントバー": {
     "JP": null,
@@ -2390,8 +2999,8 @@
     "JP": null,
     "CN": "苏打棒冰",
     "TW": "蘇打冰棒",
-    "NA": "Soda Popsicle",
-    "KR": null
+    "NA": "Ramune Ice Pop",
+    "KR": "소다 아이스"
   },
   "タイラント・シューティンスター": {
     "JP": null,
@@ -2403,9 +3012,9 @@
   "ダッココアラ": {
     "JP": null,
     "CN": "考拉抱枕",
-    "TW": "無尾熊抱枕",
-    "NA": "Cuddly Koala",
-    "KR": null
+    "TW": "抱抱無尾熊",
+    "NA": "Koala Hugger",
+    "KR": "찰싹 코알라"
   },
   "ダンディ・ラビット": {
     "JP": null,
@@ -2437,10 +3046,10 @@
   },
   "ツタンごはん": {
     "JP": null,
-    "CN": null,
+    "CN": "图坦饭",
     "TW": "圖坦飯",
-    "NA": null,
-    "KR": null
+    "NA": "King Tut Meal",
+    "KR": "투탕밥"
   },
   "ツリースプーン": {
     "JP": null,
@@ -2456,19 +3065,33 @@
     "NA": "Twinkle Candy",
     "KR": "트윙클 캔디"
   },
-  "デコペンキ": {
+  "テクドラポイント": {
     "JP": null,
-    "CN": null,
-    "TW": "裝飾筆",
+    "CN": "技龙点数",
+    "TW": "技龍點數",
+    "NA": "Tech Dragon Point",
+    "KR": "테크닉 드래곤 포인트"
+  },
+  "ディーバポイント": {
+    "JP": null,
+    "CN": "歌姬点数",
+    "TW": null,
     "NA": null,
     "KR": null
   },
+  "デコペンキ": {
+    "JP": null,
+    "CN": "彩绘油漆",
+    "TW": "彩繪油漆",
+    "NA": "Decorative Paint",
+    "KR": "데코 페인트"
+  },
   "デザインノート": {
     "JP": null,
-    "CN": null,
+    "CN": "设计笔记",
     "TW": "設計筆記",
-    "NA": null,
-    "KR": null
+    "NA": "Design Notebook",
+    "KR": "디자인 노트"
   },
   "デザート・ビューティ": {
     "JP": null,
@@ -2480,8 +3103,15 @@
   "デジマスイーツポイント": {
     "JP": null,
     "CN": "出岛甜品点数",
-    "TW": "出島甜品點數",
+    "TW": "出島甜點點數",
     "NA": "Dejima Sweets Points",
+    "KR": "데지마 디저트 포인트"
+  },
+  "デスピック": {
+    "JP": null,
+    "CN": "死亡拨片",
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "デミ・フェットの手配書": {
@@ -2510,14 +3140,14 @@
     "CN": "热带坚果",
     "TW": "熱帶堅果",
     "NA": "Tropical Nuts",
-    "KR": null
+    "KR": "트로피컬 너츠"
   },
   "トロピカルバター": {
     "JP": null,
     "CN": "热带黄油",
     "TW": "熱帶奶油",
     "NA": "Tropical Butter",
-    "KR": null
+    "KR": "트로피컬 버터"
   },
   "ドカドカハンマー": {
     "JP": null,
@@ -2537,8 +3167,8 @@
     "JP": null,
     "CN": "迪拜观光点数",
     "TW": "杜拜觀光點數",
-    "NA": "Dubai Sightseeing Point",
-    "KR": null
+    "NA": "Dubai Tourism Points",
+    "KR": "두바이 관광 포인트"
   },
   "ドラクルコイン": {
     "JP": null,
@@ -2546,6 +3176,27 @@
     "TW": "惡龍硬幣",
     "NA": "Dracul Coin",
     "KR": "드라쿨 코인"
+  },
+  "ドラゴンスフィア": {
+    "JP": null,
+    "CN": "龙珠",
+    "TW": "龍珠",
+    "NA": "Dragon Sphere",
+    "KR": "드래곤 스피어"
+  },
+  "ドラゴンディスク": {
+    "JP": null,
+    "CN": "龙碟",
+    "TW": "龍盤",
+    "NA": "Dragon Disk",
+    "KR": "드래곤 디스크"
+  },
+  "ドラゴンフード": {
+    "JP": null,
+    "CN": "龙食",
+    "TW": "龍食",
+    "NA": "Dragon Food",
+    "KR": "드래곤 푸드"
   },
   "ドリルグミ": {
     "JP": null,
@@ -2565,8 +3216,8 @@
     "JP": null,
     "CN": "彩虹海参",
     "TW": "彩虹海參",
-    "NA": "Rainbow-Colored Sea Cucumber",
-    "KR": null
+    "NA": "Rainbow Sea Cucumber",
+    "KR": "무지갯빛 해삼"
   },
   "ネロメダル〔金〕": {
     "JP": null,
@@ -2592,9 +3243,9 @@
   "ノーチラスオーナメント": {
     "JP": null,
     "CN": "鹦鹉螺号挂饰",
-    "TW": "鸚鵡螺號聖誕節掛飾",
+    "TW": "鸚鵡螺號掛飾",
     "NA": "Nautilus Ornament",
-    "KR": null
+    "KR": "노틸러스 오너먼트"
   },
   "ノーマルダイス": {
     "JP": null,
@@ -2609,6 +3260,13 @@
     "TW": "尊貴懷錶",
     "NA": "Noble Timepiece",
     "KR": "노블 클록"
+  },
+  "ハイパー虫取り網": {
+    "JP": null,
+    "CN": "究极捕虫网",
+    "TW": "高級捕蟲網",
+    "NA": "Hyper Bug Net",
+    "KR": null
   },
   "ハートのブレスレット": {
     "JP": null,
@@ -2638,6 +3296,13 @@
     "NA": "Buster Code Opener",
     "KR": "버스터 코드 오프너"
   },
+  "バッテリーユニット": {
+    "JP": null,
+    "CN": "电池单元",
+    "TW": "電池單元",
+    "NA": "Battery Unit",
+    "KR": null
+  },
   "バッドコースター": {
     "JP": null,
     "CN": "邪恶杯垫",
@@ -2654,10 +3319,10 @@
   },
   "バレエ鑑賞チケット": {
     "JP": null,
-    "CN": null,
+    "CN": "芭蕾演出券",
     "TW": "芭蕾鑑賞券",
-    "NA": null,
-    "KR": null
+    "NA": "Ballet Show Ticket",
+    "KR": "발레 감상 티켓"
   },
   "バンノウレンズ": {
     "JP": null,
@@ -2680,12 +3345,40 @@
     "NA": "Berserker Monument",
     "KR": "버서커 모뉴먼트"
   },
+  "バーサーカー育成交換券": {
+    "JP": null,
+    "CN": "狂战士养成兑换券",
+    "TW": "Berserker養成兌換券",
+    "NA": "Berserker Training Exchange Ticket",
+    "KR": null
+  },
   "パオペエ先生の手配書": {
     "JP": null,
     "CN": "宝贝老师的通缉令",
     "TW": "寶貝老師的通緝令",
     "NA": "Wanted Poster of Teacher Baobei",
     "KR": "보패 선생의 수배 전단"
+  },
+  "パワドラポイント": {
+    "JP": null,
+    "CN": "力龙点数",
+    "TW": "力龍點數",
+    "NA": "Power Dragon Point",
+    "KR": "파워 드래곤 포인트"
+  },
+  "パンクロックドラゴン": {
+    "JP": null,
+    "CN": "朋克摇滚龙",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "パンプキン収穫ポイント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "ヒノキの材木": {
     "JP": null,
@@ -2701,12 +3394,26 @@
     "NA": "Hippoplushie",
     "KR": "히포 인형"
   },
+  "ヒラグモちゃん": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "ビターパウダー": {
     "JP": null,
     "CN": "苦味可可粉",
     "TW": "苦味可可粉",
     "NA": "Bitter Powder",
     "KR": "비터 파우더"
+  },
+  "ビンテージクローシュ": {
+    "JP": null,
+    "CN": "老式餐盘",
+    "TW": "老式餐盤",
+    "NA": "Vintage Cloche",
+    "KR": "빈티지 클로슈"
   },
   "ビームクッキー": {
     "JP": null,
@@ -2724,10 +3431,10 @@
   },
   "ピュアプリズム交換在庫リセット券": {
     "JP": null,
-    "CN": "纯净棱镜交换库存重置券",
-    "TW": "純淨稜鏡交換庫存重置券",
-    "NA": null,
-    "KR": null
+    "CN": "纯净棱镜兑换库存重置券",
+    "TW": "純淨稜鏡兌換庫存重置券",
+    "NA": "Pure Prism Exchange Restock Ticket",
+    "KR": "퓨어 프리즘 교환 재고 리셋권"
   },
   "ファラオの果たし状": {
     "JP": null,
@@ -2766,24 +3473,24 @@
   },
   "フォンデュイチゴ": {
     "JP": null,
-    "CN": "火锅草莓",
-    "TW": "火鍋草莓",
-    "NA": "Fondue Strawberry",
-    "KR": null
+    "CN": "热熔巧克力草莓",
+    "TW": "熱融巧克力草莓",
+    "NA": "Chocolate Fondue Strawberry",
+    "KR": "퐁뒤 딸기"
   },
   "フォンデュビスケット": {
     "JP": null,
-    "CN": "火锅饼干",
-    "TW": "火鍋餅乾",
-    "NA": "Fondue Biscuit",
-    "KR": null
+    "CN": "热熔巧克力饼干",
+    "TW": "熱融巧克力餅乾",
+    "NA": "Chocolate Fondue Biscuit",
+    "KR": "퐁뒤 비스킷"
   },
   "フォンデュマシュマロ": {
     "JP": null,
-    "CN": "火锅棉花糖",
-    "TW": "火鍋棉花糖",
-    "NA": "Fondue Marshmallow",
-    "KR": null
+    "CN": "热熔巧克力棉花糖",
+    "TW": "熱融巧克力棉花糖",
+    "NA": "Chocolate Fondue Marshmallow",
+    "KR": "퐁뒤 마시멜로"
   },
   "フォーマル・リーブス": {
     "JP": null,
@@ -2834,12 +3541,26 @@
     "NA": "Petit Cake",
     "KR": "쁘띠 케이크"
   },
+  "プレジデントポイント": {
+    "JP": null,
+    "CN": "总统点数",
+    "TW": "大總統點數",
+    "NA": "President Point",
+    "KR": null
+  },
+  "ヘルＴシャツ": {
+    "JP": null,
+    "CN": "地狱Ｔ恤",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "ホシクズキャンディ": {
     "JP": null,
     "CN": "星尘糖果",
     "TW": "星塵糖果",
     "NA": "Stardust Candy",
-    "KR": null
+    "KR": "별가루 캔디"
   },
   "ホムンクルスベビー": {
     "JP": null,
@@ -2878,10 +3599,10 @@
   },
   "ホーリープレート": {
     "JP": null,
-    "CN": null,
+    "CN": "神圣之盘",
     "TW": "神聖餐盤",
-    "NA": null,
-    "KR": null
+    "NA": "Holy Plate",
+    "KR": "홀리 플레이트"
   },
   "ボイジャーマグ": {
     "JP": null,
@@ -2899,10 +3620,10 @@
   },
   "マイナーメット": {
     "JP": null,
-    "CN": "矿工头盔",
-    "TW": "礦工頭盔",
-    "NA": null,
-    "KR": null
+    "CN": "矿工帽",
+    "TW": "礦工帽",
+    "NA": "Miner's Helmet",
+    "KR": "마이너 헬멧"
   },
   "マグホイール": {
     "JP": null,
@@ -3023,6 +3744,13 @@
     "NA": "Mucho Dumbbell",
     "KR": "무쵸 덤벨"
   },
+  "ムーンそば": {
+    "JP": null,
+    "CN": "月球荞麦面",
+    "TW": "Moon蕎麥麵",
+    "NA": "Moon Soba",
+    "KR": "문 소바"
+  },
   "メジェぐるみ": {
     "JP": null,
     "CN": "梅杰玩偶",
@@ -3046,10 +3774,10 @@
   },
   "メリーフォーク": {
     "JP": null,
-    "CN": null,
-    "TW": "快樂叉子",
-    "NA": null,
-    "KR": null
+    "CN": "快乐之叉",
+    "TW": "快樂餐叉",
+    "NA": "Merry Fork",
+    "KR": "메리 포크"
   },
   "メルトの鍵": {
     "JP": null,
@@ -3107,12 +3835,19 @@
     "NA": "Morgan Medal (Bronze)",
     "KR": "모르간 메달[동]"
   },
+  "モーターユニット": {
+    "JP": null,
+    "CN": "马达单元",
+    "TW": "馬達單元",
+    "NA": "Motor Unit",
+    "KR": null
+  },
   "ユニバーサルキューブ": {
     "JP": null,
-    "CN": "宇宙立方体",
+    "CN": "宇宙立方形",
     "TW": "宇宙立方體",
     "NA": "Universal Cube",
-    "KR": null
+    "KR": "유니버설 큐브"
   },
   "ライオン号くん": {
     "JP": null,
@@ -3135,6 +3870,13 @@
     "NA": "Rider Monument",
     "KR": "라이더 모뉴먼트"
   },
+  "ライダー育成交換券": {
+    "JP": null,
+    "CN": "骑兵养成兑换券",
+    "TW": "Rider育成交換券",
+    "NA": "Rider Training Exchange Ticket",
+    "KR": null
+  },
   "ライフカウンター": {
     "JP": null,
     "CN": "生命计数器",
@@ -3147,7 +3889,7 @@
     "CN": "奢华骆驼",
     "TW": "奢華駱駝",
     "NA": "Luxury Camel",
-    "KR": null
+    "KR": "럭셔리 캐멀"
   },
   "ラッキーダイス": {
     "JP": null,
@@ -3170,12 +3912,19 @@
     "NA": "Lancer Monument",
     "KR": "랜서 모뉴먼트"
   },
+  "ランサー育成交換券": {
+    "JP": null,
+    "CN": "枪兵养成兑换券",
+    "TW": "Lancer養成兌換券",
+    "NA": "Lancer Training Exchange Ticket",
+    "KR": null
+  },
   "リッチデーツ": {
     "JP": null,
-    "CN": "醇厚椰枣",
-    "TW": "醇厚椰棗",
+    "CN": "昂贵椰枣",
+    "TW": "昂貴椰棗",
     "NA": "Rich Dates",
-    "KR": null
+    "KR": "리치 데이츠"
   },
   "リッチバター": {
     "JP": null,
@@ -3195,15 +3944,15 @@
     "JP": null,
     "CN": "龙宫珍珠",
     "TW": "龍宮珍珠",
-    "NA": "Ryuugu Pearl",
-    "KR": null
+    "NA": "Ryugu Pearl",
+    "KR": "용궁 펄"
   },
   "リリース3000日突破記念特別チケット": {
     "JP": null,
     "CN": "开服3000日突破纪念特别兑换券",
-    "TW": "上線3000日紀念活動特別兌換券",
+    "TW": "迦勒底立秋紀念特別兌換券",
     "NA": "3000 Days Anniversary Celebration Special Ticket",
-    "KR": null
+    "KR": "한국 서비스 3000일 돌파 기념 특별 티켓"
   },
   "ルチャベルト": {
     "JP": null,
@@ -3226,12 +3975,26 @@
     "NA": "Réalta Alloy",
     "KR": "레아르타 합금"
   },
+  "レイニーグライダー": {
+    "JP": null,
+    "CN": "雨天滑翔机",
+    "TW": "雨天滑翔機",
+    "NA": "Rainy Glider",
+    "KR": null
+  },
   "レッド茶葉": {
     "JP": null,
     "CN": "红茶叶",
     "TW": "紅茶葉",
     "NA": "Red Tea Leaves",
     "KR": "레드 찻잎"
+  },
+  "レトロルームキー": {
+    "JP": null,
+    "CN": "怀旧房间钥匙",
+    "TW": "懷舊房間鑰匙",
+    "NA": "Retro Room Key",
+    "KR": "레트로 룸 키"
   },
   "ロックオンチョコ": {
     "JP": null,
@@ -3289,6 +4052,34 @@
     "NA": "Sturdy Log",
     "KR": "튼튼한 통나무"
   },
+  "三大ロックオンチョコ〔紅〕": {
+    "JP": null,
+    "CN": "三大锁定巧克力〔红〕",
+    "TW": "三大鎖定巧克力〔紅〕",
+    "NA": "The Three Great Lock-On Chocolate (Red)",
+    "KR": "3대 록 온 초콜릿[홍색]"
+  },
+  "三大ロックオンチョコ〔翠〕": {
+    "JP": null,
+    "CN": "三大锁定巧克力〔翠〕",
+    "TW": "三大鎖定巧克力〔翠〕",
+    "NA": "The Three Great Lock-On Chocolate (Green)",
+    "KR": "3대 록 온 초콜릿[녹색]"
+  },
+  "三大ロックオンチョコ〔藍〕": {
+    "JP": null,
+    "CN": "三大锁定巧克力〔蓝〕",
+    "TW": "三大鎖定巧克力〔藍〕",
+    "NA": "The Three Great Lock-On Chocolate (Blue)",
+    "KR": "3대 록 온 초콜릿[남색]"
+  },
+  "三日月パイ": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "不気味な薬草": {
     "JP": null,
     "CN": "可怕的草药",
@@ -3328,8 +4119,8 @@
     "JP": null,
     "CN": "亡国硬币",
     "TW": "亡國硬幣",
-    "NA": "Medal of a Ruined Country",
-    "KR": null
+    "NA": "Medal of a Fallen Nation",
+    "KR": "망국의 메달"
   },
   "人体図（偽）": {
     "JP": null,
@@ -3338,12 +4129,19 @@
     "NA": "Vitruvian Man (Fake)",
     "KR": "인체도(가짜)"
   },
+  "人魂ぐらす": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "今魔川焼": {
     "JP": null,
     "CN": "今魔川烧",
     "TW": "今魔川燒",
     "NA": "Imagawayaki",
-    "KR": null
+    "KR": "이마가와 풀빵"
   },
   "仙桃": {
     "JP": null,
@@ -3361,10 +4159,10 @@
   },
   "信念のゼリー": {
     "JP": null,
-    "CN": "信念果冻",
+    "CN": "信念啫喱",
     "TW": "信念果凍",
     "NA": "Jelly of Conviction",
-    "KR": null
+    "KR": "신념의 젤리"
   },
   "健気なコン": {
     "JP": null,
@@ -3400,6 +4198,13 @@
     "TW": "全之硬幣巧克力",
     "NA": "Choco Coin of All",
     "KR": "전체 코인 초콜릿"
+  },
+  "全世界1億DL突破記念チケット": {
+    "JP": null,
+    "CN": "全世界1亿下载突破纪念兑换券",
+    "TW": "全世界1億下載紀念券",
+    "NA": "100 Million Downloads Worldwide Celebration Ticket",
+    "KR": "전 세계 1억 다운로드 돌파 기념 티켓"
   },
   "八連双晶": {
     "JP": null,
@@ -3485,6 +4290,13 @@
     "NA": "Magic Gem of Saber",
     "KR": "검의 마석"
   },
+  "創生の真珠": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "功徳の札": {
     "JP": null,
     "CN": "功德符",
@@ -3517,8 +4329,8 @@
     "JP": null,
     "CN": "勇气糖果",
     "TW": "勇氣糖果",
-    "NA": "Candy of Valor",
-    "KR": null
+    "NA": "Candy of Courage",
+    "KR": "용기의 캔디"
   },
   "勇者のマント": {
     "JP": null,
@@ -3566,15 +4378,15 @@
     "JP": null,
     "CN": "博爱马卡龙",
     "TW": "博愛馬卡龍",
-    "NA": "Macaron of Philanthropy",
-    "KR": null
+    "NA": "Macaron of Benevolence",
+    "KR": "박애의 마카롱"
   },
   "占星茶壶": {
-    "JP": null,
-    "CN": null,
+    "JP": "星見のティーポット",
+    "CN": "占星茶壶",
     "TW": "占星茶壺",
-    "NA": null,
-    "KR": null
+    "NA": "Stargazer's Teapot",
+    "KR": "별을 보는 자의 티포트"
   },
   "原初の産毛": {
     "JP": null,
@@ -3582,6 +4394,13 @@
     "TW": "起源的胎毛",
     "NA": "Primordial Lanugo",
     "KR": "원초의 산모"
+  },
+  "古びた鉄兜": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "合戦最中": {
     "JP": null,
@@ -3614,9 +4433,9 @@
   "名も無き宝剣": {
     "JP": null,
     "CN": "无名宝剑",
-    "TW": "無名寶劍",
-    "NA": "Nameless Treasure Sword",
-    "KR": null
+    "TW": "無名的寶劍",
+    "NA": "Nameless Precious Sword",
+    "KR": "이름 없는 보검"
   },
   "呪獣胆石": {
     "JP": null,
@@ -3638,6 +4457,97 @@
     "TW": "咬咬繩索",
     "NA": "Rope Toy",
     "KR": "잘근잘근 밧줄"
+  },
+  "回帰の砂時計〔アサシン〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Assassin〕",
+    "TW": "回歸沙漏〔Assassin〕",
+    "NA": "Hourglass of Regression (Assassin)",
+    "KR": null
+  },
+  "回帰の砂時計〔アーチャー〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Archer〕",
+    "TW": "回歸沙漏〔Archer〕",
+    "NA": "Hourglass of Regression (Archer)",
+    "KR": null
+  },
+  "回帰の砂時計〔エクストラⅠ〕": {
+    "JP": null,
+    "CN": "回归沙漏〔额外职阶Ⅰ〕",
+    "TW": "回歸沙漏〔Extra職階Ⅰ〕",
+    "NA": "Hourglass of Regression (Extra I)",
+    "KR": null
+  },
+  "回帰の砂時計〔エクストラⅡ〕": {
+    "JP": null,
+    "CN": "回归沙漏〔额外职阶Ⅱ〕",
+    "TW": "回歸沙漏〔Extra職階Ⅱ〕",
+    "NA": "Hourglass of Regression (Extra II)",
+    "KR": null
+  },
+  "回帰の砂時計〔キャスター〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Caster〕",
+    "TW": "回歸沙漏〔Caster〕",
+    "NA": "Hourglass of Regression (Caster)",
+    "KR": null
+  },
+  "回帰の砂時計〔セイバー〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Saber〕",
+    "TW": "回歸沙漏〔Saber〕",
+    "NA": "Hourglass of Regression (Saber)",
+    "KR": null
+  },
+  "回帰の砂時計〔バーサーカー〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Berserker〕",
+    "TW": "回歸沙漏〔Berserker〕",
+    "NA": "Hourglass of Regression (Berserker)",
+    "KR": null
+  },
+  "回帰の砂時計〔ライダー〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Rider〕",
+    "TW": "回歸沙漏〔Rider〕",
+    "NA": "Hourglass of Regression (Rider)",
+    "KR": null
+  },
+  "回帰の砂時計〔ランサー〕": {
+    "JP": null,
+    "CN": "回归沙漏〔Lancer〕",
+    "TW": "回歸沙漏〔Lancer〕",
+    "NA": "Hourglass of Regression (Lancer)",
+    "KR": null
+  },
+  "地獄の蒼炎": {
+    "JP": null,
+    "CN": "地狱的苍炎",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "夏の夢の宝箱〔金〕": {
+    "JP": null,
+    "CN": "夏日之梦宝箱〔金〕",
+    "TW": "夏之夢寶箱〔金〕",
+    "NA": "Summer Dream Chests (Gold)",
+    "KR": null
+  },
+  "夏の夢の宝箱〔銀〕": {
+    "JP": null,
+    "CN": "夏日之梦宝箱〔银〕",
+    "TW": "夏之夢寶箱〔銀〕",
+    "NA": "Summer Dream Chests (Silver)",
+    "KR": null
+  },
+  "夏の夢の宝箱〔銅〕": {
+    "JP": null,
+    "CN": "夏日之梦宝箱〔铜〕",
+    "TW": "夏之夢寶箱〔銅〕",
+    "NA": "Summer Dream Chests (Bronze)",
+    "KR": null
   },
   "多々良鉄": {
     "JP": null,
@@ -3697,10 +4607,10 @@
   },
   "大統領バッヂ": {
     "JP": null,
-    "CN": "大统领徽章",
-    "TW": "大總統勳章",
+    "CN": "总统徽章",
+    "TW": "總統徽章",
     "NA": "Presidential Badge",
-    "KR": null
+    "KR": "대통령 배지"
   },
   "大蓮華": {
     "JP": null,
@@ -3722,6 +4632,13 @@
     "TW": "天使的交換券",
     "NA": "Angel's Exchange Ticket",
     "KR": "천사의 교환권"
+  },
+  "天命の聖水": {
+    "JP": null,
+    "CN": "天命圣水",
+    "TW": "天命聖水",
+    "NA": "Holy Water of Destiny",
+    "KR": null
   },
   "天微星の双玉": {
     "JP": null,
@@ -3901,9 +4818,9 @@
   "尖兵の籠手": {
     "JP": null,
     "CN": "尖兵的护臂",
-    "TW": "尖兵的籠手",
-    "NA": "Vanguard Bracer",
-    "KR": null
+    "TW": "尖兵的護臂",
+    "NA": "Vanguard's Bracer",
+    "KR": "첨병의 건틀릿"
   },
   "山の幸": {
     "JP": null,
@@ -3930,7 +4847,7 @@
     "JP": null,
     "CN": "巡灵之叶",
     "TW": "巡靈之葉",
-    "NA": "Evocation Leaf",
+    "NA": "Leaf of Evocation",
     "KR": "순령의 잎"
   },
   "左馬権頭と三蔵法師": {
@@ -3963,17 +4880,17 @@
   },
   "幸せカウンター": {
     "JP": null,
-    "CN": "幸福计数器",
-    "TW": "幸福計數器",
-    "NA": null,
-    "KR": null
+    "CN": "幸福计数值",
+    "TW": "幸福計數點數",
+    "NA": "Joy Counter",
+    "KR": "행복 카운터"
   },
   "幸せカウンターポイント": {
     "JP": null,
-    "CN": "幸福计数点数",
+    "CN": "幸福计数值",
     "TW": "幸福計數點數",
-    "NA": "Happiness Counter Point",
-    "KR": null
+    "NA": "Joy Points",
+    "KR": "행복 카운터 포인트"
   },
   "弓のコインチョコ": {
     "JP": null,
@@ -4027,9 +4944,9 @@
   "復刻:CBC2016特別招待状": {
     "JP": null,
     "CN": "复刻：CBC2017特别邀请函",
-    "TW": "復刻：CBC2017特別邀請函",
+    "TW": "復刻：CBC2018特別邀請函",
     "NA": "Revival: CBC2018 Special Invitation",
-    "KR": "복각:CBC 2018 특별초대장"
+    "KR": "복각:CBC 2018 특별 초대장"
   },
   "忘れじの灰": {
     "JP": null,
@@ -4051,6 +4968,13 @@
     "TW": "回憶的緞帶",
     "NA": "Nostalgic Ribbon",
     "KR": "추억의 리본"
+  },
+  "怪々みんさー": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "怪しい麦袋": {
     "JP": null,
@@ -4075,15 +4999,22 @@
   },
   "恒常★4サーヴァントコイン（補填）": {
     "JP": null,
-    "CN": null,
-    "TW": "恆常★4從者硬幣（補填）",
-    "NA": null,
+    "CN": "常驻★4从者币（补偿）",
+    "TW": "常駐★4從者幣（補償）",
+    "NA": "Permanent ★4 Servant Coin (Compensation)",
     "KR": null
   },
   "恒常★5サーヴァントコイン（補填）": {
     "JP": null,
+    "CN": "常驻★5从者币（补偿）",
+    "TW": "常駐★5從者幣（補償）",
+    "NA": "Permanent ★5 Servant Coin (Compensation)",
+    "KR": null
+  },
+  "恵愛の三角巾": {
+    "JP": null,
     "CN": null,
-    "TW": "恆常★5從者硬幣（補填）",
+    "TW": null,
     "NA": null,
     "KR": null
   },
@@ -4119,7 +5050,14 @@
     "JP": null,
     "CN": "感情牛排",
     "TW": "感情牛排",
-    "NA": "Steak of Emotions",
+    "NA": "Emotional Steak",
+    "KR": "감정의 스테이크"
+  },
+  "慈愛のエプロン": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "慈愛の包帯": {
@@ -4190,7 +5128,7 @@
     "CN": "新星火炬",
     "TW": "新星火炬",
     "NA": "Torch of Nova",
-    "KR": null
+    "KR": "신성의 토치"
   },
   "新選組": {
     "JP": null,
@@ -4231,14 +5169,77 @@
     "JP": null,
     "CN": "明星火炬",
     "TW": "明星火炬",
-    "NA": "Torch of Morning Star",
-    "KR": null
+    "NA": "Torch of the Morning Star",
+    "KR": "명성의 토치"
   },
   "星光の砂": {
     "JP": null,
     "CN": "星光之砂",
     "TW": "星光之砂",
-    "NA": "Stellar Sand",
+    "NA": "Sand of Starlight",
+    "KR": "별빛의 모래"
+  },
+  "星冠の結晶〔アサシン〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Assassin〕",
+    "TW": "星冠的結晶〔Assassin〕",
+    "NA": "Stellar Crown Crystal (Assassin)",
+    "KR": null
+  },
+  "星冠の結晶〔アーチャー〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Archer〕",
+    "TW": "星冠的結晶〔Archer〕",
+    "NA": "Stellar Crown Crystal (Archer)",
+    "KR": null
+  },
+  "星冠の結晶〔エクストラⅠ〕": {
+    "JP": null,
+    "CN": "星冠结晶〔额外职阶Ⅰ〕",
+    "TW": "星冠的結晶〔Extra Ⅰ〕",
+    "NA": "Stellar Crown Crystal (Extra I)",
+    "KR": null
+  },
+  "星冠の結晶〔エクストラⅡ〕": {
+    "JP": null,
+    "CN": "星冠结晶〔额外职阶Ⅱ〕",
+    "TW": "星冠的結晶〔Extra Ⅱ〕",
+    "NA": "Stellar Crown Crystal (Extra II)",
+    "KR": null
+  },
+  "星冠の結晶〔キャスター〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Caster〕",
+    "TW": "星冠的結晶〔Caster〕",
+    "NA": "Stellar Crown Crystal (Caster)",
+    "KR": null
+  },
+  "星冠の結晶〔セイバー〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Saber〕",
+    "TW": "星冠結晶〔Saber〕",
+    "NA": "Stellar Crown Crystal (Saber)",
+    "KR": null
+  },
+  "星冠の結晶〔バーサーカー〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Berserker〕",
+    "TW": "星冠結晶〔Berserker〕",
+    "NA": "Stellar Crown Crystal (Berserker)",
+    "KR": null
+  },
+  "星冠の結晶〔ライダー〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Rider〕",
+    "TW": "星冠的結晶〔Rider〕",
+    "NA": "Stellar Crown Crystal (Rider)",
+    "KR": null
+  },
+  "星冠の結晶〔ランサー〕": {
+    "JP": null,
+    "CN": "星冠结晶〔Lancer〕",
+    "TW": "星冠結晶〔Lancer〕",
+    "NA": "Stellar Crown Crystal (Lancer)",
     "KR": null
   },
   "星出しスプーン": {
@@ -4308,15 +5309,15 @@
     "JP": null,
     "CN": "月光核",
     "TW": "月光核",
-    "NA": "Moonlight Nucleus",
-    "KR": null
+    "NA": "Moonlight Core",
+    "KR": "월광핵"
   },
   "月見のティーポット": {
     "JP": null,
     "CN": "占月茶壶",
     "TW": "占月茶壺",
-    "NA": null,
-    "KR": null
+    "NA": "Moon-Viewing Teapot",
+    "KR": "달을 보는 자의 티포트"
   },
   "月見団子": {
     "JP": null,
@@ -4327,16 +5328,16 @@
   },
   "期間限定★4サーヴァントコイン（補填）": {
     "JP": null,
-    "CN": null,
-    "TW": "期間限定★4從者硬幣（補填）",
-    "NA": null,
+    "CN": "限时★4从者币（补偿）",
+    "TW": "限時★4從者幣（補償）",
+    "NA": "Limited Time ★4 Servant Coin (Compensation)",
     "KR": null
   },
   "期間限定★5サーヴァントコイン（補填）": {
     "JP": null,
-    "CN": null,
-    "TW": "期間限定★5從者硬幣（補填）",
-    "NA": null,
+    "CN": "限时★5从者币（补偿）",
+    "TW": "限時★5從者幣（補償）",
+    "NA": "Limited Time ★5 Servant Coin (Compensation)",
     "KR": null
   },
   "木材": {
@@ -4350,8 +5351,8 @@
     "JP": null,
     "CN": "本能能量饮料",
     "TW": "本能能量飲料",
-    "NA": "Energy Drink of Instincts",
-    "KR": null
+    "NA": "Primal Energy Drink",
+    "KR": "본능의 에너지 드링크"
   },
   "本能寺ポイント": {
     "JP": null,
@@ -4360,12 +5361,19 @@
     "NA": "Honnoji Point",
     "KR": "혼노지 포인트"
   },
+  "朽ちた大剣": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "朽葉の冠": {
     "JP": null,
     "CN": "朽叶之冠",
     "TW": "朽葉之冠",
-    "NA": "Crown of Decaying Leaves",
-    "KR": null
+    "NA": "Decayed Laurel",
+    "KR": "썩은 낙엽 관"
   },
   "材料チョコ": {
     "JP": null,
@@ -4373,6 +5381,13 @@
     "TW": "材料巧克力",
     "NA": "Baking Chocolate",
     "KR": "재료 초콜릿"
+  },
+  "材料収集ポイント": {
+    "JP": null,
+    "CN": "材料收集点数",
+    "TW": "材料收集點數",
+    "NA": "Material Collection Point",
+    "KR": null
   },
   "来園者数ポイント": {
     "JP": null,
@@ -4390,10 +5405,10 @@
   },
   "東干し柿": {
     "JP": null,
-    "CN": "东之柿饼",
+    "CN": "东柿饼",
     "TW": "東之柿餅",
-    "NA": "Azuma Dried Persimmons",
-    "KR": null
+    "NA": "Azuma Dried Persimmon",
+    "KR": "아즈마 곶감"
   },
   "枯淡勾玉": {
     "JP": null,
@@ -4413,8 +5428,8 @@
     "JP": null,
     "CN": "极星火炬",
     "TW": "極星火炬",
-    "NA": "Torch of Polar Star",
-    "KR": null
+    "NA": "Torch of the Polar Star",
+    "KR": "극성의 토치"
   },
   "槍のコインチョコ": {
     "JP": null,
@@ -4469,22 +5484,22 @@
     "JP": null,
     "CN": "武田方向盘",
     "TW": "武田方向盤",
-    "NA": "Takeda Handle",
-    "KR": null
+    "NA": "Takeda Steering Wheel",
+    "KR": "타케다 핸들"
   },
   "武蔵うどん": {
     "JP": null,
     "CN": "武藏乌冬",
     "TW": "武藏烏龍麵",
     "NA": "Musashi Udon",
-    "KR": null
+    "KR": "무사시 우동"
   },
   "死滅の薔薇": {
     "JP": null,
     "CN": "死灭蔷薇",
     "TW": "死滅薔薇",
     "NA": "Rose of Annihilation",
-    "KR": null
+    "KR": "사멸의 장미"
   },
   "殺のコインチョコ": {
     "JP": null,
@@ -4528,6 +5543,13 @@
     "NA": "Magic Gem of Assassin",
     "KR": "살의 마석"
   },
+  "母なるロックオンチョコ": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "毒リンゴ": {
     "JP": null,
     "CN": "毒苹果",
@@ -4552,16 +5574,16 @@
   "毘天ステッカー": {
     "JP": null,
     "CN": "毗天车贴",
-    "TW": "毘天貼紙",
-    "NA": "Bishamonten Sticker",
-    "KR": null
+    "TW": "毗天貼紙",
+    "NA": "Biten Sticker",
+    "KR": "비천 스티커"
   },
   "水引根付": {
     "JP": null,
     "CN": "纸绳根附",
     "TW": "紙繩根附",
     "NA": "Mizuhiki Netsuke",
-    "KR": null
+    "KR": "미즈히키 장식"
   },
   "水晶球": {
     "JP": null,
@@ -4588,8 +5610,8 @@
     "JP": null,
     "CN": "江户饭团",
     "TW": "江戶飯糰",
-    "NA": "Edo Rice Ball",
-    "KR": null
+    "NA": "Edo Musubi",
+    "KR": "에도 주먹밥"
   },
   "海援隊旗": {
     "JP": null,
@@ -4657,9 +5679,9 @@
   "温泉牛乳": {
     "JP": null,
     "CN": "温泉牛奶",
-    "TW": "溫泉牛乳",
+    "TW": "溫泉牛奶",
     "NA": "Hot Springs Milk",
-    "KR": null
+    "KR": "온천 우유"
   },
   "漆黒の羽根ペン": {
     "JP": null,
@@ -4688,6 +5710,13 @@
     "TW": "無間齒輪",
     "NA": "Eternal Gear",
     "KR": "무간의 톱니바퀴"
+  },
+  "無頼の槍先": {
+    "JP": null,
+    "CN": "无赖的枪头",
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "煌星のカケラ": {
     "JP": null,
@@ -4763,8 +5792,8 @@
     "JP": null,
     "CN": "疯狂的残渣",
     "TW": "瘋狂的殘渣",
-    "NA": "Vestige of Madness",
-    "KR": null
+    "NA": "Remnants of Madness",
+    "KR": "광기의 잔재"
   },
   "狸の果たし状": {
     "JP": null,
@@ -4793,6 +5822,69 @@
     "TW": "獸之足跡",
     "NA": "Beast's Footprint",
     "KR": "짐승의 발자국"
+  },
+  "獣の足跡〔アサシン〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Assassin〕",
+    "TW": "獸之足跡〔Assassin〕",
+    "NA": "Beast's Footprint (Assassin)",
+    "KR": null
+  },
+  "獣の足跡〔アーチャー〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Archer〕",
+    "TW": "獸之足跡〔Archer〕",
+    "NA": "Beast's Footprint (Archer)",
+    "KR": null
+  },
+  "獣の足跡〔エクストラⅠ〕": {
+    "JP": null,
+    "CN": "兽之足迹〔额外职阶Ⅰ〕",
+    "TW": "獸之足跡〔Extra Ⅰ〕",
+    "NA": "Beast's Footprint (Extra I)",
+    "KR": null
+  },
+  "獣の足跡〔エクストラⅡ〕": {
+    "JP": null,
+    "CN": "兽之足迹〔额外职阶Ⅱ〕",
+    "TW": "獸之足跡〔Extra Ⅱ〕",
+    "NA": "Beast's Footprint (Extra II)",
+    "KR": null
+  },
+  "獣の足跡〔キャスター〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Caster〕",
+    "TW": "獸之足跡〔Caster〕",
+    "NA": "Beast's Footprint (Caster)",
+    "KR": null
+  },
+  "獣の足跡〔セイバー〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Saber〕",
+    "TW": "獸之足跡〔Saber〕",
+    "NA": "Beast's Footprint (Saber)",
+    "KR": null
+  },
+  "獣の足跡〔バーサーカー〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Berserker〕",
+    "TW": "獸之足跡〔Berserker〕",
+    "NA": "Beast's Footprint (Berserker)",
+    "KR": null
+  },
+  "獣の足跡〔ライダー〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Rider〕",
+    "TW": "獸之足跡〔Rider〕",
+    "NA": "Beast's Footprint (Rider)",
+    "KR": null
+  },
+  "獣の足跡〔ランサー〕": {
+    "JP": null,
+    "CN": "兽之足迹〔Lancer〕",
+    "TW": "獸之足跡〔Lancer〕",
+    "NA": "Beast's Footprint (Lancer)",
+    "KR": null
   },
   "用心棒ポイント": {
     "JP": null,
@@ -4850,6 +5942,13 @@
     "NA": "Military Rations",
     "KR": "백인병량"
   },
+  "百鬼やちむん": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "真心の枕": {
     "JP": null,
     "CN": "真心之枕",
@@ -4903,8 +6002,8 @@
     "JP": null,
     "CN": "知识咖喱饭",
     "TW": "知識咖哩飯",
-    "NA": "Curry of Knowledge",
-    "KR": null
+    "NA": "Brainy Curry",
+    "KR": "지식의 카레"
   },
   "石材": {
     "JP": null,
@@ -4924,15 +6023,22 @@
     "JP": null,
     "CN": "祝福锁定巧克力〔草莓〕",
     "TW": "祝福鎖定巧克力〔草莓〕",
-    "NA": "Blessed Lock-On Choco (Strawberry)",
+    "NA": "Blessed Lock-On Chocolate (Strawberry)",
     "KR": "축복 록 온 초콜릿[스트로베리]"
   },
   "祝福ロックオンチョコ〔ブルーベリー〕": {
     "JP": null,
     "CN": "祝福锁定巧克力〔蓝莓〕",
     "TW": "祝福鎖定巧克力〔藍莓〕",
-    "NA": "Blessed Lock-On Choco (Blueberry)",
+    "NA": "Blessed Lock-On Chocolate (Blueberry)",
     "KR": "축복 록 온 초콜릿[블루베리]"
+  },
+  "神彩のレンズ": {
+    "JP": null,
+    "CN": "神彩透镜",
+    "TW": "神彩透鏡",
+    "NA": "Divine Lens",
+    "KR": null
   },
   "神秘蔦": {
     "JP": null,
@@ -4965,7 +6071,7 @@
   "秘密の地図〔ほら穴の財宝〕": {
     "JP": null,
     "CN": "秘密地图〔洞窟的财宝〕",
-    "TW": "秘密地圖〔洞窟的財寶〕",
+    "TW": "秘密地圖〔洞穴的財寶〕",
     "NA": "Secret Map (Treasure in the Cavern)",
     "KR": "비밀 지도[동굴의 보물]"
   },
@@ -5102,6 +6208,13 @@
     "NA": "Secret Map (Treasure above the Clouds)",
     "KR": "비밀 지도[구름 위의 보물]"
   },
+  "空の砕片": {
+    "JP": null,
+    "CN": "空之碎片",
+    "TW": "空之碎片",
+    "NA": "Sky Piece",
+    "KR": null
+  },
   "空中庭園謹製チョコ": {
     "JP": null,
     "CN": "空中庭园谨制巧克力",
@@ -5156,6 +6269,13 @@
     "CN": "终之花",
     "TW": "終之花",
     "NA": "Flower of the End",
+    "KR": "최후의 꽃"
+  },
+  "終焉のカチューシャ": {
+    "JP": null,
+    "CN": "终焉的头箍",
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "絶対正義セイントマルタの手配書": {
@@ -5185,6 +6305,13 @@
     "TW": "織田幕府點",
     "NA": "Oda Bakufu Point",
     "KR": "오다 진영 포인트"
+  },
+  "美味い酒": {
+    "JP": null,
+    "CN": "美酒",
+    "TW": "美酒",
+    "NA": "Exquisite Sake",
+    "KR": null
   },
   "聖夜の絆創膏": {
     "JP": null,
@@ -5242,6 +6369,13 @@
     "NA": "Pork Bun",
     "KR": "고기만두"
   },
+  "肉球アームリング": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "腕白煎餅": {
     "JP": null,
     "CN": "顽皮煎饼",
@@ -5270,6 +6404,13 @@
     "NA": "Floral Hairpin",
     "KR": "꽃 비녀"
   },
+  "花園のコサージュ": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "芳しい茅束": {
     "JP": null,
     "CN": "清香的茅束",
@@ -5284,6 +6425,13 @@
     "NA": "Proof of Hero",
     "KR": "영웅의 증표"
   },
+  "英霊極点交換チケット": {
+    "JP": null,
+    "CN": "英灵极点兑换券",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "茶の湯ポイント": {
     "JP": null,
     "CN": "茶道点数",
@@ -5295,8 +6443,8 @@
     "JP": null,
     "CN": "端茶志度内人偶",
     "TW": "端茶志度內人偶",
-    "NA": "Tea-Carrier Sitonai Doll",
-    "KR": null
+    "NA": "Tea-Serving Sitonai Doll",
+    "KR": "차 나르는 시토나이 인형"
   },
   "荒穂茶筅": {
     "JP": null,
@@ -5431,6 +6579,20 @@
     "NA": "Gáe Bolg Replica",
     "KR": "복제 게이 볼그"
   },
+  "褪せたマント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "親愛のミトン": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "言記しの紙": {
     "JP": null,
     "CN": "记言之纸",
@@ -5458,6 +6620,13 @@
     "TW": "護法之杖",
     "NA": "Magifender Wand",
     "KR": "호법 스틱"
+  },
+  "豊穣ポイント": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "豊臣幕府": {
     "JP": null,
@@ -5529,12 +6698,26 @@
     "NA": "Shell of Reminiscence",
     "KR": "추억의 소라껍데기"
   },
+  "遡行の羅針盤": {
+    "JP": null,
+    "CN": "回溯罗盘",
+    "TW": "回溯羅盤",
+    "NA": "Compass of Reversion",
+    "KR": null
+  },
   "遥かなる冒険のアストロラーベ": {
     "JP": null,
     "CN": "遥远冒险的星盘",
     "TW": "遙遠冒險的星盤",
     "NA": "Astrolabe of Faraway Adventures",
     "KR": "머나먼 모험의 아스트롤라베"
+  },
+  "遺霊箱": {
+    "JP": null,
+    "CN": "遗灵盒",
+    "TW": "遺靈盒",
+    "NA": "Reliquary of Departed Souls",
+    "KR": null
   },
   "金のズダ袋": {
     "JP": null,
@@ -5623,9 +6806,9 @@
   "鍵守りの松明": {
     "JP": null,
     "CN": "守钥者的火把",
-    "TW": "守護鑰匙的火炬",
-    "NA": "Lock-keeper's Torch",
-    "KR": null
+    "TW": "鑰匙看守的火把",
+    "NA": "Keykeeper's Torch",
+    "KR": "열쇠지기의 횃불"
   },
   "閑古鈴": {
     "JP": null,
@@ -5645,8 +6828,8 @@
     "JP": null,
     "CN": "除灵点数",
     "TW": "除靈點數",
-    "NA": "Exorcism Points",
-    "KR": null
+    "NA": "Exorcism Point",
+    "KR": "제령 포인트"
   },
   "陽気なコン": {
     "JP": null,
@@ -5736,8 +6919,8 @@
     "JP": null,
     "CN": "风云机关伊莉雅城通关符",
     "TW": "風雲機關伊莉雅城通行牌",
-    "NA": "Fuun Karakuri Illya's Castle Pass",
-    "KR": null
+    "NA": "Illya's Karakuri Castle Pass",
+    "KR": "풍운 꼭두각시 이리야성 통행증"
   },
   "食料": {
     "JP": null,
@@ -5745,6 +6928,13 @@
     "TW": "食物",
     "NA": "Food",
     "KR": "식량"
+  },
+  "首輪ドーナッツ": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "騎のコインチョコ": {
     "JP": null,
@@ -5790,10 +6980,10 @@
   },
   "骨董品の提灯": {
     "JP": null,
-    "CN": "古董品提灯",
-    "TW": "古董品的提燈",
-    "NA": "Antique Paper Lantern",
-    "KR": null
+    "CN": "古董提灯",
+    "TW": "古董提燈",
+    "NA": "Antique Lantern",
+    "KR": "골동품 제등"
   },
   "高価な巻物": {
     "JP": null,
@@ -5861,8 +7051,15 @@
   "魔甲斐レージポイント": {
     "JP": null,
     "CN": "魔甲斐里程点",
-    "TW": "魔甲斐狂暴點數",
-    "NA": "Makai Rage Points",
+    "TW": "魔甲斐里程點數",
+    "NA": "Makai Rage Point",
+    "KR": "마카이 레이지 포인트"
+  },
+  "魔芒石": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
     "KR": null
   },
   "魔術鉱石の欠片": {
@@ -5919,7 +7116,7 @@
     "CN": "黄金釜",
     "TW": "黃金釜",
     "NA": "Golden Cauldron",
-    "KR": null
+    "KR": "황금 가마솥"
   },
   "黄金髑髏": {
     "JP": null,
@@ -5927,6 +7124,13 @@
     "TW": "黃金骷髏",
     "NA": "Golden Skull",
     "KR": "황금 해골"
+  },
+  "黎溟琥珀": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
   },
   "黒曜鋭刃": {
     "JP": null,
@@ -5956,6 +7160,13 @@
     "NA": "Black Powder",
     "KR": "흑색 화약"
   },
+  "별을 보는 자의 티포트": {
+    "JP": null,
+    "CN": null,
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
   "？？？": {
     "JP": null,
     "CN": "？？？",
@@ -5980,9 +7191,9 @@
   "Ｍ５１チケット": {
     "JP": null,
     "CN": "Ｍ５１券",
-    "TW": "M51券",
+    "TW": "Ｍ５１券",
     "NA": "M51 Ticket",
-    "KR": null
+    "KR": "M51 티켓"
   },
   "ＭＩＳＯポテト": {
     "JP": null,
@@ -5995,36 +7206,57 @@
     "JP": null,
     "CN": "XIASHAN茶",
     "TW": "SAYAMA茶",
-    "NA": "SAYAMA Ocha",
+    "NA": "SAYAMA Tea",
     "KR": "SAYAMA 차"
   },
   "ＴＡＫＡＳＵＧＩポイント": {
     "JP": null,
     "CN": "GAOSHAN点数",
     "TW": "TAKASUGI點數",
-    "NA": "TAKASUGI Points",
+    "NA": "TAKASUGI Point",
     "KR": "TAKASUGI 포인트"
+  },
+  "Ｕピース〔地〕": {
+    "JP": null,
+    "CN": "Ｕ碎片〔地〕",
+    "TW": "Ｕ碎片〔地〕",
+    "NA": "U Piece (Earth)",
+    "KR": "U피스[지]"
   },
   "Ｕピース〔水〕": {
     "JP": null,
-    "CN": "U碎片〔水〕",
-    "TW": "U碎片〔水〕",
+    "CN": "Ｕ碎片〔水〕",
+    "TW": "Ｕ碎片〔水〕",
     "NA": "U Piece (Water)",
-    "KR": null
+    "KR": "U피스[수]"
   },
   "Ｕピース〔火〕": {
     "JP": null,
     "CN": "Ｕ碎片〔火〕",
-    "TW": "U碎片〔火〕",
+    "TW": "Ｕ碎片〔火〕",
     "NA": "U Piece (Fire)",
+    "KR": "U피스[화]"
+  },
+  "Ｕピース〔風〕": {
+    "JP": null,
+    "CN": "Ｕ碎片〔风〕",
+    "TW": "Ｕ碎片〔風〕",
+    "NA": "U Piece (Wind)〕",
+    "KR": null
+  },
+  "Ｕメダル": {
+    "JP": null,
+    "CN": "Ｕ徽章",
+    "TW": "Ｕ獎牌",
+    "NA": "U Medal",
     "KR": null
   },
   "ＶＶＶスティック": {
     "JP": null,
     "CN": "ＶＶＶ弓杆",
-    "TW": "VVV弓桿",
+    "TW": "VVV琴弓",
     "NA": "VVV Stick",
-    "KR": null
+    "KR": "VVV 스틱"
   },
   "Ｗマッスルバーガー": {
     "JP": null,
@@ -6037,14 +7269,14 @@
     "JP": null,
     "CN": "CAOXIE猪排饭",
     "TW": "WARAJI豬排飯",
-    "NA": "WARAJI Katsudon",
+    "NA": "WARAJI Katsu Don",
     "KR": "WARAJI 카츠동"
   },
   "ＺＥＲＹフライ": {
     "JP": null,
     "CN": "ZERY豆饼",
     "TW": "ZERY可樂餅",
-    "NA": "ZERY Deep-Fry",
+    "NA": "ZELLY Fry",
     "KR": "ZERY 프라이"
   }
 }
