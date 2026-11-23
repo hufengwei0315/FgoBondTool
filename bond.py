@@ -251,43 +251,51 @@ for key in range (len(collection)):
     point_str = collection[key]['friendship']
     svt_id = int(collection[key]['svtId'])
     treasureDeviceLv1 = int(collection[key]['treasureDeviceLv1'])
+   
     if ( bond_point_level >= 0):
       #print (collection[key]['svtId'] +':'+point_str)
       #print(bond_point_level)
+     
       for key2 in range (len(svt_data)):
         idX = svt_data[key2]['idX']
         status = int(collection[key]['status'])
         if(idX == svt_id and status == 2):
-           bond_list = svt_data[key2]['servantBondGrowthList']
-           for key3 in range (len (bond_list)):
-            svt_bond_level = int(bond_list[key3]['level']) - 1
-            if(svt_bond_level == bond_point_level):
-                left_value = bond_list[key3]['bondPoint'] - point
-                #print('svt'+svt_data[key2]['mcLink'] +' id:'+str(idX) +' left point:'+str(left_value) + ' bond_level:' + str(bond_point_level))
-                if(svt_data[key2]['cost']==16):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1}
-                    list5.append(tinydict)
-                if(svt_data[key2]['cost']==12):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1}
-                    list4.append(tinydict)
-                if(svt_data[key2]['cost']==7):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1}
-                    list3.append(tinydict)
-                if(svt_data[key2]['cost']==4):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1}
-                    list2.append(tinydict)
-                if(svt_data[key2]['cost']==3):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1}
-                    list1.append(tinydict)
-                if(svt_data[key2]['cost']==0):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1}
-                    list0.append(tinydict)
+            bond_list = svt_data[key2]['servantBondGrowthList']
+
+           # --- 修复核心：处理满羁绊 (>=15级) 与未满羁绊 ---
+            if bond_point_level >= len(bond_list):
+                # 已达到上限 (15羁绊)，剩余点数记为 0
+                left_value = 0
+                svt_bond_level = bond_point_level
+            else:
+                # 未满羁绊，直接利用下标获取下一级所需点数，无需 key3 循环
+                target_point = bond_list[bond_point_level]['bondPoint']
+                left_value = target_point - point
+                svt_bond_level = bond_point_level
+            # 组装数据
+            tinydict = {
+                    "id": idX,
+                    "svtId": svt_data[key2]['collectionNo'],
+                    "mcLink": svt_data[key2]['mcLink'],
+                    "bondPoint": point,
+                    "bondLevel": svt_bond_level,
+                    "bondLeft": left_value,
+                    "treasureDeviceLv1": treasureDeviceLv1
+                }    
+            # 根据 Cost 分类
+            cost = svt_data[key2]['cost']
+            if cost == 16:
+                list5.append(tinydict)
+            elif cost == 12:
+                list4.append(tinydict)
+            elif cost == 7:
+                list3.append(tinydict)
+            elif cost == 4:
+                list2.append(tinydict)
+            elif cost == 3:
+                list1.append(tinydict)
+            elif cost == 0:
+                list0.append(tinydict)      
 
 
 

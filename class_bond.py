@@ -191,35 +191,28 @@ for key in range (len(collection)):
         status = int(collection[key]['status'])
         if(idX == svt_id and status == 2):
            bond_list = svt_data[key2]['servantBondGrowthList']
-           for key3 in range (len (bond_list)):
-            svt_bond_level = int(bond_list[key3]['level']) - 1
-            if(svt_bond_level == bond_point_level):
-                left_value = bond_list[key3]['bondPoint'] - point
-                #print('svt'+svt_data[key2]['mcLink'] +' id:'+str(idX) +' left point:'+str(left_value) + ' bond_level:' + str(bond_point_level))
-                if(svt_data[key2]['cost']==16):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1,"cost":16}
-                    totalList.append(tinydict)
-                if(svt_data[key2]['cost']==12):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1,"cost":12}
-                    totalList.append(tinydict)
-                if(svt_data[key2]['cost']==7):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1,"cost":7}
-                    totalList.append(tinydict)
-                if(svt_data[key2]['cost']==4):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1,"cost":4}
-                    totalList.append(tinydict)
-                if(svt_data[key2]['cost']==3):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1,"cost":3}
-                    totalList.append(tinydict)
-                if(svt_data[key2]['cost']==0):
-                    # [data[j]["id"], data[j]["svtId"], data[j]["mcLink"],data[j]["bondPoint"],data[j]["bondLevel"],data[j]["bondLeft"]]
-                    tinydict ={"id":idX,"svtId":svt_data[key2]['collectionNo'],"mcLink":svt_data[key2]['mcLink'],"bondPoint":point,"bondLevel":svt_bond_level,"bondLeft":left_value,"treasureDeviceLv1":treasureDeviceLv1,"cost":0}
-                    totalList.append(tinydict)
+           cost = svt_data[key2]['cost']
+
+           # 满羁绊时没有下一级数据，剩余点数记为 0，但仍要写入表格
+           if bond_point_level >= len(bond_list):
+               left_value = 0
+               svt_bond_level = bond_point_level
+           else:
+               left_value = int(bond_list[bond_point_level]['bondPoint']) - point
+               svt_bond_level = bond_point_level
+
+           if cost in (16, 12, 7, 4, 3, 0):
+               tinydict = {
+                   "id": idX,
+                   "svtId": svt_data[key2]['collectionNo'],
+                   "mcLink": svt_data[key2]['mcLink'],
+                   "bondPoint": point,
+                   "bondLevel": svt_bond_level,
+                   "bondLeft": left_value,
+                   "treasureDeviceLv1": treasureDeviceLv1,
+                   "cost": cost
+               }
+               totalList.append(tinydict)
 
 #print(len(totalList))
 data_open_excel_lv(totalList)

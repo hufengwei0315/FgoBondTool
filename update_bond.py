@@ -47,7 +47,7 @@ user_file_object = open(user_data_path,encoding="utf-8")
 try:
     user_data_text = user_file_object.read()  #结果为str类型
 finally:
-    object.close()
+    user_file_object.close()
 wiki_data = json.loads(user_data_text)
 
 bond_servant = []
