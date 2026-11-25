@@ -1,0 +1,1063 @@
+[{
+  "collectionNo": 401,
+  "mcLink": "尼莫〔圣诞〕",
+  "fandomLink": "Nemo_(Santa)",
+  "releasedAt": 1703030492,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/405300.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/4053004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_401.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_401.png"],
+  "mcSprites": ["尼莫〔圣诞〕_model_1.png"]
+}, {
+  "collectionNo": 402,
+  "mcLink": "大和武尊",
+  "fandomLink": "Yamato_Takeru",
+  "nicknames": {
+    "CN": ["日本武尊"]
+  },
+  "releasedAt": 1704034887,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/105900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1059004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_402.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_402.png"],
+  "mcSprites": ["大和武尊_model_1.png"]
+}, {
+  "collectionNo": 403,
+  "mcLink": "源赖光／丑御前",
+  "fandomLink": "Ushi_Gozen",
+  "nicknames": {
+    "CN": ["仇奶光", "仇赖光"]
+  },
+  "releasedAt": 1705482090,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1101800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/11018004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_403.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_403.png"],
+  "mcSprites": ["源赖光／丑御前_model_1.png"]
+}, {
+  "collectionNo": 404,
+  "mcLink": "由井正雪",
+  "fandomLink": "Yui_Shōsetsu",
+  "releasedAt": 1705482090,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/505400.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/5054004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_404.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_404.png"],
+  "mcSprites": ["由井正雪_model_1.png"]
+}, {
+  "collectionNo": 405,
+  "mcLink": "宫本伊织",
+  "fandomLink": "Miyamoto_Iori",
+  "releasedAt": 1705482090,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1060004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_405.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_405.png"],
+  "mcSprites": ["宫本伊织_model_1.png"]
+}, {
+  "collectionNo": 406,
+  "mcLink": "安德洛墨达",
+  "fandomLink": "Andromeda",
+  "nicknames": {
+    "CN": ["仙女座"]
+  },
+  "releasedAt": 1707901289,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/405500.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/4055004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_406.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_406.png"],
+  "mcSprites": ["安德洛墨达_model_1.png"]
+}, {
+  "collectionNo": 407,
+  "mcLink": "玛丽·安托瓦内特〔Alter〕",
+  "fandomLink": "Marie_Antoinette_(Alter)",
+  "nicknames": {
+    "CN": ["仇玛丽", "黑玛丽"]
+  },
+  "releasedAt": 1710932489,
+  "obtains": ["story"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1101300.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/11013004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_407.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_407.png"],
+  "mcSprites": ["玛丽·安托瓦内特〔Alter〕_model_1.png"]
+}, {
+  "collectionNo": 408,
+  "mcLink": "耀星哈桑",
+  "fandomLink": "Hassan_of_the_Shining_Star",
+  "releasedAt": 1710932489,
+  "obtains": ["permanent"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/605000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/6050004_merged.png", "https://static.atlasacademy.io/JP/External/FDS/Card/card_sg_408.png", "https://static.atlasacademy.io/JP/External/FDS/Figure/figure_408.png"],
+  "mcSprites": ["耀星哈桑_model_1.png", "耀星哈桑灵衣11模型.png"]
+}, {
+  "collectionNo": 409,
+  "mcLink": "岩窟王 基督山",
+  "fandomLink": "The_Count_of_Monte_Cristo",
+  "nicknames": {
+    "CN": ["基岩", "新伯爵", "黑伯爵"]
+  },
+  "releasedAt": 1711530088,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1101700.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/11017004_merged.png"],
+  "mcSprites": ["岩窟王_基督山_model_1.png"]
+}, {
+  "collectionNo": 410,
+  "mcLink": "亚历山德罗·迪·卡利奥斯特罗",
+  "fandomLink": "Alessandro_di_Cagliostro",
+  "nicknames": {
+    "CN": ["卡伯爵"]
+  },
+  "releasedAt": 1711530088,
+  "obtains": ["story"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2800700.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/28007004_merged.png"],
+  "mcSprites": ["亚历山德罗·迪·卡利奥斯特罗_model_1.png"]
+}, {
+  "collectionNo": 411,
+  "mcLink": "E－火玛丽",
+  "nicknames": {
+    "CN": ["火之奥尔加玛丽", "火所长", "火所长,火玛丽,火之奥尔加玛丽", "火玛丽"]
+  },
+  "releasedAt": 1712912487,
+  "obtains": ["unavailable"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/9945590.png"]
+}, {
+  "collectionNo": 412,
+  "mcLink": "E－水玛丽",
+  "nicknames": {
+    "CN": ["水之奥尔加玛丽", "水所长", "水所长,水玛丽,水之奥尔加玛丽", "水玛丽"]
+  },
+  "releasedAt": 1712912487,
+  "obtains": ["unavailable"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/9945600.png"]
+}, {
+  "collectionNo": 413,
+  "mcLink": "苍崎青子",
+  "fandomLink": "Aozaki_Aoko",
+  "nicknames": {
+    "CN": ["第五魔法使"]
+  },
+  "releasedAt": 1714129286,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2501400.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/25014004_merged.png"],
+  "mcSprites": ["苍崎青子_model_1.png", "超级青子_model.png"]
+}, {
+  "collectionNo": 414,
+  "mcLink": "静希草十郎",
+  "fandomLink": "Shizuki_Sōjūrō",
+  "releasedAt": 1714129286,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/704900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/7049004_merged.png"],
+  "mcSprites": ["静希草十郎_model_1.png", "静希草十郎_model_猫.png"]
+}, {
+  "collectionNo": 415,
+  "mcLink": "久远寺有珠",
+  "fandomLink": "Kuonji_Alice",
+  "releasedAt": 1714554096,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/505500.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/5055004_merged.png"],
+  "mcSprites": ["久远寺有珠_model_1.png", "久远寺有珠_model_企鹅.png"]
+}, {
+  "collectionNo": 416,
+  "mcLink": "响＆千键",
+  "fandomLink": "Azumi_no_Isora_(Hibiki_&_Chikagi)",
+  "nicknames": {
+    "CN": ["阿昙矶良"]
+  },
+  "releasedAt": 1719572490,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1001700.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/10017004_merged.png"],
+  "mcSprites": ["响＆千键_model_1.png"]
+}, {
+  "collectionNo": 417,
+  "mcLink": "埃列什基伽勒(Beast)",
+  "nicknames": {
+    "CN": ["兽艾蕾", "太空埃列什基伽勒", "宇宙埃列什基伽勒", "宇宙蕾", "安基埃列什基伽勒", "水着", "水艾蕾", "泳装", "泳装艾蕾"]
+  },
+  "releasedAt": 1722762094,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/3300200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/33002004_merged.png"],
+  "mcSprites": ["埃列什基伽勒(Beast)_model_1.png"]
+}, {
+  "collectionNo": 418,
+  "mcLink": "谜之代行者C.I.E.L",
+  "nicknames": {
+    "CN": ["咖喱学姐", "学姐", "教教我吧！希耶尔老师", "星之希耶尔", "请教教我！希耶尔老师"]
+  },
+  "releasedAt": 1723633296,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2300900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/23009004_merged.png"],
+  "mcSprites": ["谜之代行者C.I.E.L_model_1.png", "谜之代行者C.I.E.L灵衣11模型.png"]
+}, {
+  "collectionNo": 419,
+  "mcLink": "多布雷尼亚·尼基季奇(Lancer)",
+  "nicknames": {
+    "CN": ["水尼基", "水毛妹"]
+  },
+  "releasedAt": 1723633296,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/305500.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3055004_merged.png"],
+  "mcSprites": ["多布雷尼亚·尼基季奇(Lancer)_model_1.png"]
+}, {
+  "collectionNo": 420,
+  "mcLink": "徐福(Avenger)",
+  "nicknames": {
+    "CN": ["仇徐福", "水徐福", "泳装徐福"]
+  },
+  "releasedAt": 1723633296,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1101900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/11019004_merged.png"],
+  "mcSprites": ["徐福(Avenger)_model_1.png"]
+}, {
+  "collectionNo": 421,
+  "mcLink": "BB迪拜",
+  "nicknames": {
+    "CN": ["BB宇宙", "DB", "黄金BB"]
+  },
+  "releasedAt": 1724835694,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2300600.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/23006004_merged.png"],
+  "mcSprites": ["BB迪拜_model_1.png"]
+}, {
+  "collectionNo": 422,
+  "mcLink": "特诺奇蒂特兰",
+  "nicknames": {
+    "CN": ["泳装特拉洛克", "特拉洛克", "维齐洛波奇特利", "雨神"]
+  },
+  "releasedAt": 1724835694,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2301000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/23010004_merged.png"],
+  "mcSprites": ["特诺奇蒂特兰_model_1.png"]
+}, {
+  "collectionNo": 423,
+  "mcLink": "谜之女主角XX〔Alter〕",
+  "releasedAt": 1724835694,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2501600.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/25016004_merged.png"],
+  "mcSprites": ["谜之女主角XX〔Alter〕_model_1.png"]
+}, {
+  "collectionNo": 424,
+  "mcLink": "岸波白野",
+  "nicknames": {
+    "CN": ["扎比夫"]
+  },
+  "releasedAt": 1726822912,
+  "obtains": ["clearReward", "friendPoint"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2300700.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/23007004_merged.png"],
+  "mcSprites": ["岸波白野_model_1.png"]
+}, {
+  "collectionNo": 425,
+  "mcLink": "岸波白野(女性)",
+  "nicknames": {
+    "CN": ["扎比子"]
+  },
+  "releasedAt": 1726822912,
+  "obtains": ["clearReward", "friendPoint"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2300800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/23008004_merged.png"],
+  "mcSprites": ["岸波白野(女性)_model_1.png"]
+}, {
+  "collectionNo": 426,
+  "mcLink": "Kazuradrop",
+  "nicknames": {
+    "CN": ["猪笼草", "糖果藤蔓", "缪瑞恩", "藤蔓之滴"]
+  },
+  "releasedAt": 1729076507,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1001800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/10018004_merged.png"],
+  "mcSprites": ["Kazuradrop_model_1.png", "Kazuradrop灵衣11模型.png"]
+}, {
+  "collectionNo": 427,
+  "mcLink": "图坦卡蒙",
+  "releasedAt": 1731495693,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/205300.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/2053004_merged.png"],
+  "mcSprites": ["图坦卡蒙_model_1.png", "图坦卡蒙灵衣11模型.png"],
+  "mcProfiles": {
+    "0": ["古埃及第18王朝的法老。\n木乃伊、宝物、「图坦卡蒙的诅咒」等等，\n因其墓葬在20世纪初年被开掘而有着很高的知名度。\n他在9岁前后即位，在18岁左右死去。\n除了以上这些，他一生的足迹也好，留下的功绩也罢，\n基本都包裹在重重谜团当中。\n也有说法称，他从头到尾都是个身体病弱的傀儡……\n\n作为英灵来说未免过于脆弱的躯体、\n身为王者而言显得过分稳重的言行、\n当成少年来看实在过于老成的眼瞳……\n在所有的这些当中蕴藏着深邃的睿智和危险的觉悟，\n他就是这样一位Archer职阶的从者。"],
+    "1": ["身高／体重：118cm·22kg\n出处：史实\n地域：埃及\n属性：秩序·善　　副属性：人　　性别：男性\n以即位时的肉体现界。\n据本人说，「这就是全盛期」。"],
+    "2": ["图坦卡蒙在世的古埃及第18王朝末期有着「阿玛纳时代」的别称，\n是在信仰、文化层面发生了巨大变革的异端时代。\n由于后世的法老抹除了相应的记载，有关这个时代的情报有着明显的欠缺。\n而图坦卡蒙之名在历史上几乎被完全抹除，\n某种意义上也保护了他的墓葬，使其免遭破坏或是盗采。\n1922年，当霍华德·卡特和第五代卡那封伯爵一行人在执着的发掘和调查之下终于抵达图坦卡蒙的陵寝时，\n他的遗骸和超过5000件陪葬品，基本都在没有经过任何染指的情况下保存完好。\n尽管有着不少比图坦卡蒙更加富有的法老，\n但在出土的宝物数目这方面，图坦卡蒙却是最多的。\n大量出土的宝物，还有他那谜团重重的人生，\n至今仍在不断地吸引着人们的视线。"],
+    "3": ["有着非常不像法老该有的，极为温和且具有奉献精神的性格。\n不拘泥于对方的身份和与自己的关系，待人接物十分谦恭，\n不会否定对方，能够站在对方的立场上，为对方而行动。\n始终抱持着由「能够将自己这一资源充分利用的最高效率」而生的\n「要怎样为人与世界服务呢」这样的想法。\n其结果，他时不时就会选择诸如「凭借自己的专断和力量擅自解决事件」\n「在暗中采取行动，在被发现之前就把问题搞定」之类的手段。\n\n本来拥有适性的职阶是Caster和Rider。\nArcher职阶的图坦卡蒙会用宝具和魔术来弥补匮乏的机动性，\n用各种花样的小技巧来弥补魔力运用的不稳定。\n此外，因为有意选择了接近「死者」的存在方式，\n所以能够借此确保其运作能力和「杀手锏」的威力。\n可以说是非常专精于某一领域的灵基特性了，\n但因为这个职阶能够单独行动的特性和他很合得来，\n所以综合来说，也蕴藏着能够大显身手的可能性。"],
+    "4": ["『诸神之中，拥有美丽容颜者』\n阶级：B　种类：对军宝具\n有效范围：1～30　最大捕捉：20人\n\nNefer Her Imi Netjeru\n举世闻名的图坦卡蒙的黄金面具。\n可自动向敌对者降下惩罚的魔术防御装置。\n能够浮游在空中，并以一定速度飞行。\n还能搭乘1～2个单位。\n虽然也能经由图坦卡蒙的意志进行操作，\n但基本上都是在自律活动，\n面对被图坦卡蒙视作敌人的对象，会发射具备阳光之概念的诅咒箭矢，\n尝试击溃对象。\n虽说拥有很高的攻击性，但本质上是防具，\n比起狙击，更多是把力量发挥在迎击上。\n如果装备在身就能提供强固的防御力，\n但也因为其攻防一体的弊端，\n在饱和攻击状态下对魔力就会减半。\nArcher职阶的图坦卡蒙将其作为常时发动型宝具持有。\n『FGO』中被用作通常武器。"],
+    "5": ["（以下的宝具情报，\n　仅对信任度达到了一定程度的御主开放）\n\n『神秘过度的心脏』\n阶级：B++　种类：对人宝具\n有效范围：0　最大捕捉：1人\n\nIbi r Wenutef Nebedet Gereh\n图坦卡蒙丢失的心脏。\n被施加了状态面板隐藏，所以御主无法单方面得知其存在。\n通过消费这一宝具，就能交换购来相当于B阶级的神秘。\n如果想要交换的神秘是「接受以心脏作为活祭的怪物或神明」，\n则其阶级还会大幅提升。\n也可以用做塑成圣甲虫（Scarabée）形状的护符，\n将自己的灵核从体内切割、分离出来，寄宿在其中充当心脏。\n因为一旦使用它就意味着灵核的消灭，通常也就免不得退散的结局，\n所以图坦卡蒙对于其使用的判断极为慎重。\n如果他的御主不够善良就不会对其公开，如果使用途径违反了他自己的意愿就会强烈抵抗。\n虽然也有用做强力的魔力增幅装置的潜力，\n但图坦卡蒙那幼小脆弱的躯体无法发挥其真正价值。\n\n（以下是与迦勒底缔结契约的灵基\n　所达到的『健康成长的IF』的完整规格）\n \n身高／体重：174cm·63kg\n\n○虚幻的日出之翼：B\n藉由史实中不可能得到的异境之神的恩惠，\n得到了与法老身份相称的肉体。\n伴随着魔力运用的改善和稳定化，\n也能做到稳定且可持续地运用宝具了。"],
+    "6": ["牺牲自己守护了国家和民众，睿智与奉献的少年王。\n虽然自幼病弱，却聪慧过人，将自己短暂的寿命\n尽数用在了处理威胁王国的神代灾厄上。\n尽管最后成功地将「阿玛纳时代」完全埋藏于黑暗，\n由此得以将灾厄彻底从人类史中抹消掉，\n但他的决断也导致了心腹盟友之间的冲突，\n其结局也化作了沾染鲜血的不祥之物。\n本以为怀抱着悔恨的自己应该已经完全消散于世间，\n竟然反倒成为了后世最为知名的法老，\n这应该是他最大的失算。\n\n英灵图坦卡蒙平静却又无比强烈地悔恨着自己的失策。\n这份未能释怀的遗憾，或许终将升华为一股热情，\n驱使他挺身面对新世界的灾厄吧。\n不过，成为他的御主之人，必须时刻留心一点。\n那就是他的热情之中，始终包含着「牺牲自己」这一选项。"]
+  }
+}, {
+  "collectionNo": 428,
+  "mcLink": "梵高〔矿工〕",
+  "nicknames": {
+    "CN": ["枪梵高"]
+  },
+  "releasedAt": 1731495693,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/305600.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3056004_merged.png"],
+  "mcSprites": ["梵高〔矿工〕_model_1.png", "梵高〔矿工〕灵衣11模型.png"]
+}, {
+  "collectionNo": 429,
+  "mcLink": "娄希",
+  "releasedAt": 1733907694,
+  "obtains": ["permanent"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/705000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/7050004_merged.png"],
+  "mcSprites": ["娄希_model_1.png"]
+}, {
+  "collectionNo": 430,
+  "mcLink": "阿比盖尔·威廉姆斯〔圣诞〕",
+  "nicknames": {
+    "CN": ["圣诞阿比"]
+  },
+  "releasedAt": 1733907694,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2800800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/28008004_merged.png"],
+  "mcSprites": ["阿比盖尔·威廉姆斯〔圣诞〕_model_1.png"]
+}, {
+  "collectionNo": 431,
+  "mcLink": "Phantasmoon",
+  "nicknames": {
+    "CN": ["Santasmoon", "Space Phantasmoon Ⅴ", "Space PhantasmoonⅤ", "幻月", "月披", "白公主", "白月姬", "魔法少女"]
+  },
+  "releasedAt": 1735052493,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2800900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/28009004_merged.png"],
+  "mcSprites": ["Phantasmoon_model_1.png"]
+}, {
+  "collectionNo": 432,
+  "mcLink": "理查一世",
+  "nicknames": {
+    "CN": ["狮心王理查", "理查1世", "理查一世"]
+  },
+  "releasedAt": 1735657293,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1061004_merged.png"],
+  "mcSprites": ["理查一世_model_1.png"],
+  "mcProfiles": {
+    "0": ["究竟是勇猛的王，还是渴求着鲜血的蹂躏者。\n传说与现实——纵情驰骋巡游于神话和历史的交界处的理查一世。\n在运筹帷幄之后转头跃居战场最前线的粗犷之王，而在迦勒底，他的故事又是否也能够展现其光辉呢——敬请期待！", "兼有着信徒的虔诚，和连神明都不足为惧的无畏这两面的狮心王。\n既非Alter，也非Alterego。\n这一姿态，也是同时拥有许多不同情感的豹变无常之君主狮心王的『原本具有的侧面』之片角。"],
+    "1": ["身高／体重：178cm·66kg\n出处：史实\n地域：欧洲\n属性：秩序·中庸　　副属性：人　　性别：男性\n明明身为英格兰王，却不会说英语，虽然身为英灵的他有意将其当作秘密保守，但这实在是很有名的一则轶事。", "身高／体重：178cm·66kg\n出处：史实？\n地域：欧洲\n属性：秩序·中庸　　副属性：人　　性别：男性\n身为狮心王的名号、灵魂的存在方式和炼狱之火相结合，令其外观变成了狮子的模样。\n虽然外表变得相当不得了，但上述数值仍然是属于化作其核心的原灵基的数值。"],
+    "2": ["○性格\n正如“狮心王”这个名号的由来所示，是勇敢无畏的存在。因为他在采取行动之前，已经充分理解自己的行为会带来什么后果，所以与盲目的勇猛或是鲁莽无谋有所区别。然而，他情感的“油门（Accel）”踩得似乎有些过头了。\n就算经过了冷静且持续的分析，他也会得出『现在在这里爆发这种情感是最优解！』的结论，最终还是会把喜怒哀乐一股脑爆发出来，这样的性格实在棘手。\n\n对御主的态度相当友善（Friendly）。\n虽然他的灵基状态中愤怒或暴虐的侧面是比较稀薄，但说到底还是因为御主从未做过让他震怒的事情。所以他把御主当成了一位令人愉快的朋友。\n在他看来，御主不是他的主君。而是一个为了拯救人类，敢于挑战这条连英雄都会觉得有勇无谋的道路的厉害伙伴，比起自己更具激情。他觉得这样的朋友，比起主君或家人都更加值得他拼上性命去守护。", "会化身黑狮，是因为他曾为自己生前犯下的诸多罪孽发愿，『神啊，请让此身受炼狱之火的炙烤，直到此世终结』。\n勇猛到被冠以“狮心王”之名的他，并不会感到恐惧。曾向神表露怨愤一事也好，以自己心中所想为先而跨越了当时伦理的界限一事也好——在历史的洪流中，曾以其手决定数千名俘虏的生死一事也罢。\n\n那位王都不会为之感到恐惧。连自己的魂灵会被火炎灼烧殆尽这件事也是如此。还有和自己的生身父亲兵戎相见、杀害手无寸铁的无辜民众，这些事情也是一样。\n\n甚至，就连爱人这件事也不例外。"],
+    "3": ["生前，他的情感波动极大，甚至其性格看起来几乎能以秒为单位发生剧烈变化。然而，Saber状态的灵基却又鲜明地表现出对人极其友好的特质。\n但这并不意味着他的本质有所改变。他依然能够带着和善的笑容，毫不犹豫地挥下利刃斩杀敌人。如果他认定了御主是个令人厌恶之人，那么他完全有可能抢在御主使用令咒之前，就直接将对方斩杀。\n即便因此而导致自身的消失，他也不会为之恐惧。这种无所畏惧的勇猛，正是“狮心王”性格中最为棘手的部分。\n\n一位自称“圣日耳曼”的可疑宫廷魔术师曾这样评价他：\n『像你这样性格麻烦的人，上天却赋予了你为王的血脉与习武的才能\n　……啊啊真可怕！　正因如此，一直以来你的母亲才会给你讲那么多的英雄故事，\n　希望以此作为你人生的范本吧。』\n\n正因他始终憧憬着那些英雄们——对他而言，迦勒底就像是即便凭借圣杯的力量也无法抵达的乐园一般的地方。哪怕是王，沉迷其中也实在无可厚非。", "若他以Rider的灵基显现的话，也有可能会被和Saber灵基截然不同的愤怒或出于敌意的激情所裹挟，成为只要为了胜利可以不避讳任何恶德之行的灵基。\n在那样的情况下，他便会化作将拥有的一切干脆利落、分毫不剩地投入战争的蹂躏之暴君——哪怕是与他所憧憬的亚瑟王为敌，他也会怀着敬意，以其千变万化的暴虐挑起战事吧。\n\n不过，即便是那样的Rider灵基，只要和这次相同的『条件』充分的话，最终也能够转变为这受炼狱燎灼的状态。\n在这层意义上，或许也可以说，理查那不管是什么灵基都不会发生改变的本质，正是这炼狱之火吧。"],
+    "4": ["○狮心（神速）：A\n作为狮心（Lion Heart）之体现的技能。那是面对任何事物都无所畏惧的勇猛和行军速度的迅捷化作技能的产物。能够唤起敌方的畏惧和警戒之心，同时提升己方的士气，并加速己方全体的行军速度。\n\n○百般骥足：A\n来自他在武艺、艺术、情爱等诸多领域都具备才能的逸闻。对于生前就有所涉猎的事物可以达到B阶级以上的水准；而面对从头开始学起的新事物，也能以比一般人更快的速度掌握。由于在年幼时就展现出其天才之处，性格也在各方面变得有些扭曲，但每当这种情况发生时，他的母亲阿基坦的埃莉诺（Aliénor d'Aquitaine）总会训斥道，『你在圆桌之前也敢这样说吗？』由此他才没有走上歧途。", "○永恒遥远的胜利之剑\n阶级：D～A+　种类：对军宝具\n有效范围：1～99　最大捕捉：1～1000个\n\nExcalibur\n作为他憧憬着亚瑟王传说并以成为其传承的继承者为目标的生存方式的结果，在生前获得的某种『神秘』。\n这是将其力量，和他会将手执的武器逐一命名为『誓约胜利之剑（Excalibur）』的传说两者相结合从而宝具化的产物。\n虽然能够将手执的任何武器——甚至是炼狱之火——当作誓约胜利之剑来使用，但决无法抵达真正的『星之圣剑』的境界。哪怕他手里握着的是真正的誓约胜利之剑也一样。\n原本是宝具，但在本作中当作技能处理。"],
+    "5": ["『为圆环十字奏响狮子吧』\n阶级：A　种类：对军宝具\n有效范围：—　最大捕捉：—\n\nRounds of Leonheart\n以自身灵基为触媒，将他生前的有缘之人们以从者或是随从、指导者等身份显现的宝具。其召唤数量会随着御主的魔力量与作为召唤场地的土地的基础条件发生变化。充其量只能算辅助性质的存在，是在战斗中以影子的形式若隐若现的可靠伙伴们。\n\n　未能在卡姆兰的战场上死去的骑士残影。\n　杀死了狮心王本人的射手。\n　假称自己是艾凡赫的某人。\n　湖中仙女们那诸多飞沫中的一点碎片。\n　狮心王生前从未胜过的当代首屈一指的骑兵。\n　罗宾汉们的史诗中的一节。\n \n虽然理查本人并未察觉，但实际上还有一位。不过要在这里详述的话，余下的篇幅未免有些捉襟见肘。", "『咆吼吧狮子，吟咏那飒飒燃烧的炼狱吧』\n阶级：A　种类：对军宝具\n有效范围：99　最大捕捉：1～999个\n\nUtopie Purgatoire\n狮心王不仅是一位运筹帷幄的军略家，更是一位能以远超旁人的速度驰骋战场的王。这就是那样一种几乎可以说是乱来一通的战斗方式化作宝具的产物。\n在被炼狱之火包裹的状态下显现的狮群，究竟是否和英格兰王室的纹章存在某种关联——恐怕就连王本人也搞不明白吧。\n\n也或许，就像纹章上的图案一样，在他的心中也豢养着三头狮子。"],
+    "6": ["○关于雪原市的圣杯战争\n在发生雪原市圣杯战争的那条世界线上，他在生前曾邂逅仍残留于英格兰的神秘残渣——湖之少女，以及被她选中的一名骑士（作为凭依之躯，承载着那些未能在卡姆兰随亚瑟王殉死者的遗憾的集合体），并最终获得了誓约胜利之剑的剑鞘，倾尽自身的所有力量制作了一个保存容器，将其埋藏在后来被爱因兹贝伦家发掘的地点。\n因此，有传闻称，若以那个保存容器——亦即并非誓约胜利之剑的剑鞘本身，而是残留着湖之少女的魔力残渣之物——作为触媒，便有极低概率将他召唤出来。不过，在未发生雪原市圣杯战争的世界线中，这一点无法保证。\n\n在雪原市，他邂逅了与迦勒底不同的御主，并以与此次不同的形式自由奔放地战斗。虽然与迦勒底的倾向不同，但他与那位短时间内便建立起深厚牵绊的御主并肩作战，甚至与吉尔伽美什等强敌展开了激烈的战斗——不过，那又是另一个故事了。\n\n现在看来，就是在那场圣杯战争中，他接触到了『摇滚乐』与『电影』等世俗的概念。这些东西虽然没能留下清晰的记忆，却似乎以记录的形式铭刻下来了，因此在迦勒底中，他也对电影与摇滚音乐充满兴趣。\n\n「我说啊，御主！　音乐节！　咱们来办音乐节吧！\n　电影节也可以！　把筹办的过程拍成纪录片，\n　送给敌人吧。说不定他们看了就会被感动，\n　然后主动来求我们缔结和平关系了呢！」\n\n顺带一提——在某条世界线中，成为理查一世御主的那位女性，可以说是足以影响其灵基本身的存在。或许是为了避免其陷入混乱，在此次迦勒底的召唤中，连那名女性的名字也无法从记录中调取。尽管如此，他依然隐约感觉到『除了迦勒底的御主之外，还有某种刻印在自己灵魂中的存在』。这或许正是他为何会特意行动，去拯救那个本应与自己无关的『未曾召唤出自己的雪原市』的原因之一吧。", "无常之果实，在雪原市地下扩展的冥界，以及伪大圣杯的残渣。讽刺的是，弟弟为了将兄长狮心王从桎梏中解放出来而层层积累的一切，最终却反而确立了那副在炼狱之火中被焚烧的灵基姿态。\n然而，狮心王并未对此怀恨在心。相反，他甚至心怀感激。因为那是凭借作为魔力资源的圣杯也无法实现的愿望，『像自己这样的存在，本就应当在炼狱中被焚烧』。他认为，是弟弟替自己实现了它。但正是这份感谢，反而再次成为折磨弟弟的枷锁。\n狮心王并非不明白这一点。\n但即便如此——他依旧不畏惧向弟弟表达感激。无论是被弟弟厌恶，还是伤及弟弟的那颗对他而言无比重要的心，他都不畏惧。\n\n从生前到现在，他一直如此。在亲手屠杀俘虏之后，他仍能面对试图拯救那些俘虏的敌国权贵，面带笑容地举杯共饮。回应他的人同样气度惊人，而他也能堂堂正正地踏入敌营，为了交涉而拜访对方的营帐。\n\n还有一次，在俘获那名以箭贯穿自己肩膀，给自己造成致命伤的弓兵之后，他不仅赐予他赞赏之词，还赏以金钱，将其释放。\n\n他始终顺从自己的情感行事——以英雄之名行事，既不畏惧自身的死亡，也不畏惧国家的存亡。这样的心性，从某种意义上来说，本身便是一种诅咒。\n\n切莫忘记。\n王，已不再畏惧。\n\n即便是将御主与迦勒底，一同焚烧于他亲自召来的炼狱之火中，也在所不惜。"]
+  }
+}, {
+  "collectionNo": 433,
+  "mcLink": "比肖内",
+  "nicknames": {
+    "CN": ["奶龙", "毒龙", "纹章蛇", "纹章龙", "绿龙"]
+  },
+  "releasedAt": 1736931697,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/305700.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3057004_merged.png"],
+  "mcSprites": ["比肖内_model_1.png"]
+}, {
+  "collectionNo": 434,
+  "mcLink": "黑姬",
+  "releasedAt": 1736931697,
+  "obtains": ["permanent"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1062004_merged.png"],
+  "mcSprites": ["黑姬_model_1.png"]
+}, {
+  "collectionNo": 435,
+  "mcLink": "小野小町",
+  "releasedAt": 1739350921,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/505800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/5058004_merged.png"],
+  "mcSprites": ["小野小町_model_1.png"]
+}, {
+  "collectionNo": 436,
+  "mcLink": "E－宏玛丽",
+  "nicknames": {
+    "CN": ["地之奥尔加玛丽", "地所长", "地所长,地玛丽,地之奥尔加玛丽", "地玛丽"]
+  },
+  "releasedAt": 1740733307,
+  "obtains": ["unavailable"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/9946280.png"]
+}, {
+  "collectionNo": 437,
+  "mcLink": "但丁·阿利吉耶里",
+  "releasedAt": 1741172499,
+  "obtains": ["story"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2801000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/28010004_merged.png"],
+  "mcSprites": ["但丁·阿利吉耶里_model_1.png", "但丁·阿利吉耶里灵衣11模型.png"]
+}, {
+  "collectionNo": 438,
+  "mcLink": "梅塔特隆·贞德",
+  "nicknames": {
+    "CN": ["睡贞", "神贞德"]
+  },
+  "releasedAt": 1746010927,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/901900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/9019004_merged.png"],
+  "mcSprites": ["梅塔特隆·贞德_model_1.png"]
+}, {
+  "collectionNo": 439,
+  "mcLink": "阿育王",
+  "releasedAt": 1746010927,
+  "obtains": ["story"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/305800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3058004_merged.png"],
+  "mcSprites": ["阿育王_model_1.png"]
+}, {
+  "collectionNo": 440,
+  "mcLink": "莉莉丝",
+  "nicknames": {
+    "CN": ["莉莉活"]
+  },
+  "releasedAt": 1746608514,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/705100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/7051004_merged.png"],
+  "mcSprites": ["莉莉丝_model_1.png"]
+}, {
+  "collectionNo": 441,
+  "mcLink": "堤丰·厄斐墨洛斯",
+  "nicknames": {
+    "CN": ["提丰", "果子龙"]
+  },
+  "releasedAt": 1749034910,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2801100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/28011004_merged.png"],
+  "mcSprites": ["堤丰·厄斐墨洛斯_model_1.png", "堤丰·厄斐墨洛斯灵衣11模型.png"]
+}, {
+  "collectionNo": 442,
+  "mcLink": "因陀罗",
+  "releasedAt": 1751454111,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/305900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3059004_merged.png"],
+  "mcSprites": ["因陀罗_model_1.png"]
+}, {
+  "collectionNo": 443,
+  "mcLink": "E－星玛丽",
+  "nicknames": {
+    "CN": ["星所长", "风之奥尔加玛丽", "风所长", "风玛丽"]
+  },
+  "releasedAt": 1753434113,
+  "obtains": ["unavailable"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/9946760.png"]
+}, {
+  "collectionNo": 444,
+  "mcLink": "U－奥尔加玛丽",
+  "nicknames": {
+    "CN": ["所长"]
+  },
+  "releasedAt": 1754211726,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/4000100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/40001004_merged.png"],
+  "mcSprites": ["U－奥尔加玛丽_model_1.png", "U－奥尔加玛丽灵衣11模型.png"]
+}, {
+  "collectionNo": 445,
+  "mcLink": "Passionlip(Saber)",
+  "nicknames": {
+    "CN": ["水Lip", "泳装Lip"]
+  },
+  "releasedAt": 1755082927,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106300.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1063004_merged.png"],
+  "mcSprites": ["Passionlip(Saber)_model_1.png"]
+}, {
+  "collectionNo": 446,
+  "mcLink": "克里姆希尔德(Rider)",
+  "nicknames": {
+    "CN": ["水飞嫂", "泳装飞嫂"]
+  },
+  "releasedAt": 1755082927,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/405800.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/4058004_merged.png"],
+  "mcSprites": ["克里姆希尔德(Rider)_model_1.png"]
+}, {
+  "collectionNo": 447,
+  "mcLink": "呼延灼(Berserker)",
+  "nicknames": {
+    "CN": ["水呼延灼", "泳装呼延灼"]
+  },
+  "releasedAt": 1755082927,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/705200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/7052004_merged.png"],
+  "mcSprites": ["呼延灼(Berserker)_model_1.png"]
+}, {
+  "collectionNo": 448,
+  "mcLink": "玉兔",
+  "nicknames": {
+    "CN": ["212", "216", "水式姐", "泳装式姐"]
+  },
+  "releasedAt": 1755248539,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2301100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/23011004_merged.png"],
+  "mcSprites": ["玉兔_model_1.png", "玉兔灵衣11模型.png"]
+}, {
+  "collectionNo": 449,
+  "mcLink": "美游·艾德费尔特(Lancer)",
+  "nicknames": {
+    "CN": ["水美游", "泳装美游"]
+  },
+  "releasedAt": 1755248539,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/306000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3060004_merged.png"],
+  "mcSprites": ["美游·艾德费尔特(Lancer)_model_1.png"]
+}, {
+  "collectionNo": 450,
+  "mcLink": "幼体／提亚马特(Archer)",
+  "nicknames": {
+    "CN": ["弓提亚马特", "弓提妈", "水提妈", "泳装提妈"]
+  },
+  "releasedAt": 1755421312,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/205400.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/2054004_merged.png"],
+  "mcSprites": ["幼体／提亚马特(Archer)_model_1.png"]
+}, {
+  "collectionNo": 451,
+  "mcLink": "热内斯·克莱恩",
+  "nicknames": {
+    "CN": ["鹤Lily,青年克莱恩"]
+  },
+  "releasedAt": 1755421312,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1001900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/10019004_merged.png"],
+  "mcSprites": ["热内斯·克莱恩_model_1.png"]
+}, {
+  "collectionNo": 452,
+  "mcLink": "尼莫／诺亚",
+  "nicknames": {
+    "CN": ["大尼莫"]
+  },
+  "releasedAt": 1757070119,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/405700.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/4057004_merged.png"],
+  "mcSprites": ["尼莫／诺亚_model_1.png"]
+}, {
+  "collectionNo": 453,
+  "mcLink": "河上彦斋",
+  "nicknames": {
+    "CN": ["剑心", "拔刀斋"]
+  },
+  "releasedAt": 1758711708,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/605100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/6051004_merged.png"],
+  "mcSprites": ["河上彦斋_model_1.png", "河上彦斋灵衣11模型.png"]
+}, {
+  "collectionNo": 454,
+  "mcLink": "藤堂平助",
+  "releasedAt": 1758711708,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1102100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/11021004_merged.png"],
+  "mcSprites": ["藤堂平助_model_1.png"]
+}, {
+  "collectionNo": 455,
+  "mcLink": "原田左之助",
+  "releasedAt": 1758711708,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/306100.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3061004_merged.png"],
+  "mcSprites": ["原田左之助_model_1.png", "原田左之助灵衣11模型.png"]
+}, {
+  "collectionNo": 456,
+  "mcLink": "近藤勇",
+  "nicknames": {
+    "CN": ["大猩猩", "局长", "组长"]
+  },
+  "releasedAt": 1759309350,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106400.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1064004_merged.png"],
+  "mcSprites": ["近藤勇_model_1.png", "近藤勇灵衣11模型.png"]
+}, {
+  "collectionNo": 457,
+  "mcLink": "伊丽莎白·巴托里(SSR)",
+  "nicknames": {
+    "CN": ["五星龙娘", "龙娘"]
+  },
+  "releasedAt": 1761130978,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/306200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3062004_merged.png"],
+  "mcSprites": ["伊丽莎白·巴托里(SSR)_model_1.png"]
+}, {
+  "collectionNo": 458,
+  "mcLink": "终结的伊丽莎白",
+  "nicknames": {
+    "CN": ["仇龙娘"]
+  },
+  "releasedAt": 1761555743,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1102200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/11022004_merged.png"],
+  "mcSprites": ["终结的伊丽莎白_model_1.png"]
+}, {
+  "collectionNo": 459,
+  "mcLink": "所罗门(Pretender)",
+  "nicknames": {
+    "CN": ["盖提亚"]
+  },
+  "releasedAt": 1764752529,
+  "obtains": ["clearReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/2801200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/28012004_merged.png"],
+  "mcSprites": ["所罗门(Pretender)_model_1.png"],
+  "mcProfiles": {
+    "0": ["公元前1011年～931年的人物。\n古代以色列第三代王。\n创造了古代以色列鼎盛繁荣时期的伟大的王。\n使役七十二柱魔神，也是第一位建立以色列神殿的人物……自称如此的，谜一样的存在。\n其正确称呼是伪典所罗门。"],
+    "1": ["身高／体重：178cm·75kg\n出处：旧约圣经、Fate/Grand Order\n地域：古代以色列\n属性：混沌·恶　　副属性：地　　性别：男性\n出于某个信念而身披所罗门王之角色的魔神王残渣。真名为盖提亚。\n或者雷夫·莱诺尔·佛劳洛斯。\n\n○第一人称\n平时是“我（Watashi）”。\n既非所罗门亦非罗玛尼，在没有身披角色的必要时（表达极为个人的看法时）会使用“我（Ore）”。"],
+    "2": ["○阵地建造：D\n身为魔术师建造对自己有利的阵地。\n建造了以色列神殿的他的实力\n在阵地建造中属于最高水准的。\n与原本所罗门王的A阶级相比有显著劣化。\n这是因为于盖提亚而言，所罗门王与其玉座本身\n就是他的阵地。如今失去了它，\n便跌落到了与普通魔术师无异的水平。\n\n○高速咏唱：EX\n加速魔术咏唱的能力。\n过去只是普通的咏唱速度，\n如今已达到可与高速神言相匹敌的境界。\n因为其内在变成了盖提亚，\n他已不再拥有生前的短处——也就是性格上的弱点。\n\n○道具作成：－\n制作带有魔力的器具。\n过去他甚至能够铸造圣杯，但现在已完全失去该能力。"],
+    "3": ["○千里眼：D\n虽较原本的所罗门王有所下降，\n但至少还保留着望远的能力。\n\n○虚数包裹：A\n这位所罗门独有的魔术。\n在自己的影子当中开辟虚数空间，\n利用储存在内部的资源，使战斗得以顺利进行。\n不仅能储存武器、治疗药物，甚至连命运力都能储存。\n会产生很多暴击星哦。\n\n○所罗门的戒指：E\n神授予的，戴在十指上的戒指。\n也是身为魔术之祖与王的证明。\n但现今只有一枚，因此已无往日那般的全能之力。\n\n王之身影不再的玉座上，留有九枚戒指。\n当这枚戒指归还于玉座之时，\n奇迹便将再次展现其十全的光辉吧。\n\n○人王之灰：EX\n虽说仅存在过极短暂的时间，\n但那为补正人理而构筑的系统确曾抵达『人类之王』的境界。\n只要将其播撒出去，即可获得『人理特攻』。\n\n○Nega Summon：—\n在泛人类史中，已经失去了作为Beast的权能。"],
+    "4": ["『诞生之时已至，以此修正万象』\n阶级：EX　种类：对人宝具\n有效范围：0　最大捕捉：0人\n\nArs Almadel Salomonis\n第三宝具。原罪之Ⅰ。\n宣告人类终结的光线。\n将整个人类史转换为热量的极粗激光射线……然而，这终究只是对它的再现。\n虽然在术式工程、外表等方面做到了完美再现，但火力无法与过去相提并论。"],
+    "5": ["○性格\n外表是所罗门王，但内在则是盖提亚（主张自己是盖提亚的魔神之一柱）。\n在白纸化地球上，以罗玛尼·阿其曼的姿态调查异闻带，并谋划着破坏迦勒底亚斯的方法。\n其结果，他有时也会先迦勒底一步，顺手救下那些在异闻带暴政下受苦的人们，然后淡然离去。\n是少数了解迦勒底亚斯才是元凶的人物之一。\n\n自认“自己不过是身披所罗门之角色的代理人”。\n七十二柱魔神早已在判断「我们的职责已经结束了」后消亡，但唯有这柱魔神主张「怎么可能就这样结束」而奋起，\n从玉座上留下的十枚戒指中借走了其中一枚，降临在了白纸化的地球上。\n是他「未曾抛弃人类」。\n\n这柱魔神选择化作罗玛尼·阿其曼的理由，是出于如下考量。\n「在这之后，假若自己拯救了世界，\n　功绩也应当归于罗玛尼·阿其曼。」\n作为认输了的一方，他认为此后人生中所获的一切功绩，都不该归于自身了。"],
+    "6": ["○单独显现：E\n能够独立出现于现世的技能。\n曾经是最高阶级，但本应在所罗门消逝后失却的技能。\n七十二柱魔神在承认了自身已无存在必要——从系统的尺度拯救人类一事已无必要——之后选择了消亡，但在那其中有唯一的一柱，认为『仍有未尽之事』而从泥沼中爬出的魔神。\n\n其名为佛劳洛斯。\n曾以雷夫·莱诺尔的身份潜伏于前迦勒底，是与罗玛尼·阿其曼共同培养了玛修的魔术师。\n盖提亚们在时间神殿一役中知晓了所罗门王的真相，接受了自身的败北。\n那同时也意味着，他们将顺从所罗门王的人生与决断，走向他们也能够心服口服的消亡。\n然而，唯独雷夫，这位不单是所罗门王的，而同时也是罗玛尼·阿其曼的友人的他，无法认同自身的消亡称得上是『这样就好』的结局。\n雷夫·莱诺尔出于对罗玛尼的扭曲的友情——尊敬与后悔，愤怒与对抗之心——而拒绝接受消亡，踏上了以一位魔术师的身份销毁前迦勒底的负面遗产的道路。\n\n「既然是我夺走了那个男人的伟业（梦想），\n　那么，我就必须完成足以与那伟业\n　相称的工作才行。」"]
+  }
+}, {
+  "collectionNo": 460,
+  "mcLink": "马里斯·迦勒底亚斯",
+  "releasedAt": 1766842248,
+  "obtains": ["unavailable"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/9947530.png"],
+  "mcProfiles": {
+    "0": ["身高／体重：无法测定\n出处：Fate/Grand Order\n地域：地球整体\n属性：中立·善　　副属性：兽　　性别：不明\n阿尼姆斯菲亚家传承的理想魔术，其化身。\n\n『星之形[Stars]。宙之形[Cosmos]。\n　神之形[Gods]。吾之形[Animus]。\n　天体即为空洞[Antrum]。\n　空洞即为虚空[Unbirth]——\n　虚空存之以神[Anima, Animusphere]。』"],
+    "1": ["【职阶技能】\n○兽之权能：EX\n可以被称为对人类的技能。\n人型生命所特有的，『使未明之物得以解明』的思考抵达极限的产物。\n将宇宙之理的一切加以解明，\n也就意味着将一切都化作白纸（零）。\n\n○单独显现：E－\n能够独立出现于现世的技能。\n它虽是强力的Beast，但其发生\n必须是『经由人类之手创造』的结果。\n\n○结界创造：EX\n作为『根源之涡』的复制体，\n只要处于自身的知觉领域之内，\nBeastⅦ就能够自由进行世界创造（World Making）。\n\n【固有技能】\n○万象解析：EX\n无论是造物、技术，还是生命，\n能够将一切既存之物完全复制的权能。\n但这种复制仅限于『基本骨架』『构成材质』『积累年岁』的范畴，\n并不包含『创造理念』『制作技术』『成长经验』等内在工程。\n甚至连各个Beast所持有的权能本身，也能够被复制并加以使用。\n\n○Nega Earth：EX\n否定地球依循现行物理法则的存在方式，\n将BeastⅦ所认定的『正确』的法则向整个宇宙扩散并进行统一的事象改写机能。\n异闻带与空想树，正是以此权能为基础而设计的。"],
+    "2": ["○奥尔加·迦勒底亚斯\n极小拟似地球模型。复制了地球灵魂的魔术礼装。\n这是时钟塔十二科之一，『天体』的阿尼姆斯菲亚\n长期以来不断追求的假说。\n其原型是在海洋油田基地塞拉菲克斯中秘密铸造的。\n通过自海底对星之内海进行的调查与接触，\n将多达128名灵子转移适格者\n与地球的波形相链接，并复制该波形，\n由此诞生的便是迦勒底亚斯的核心。\n两枚核心制作完成后，就加装了外装，\n并被运送至位于南极的迦勒底基地。\n南极迦勒底基地将这一天球的状态设定为100年后，\n以此保障文明的延续。\n\n……然而，那终究只是表面上的说法。\n它的本质是位相有别的另一颗地球，\n其内部完全中空，\n乃是为了将地球（真实）替换为迦勒底亚斯（假说）而存在的异闻分歧带。\n与其说是『创造了一颗行星』，\n倒不如说以一种悖论的形式\n『创造了一个只存在一颗行星的宇宙』更为准确。\n在迦勒底亚斯的宇宙之中，\n并不存在除地球以外的天体。\n\n迦勒底亚斯的内部还嵌入了『另一重拟似模型』，\n其目的在于不问善恶地，\n以迦勒底亚斯地球的法则来改写覆盖地球原本的法则。\n\n奥尔加玛丽・阿尼姆斯菲亚\n则是被设计为用于运作『迦勒底亚斯地球』的思考引擎的实验体。\n话虽如此，奥尔加玛丽并非大脑，而仅仅是心脏。\n因为心脏是无法凭借自身意志停止生命活动的。"],
+    "3": ["○马里斯·迦勒底亚斯\n迦勒底亚斯Ⅱ号机。\n在拟似地球模型奥尔加·迦勒底亚斯的内部空洞中\n展开的拟似宇宙模型。\n\n其真面目，是■■■■的复制体。\n\n马里斯比利·阿尼姆斯菲亚在拟似地球模型的\n控制系统中采用了自己的女儿奥尔加玛丽的人格和灵魂，\n而在这个拟似宇宙模型的控制系统中，\n则并未赋予其人类的价值观，仅仅只输入了『能够选择正确答案的宇宙』这一倾向性。\n\n自称马里斯·迦勒底亚斯的BeastⅦ，\n实际上就是这个拟似宇宙本身所生成的人格。\n\n\n阿尼姆斯菲亚家的目的，是创造『天体』。\n而非『行星』。\n宇宙的中心有什么？无。\n宇宙由爆炸而膨胀，\n原本位于其中心的一切都被抛射向外侧，从而形成了宇宙。\n既然如此，宇宙的中心便是『空洞』。\n若能够证明这一『空洞』，便能够谈论宇宙——亦即天体。若令己身化作这一『空洞』，便能够体认宇宙的一切。\n自然，这并非全新的宇宙。\n而是彻头彻尾的虚伪、假想、空谈中的宇宙。\n但是，那又如何呢。\n就算它不过是赝品，只要是『像真的一样的宇宙』，就已经足够。\n『天体』在吾手中。\n『宇宙』在吾手中。\n若说『根源』无从抵达，\n那么创造『根源』即可。\n这就是阿尼姆斯菲亚的冠位指定（Grand Order）。\n\n「来创造一枚卵吧。创造一枚完美仿照了地球这颗行星的卵。」\n「只不过，它的内在是空洞的。\n　它决不可以存有内在。」\n「神即为虚空。虚空即为神。空洞即为宇宙。」"]
+  }
+}, {
+  "collectionNo": 461,
+  "mcLink": "领主洛格雷斯",
+  "nicknames": {
+    "CN": ["冠呆毛"]
+  },
+  "releasedAt": 1767193446,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106500.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1065004_merged.png"],
+  "mcSprites": ["领主洛格雷斯_model_1.png"],
+  "mcProfiles": {
+    "0": ["那究极之姿，以幻想戴冠之人。\n统率不列颠诸王的众骑士之王。\n并非现实中的存在，而是传说中歌颂的，洛格雷斯国的理想之王。"],
+    "1": ["身高／体重：163cm·50kg\n出处：亚瑟王传说\n地域：不列颠\n属性：秩序·善　　副属性：星　　性别：女性\n虽然出于个人原因她不会报上名号，但真名仍是阿尔托莉雅·潘德拉贡。"],
+    "2": ["○骑士授勋：A\n授以尚且无名的战士『骑士』之名的王权。\n对那些能够立誓治理领地、守护人民、支撑国家之人，给予严苛但有丰厚回报的试炼。\n传说接受了骑士敕令（Knight Order）之人，将化身超越之骑士，能够引发凡人无法企及的奇迹。\n\n○无为之王：－\nRex Otiosus\n既不出征打仗，也不参与政务，\n只是被期望“作为王存在”的，仅有形式的王权。\n原本是虽然战斗能力有所降低，作为Ruler却能够获得极高防御力的技能，\n但在这种形态下，亚瑟王已完全失去了该技能。\n\n○最后之龙：EX\nFinis Dracon\n不列颠最后的龙，是为其化身。\n无穷无尽的魔力，以及人之身所难以承受的奇迹，是为其代价。\n\n○王之镜鉴：A\nRex Miroir\n诸王的宝鉴。\n骑士之王已被众多的诗人、诸多的时代所传颂。\n能够自由阅览并再现这些幻想。\n\n○伊尼斯·古特灵：－\nYnys Gutrin\n意为“玻璃之岛”。亚瑟王的沉眠之地，亦即阿瓦隆。\n为自身附加对肃正防御，并将倾尽全力发动的攻击，升华为超越极限的一击。\n然而，在承受这份恩惠之后，也将被迫陷入漫长的沉眠。"],
+    "3": ["○性格\n作为王来说，是已臻完成的圣剑之王。\n冷静、公正、深思熟虑，没有任何野心与欲望。\n认可包括自己在内的人们『追求理想之心』的价值，\n只不过她并不将理想本身奉为绝对。\n平时无论面对何人都不会情绪激动，\n但在战斗中，作为『战争之王』，她会直截了当地表达自己的情感。\n\n○第一灵基\n身为战争之王的阿尔托莉雅。\n毫无冗余的台词，语气表现为中性……\n但尚未完全蜕变为真正的王（Lord）。\n最接近通常阿尔托莉雅的语气与性格。\n虽然基本上使用中性的口吻，但在安抚自己或他人时，\n则会转为温和而礼貌的女性口吻。\n由于将自己视为“无数可能性（if）的集合体”，\n她所说的话以客观角度居多。\n很不服输。"],
+    "4": ["○第二灵基\n以政治权术治国的阿尔托莉雅。\n不再隐瞒性别，以女性之身登上王位。\n基本使用温和礼貌的女性口吻。外表端丽优雅，\n但英勇果断的一面依旧未变。\n不会像阿瓦隆女士或 A·A（阿尔托莉雅·阿瓦隆）那样放飞自我。\n是不容许任何失误、统御着一众贵族的完美淑女。\n就是不服输。\n\n○第三灵基\n身为骑士王的阿尔托莉雅。\n与第一灵基几乎相同，但这一形态中已不存在迷惘与稚嫩。\n言辞强而有力，充满确信。\n总之是不服输。不如说是绝对不允许失败的骑士。"],
+    "5": ["传说中的亚瑟王拥有两重面相。\n其一是亲身征战过诸多战场，引领胜利的战争之王。\n其二是从不奔赴战场，仅专心于卡美洛政务的文化之王。\n时代变迁，亚瑟王的存在方式也随之变化。\n作为承继威尔士神话的存在；\n作为传播骑士文学（传奇）的题材；\n作为强化基督教义权威性的宣传符号。\n后世的统治者们把“亚瑟王”之名当作『理想的骑士、理想的王』的代名词，\n用它随心所欲地强化本国的文化正统。\n\n亚瑟王并非史实中的人物（即便可能存在复数的人物原型），\n其存在方式本身，便是人们的幻想。\n\n而其究极之形姿，便是领主洛格雷斯（Lord Logres）。\n不仅是父王乌瑟或魔术师梅林所期望的，\n而更是生活在不列颠的所有人所期望的，\n臻于完成的亚瑟王之姿。\n虽然还是阿尔托莉雅·潘德拉贡，\n但其性质已非人类，而是属于精灵。\n是在无数平行世界中发生的『圣剑仪式』的结局收敛而来的结果。\n\n其存在方式与作为人理辅助装置的A·A相似，\n但这个形态并不存在『作为基型的少女（卡斯特）』。\n当领主洛格雷斯现界，A·A便完成了其使命，\n并将停止其机能。"],
+    "6": ["『由此，展现誓约胜利之剑』\n阶级：A+++　种类：对城宝具\n有效范围：1～99　最大捕捉：99个\n\nExcalibur。\n或Excalibur Excelsus。\n于星之内海中锻造而成的神造兵装，其最初的概念（Concept），同时也是它抵达终局之刻后的真正输出（姿态）。\n为以防万一，在不单会对人类，甚至会对行星本身造成威胁的存在降临时派上用场的圣剑。\n其所具备的功能是，持有者能够以魔力炉心为引，\n将星球的生命力转换为魔力来使用。\n另外，它也能以王权的形式发挥功能，\n可使与持有者并肩作战之人的潜在能力在短时间内提升至临界点。"]
+  }
+}, {
+  "collectionNo": 462,
+  "mcLink": "花咲翁",
+  "nicknames": {
+    "CN": ["开花爷爷"]
+  },
+  "releasedAt": 1769158906,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/505900.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/5059004_merged.png"],
+  "mcSprites": ["花咲翁_model_1.png"],
+  "mcProfiles": {
+    "0": ["流传于日本各地的民间故事「开花爷爷」的主人公。\n虽然因地区与时代不同而存在多种版本，但其大致情节如下——\n一位善良的老爷爷十分珍重地养着一只狗，而这只狗——或由它化身的事物——为老爷爷带来了幸福；然而，邻居家心怀嫉恨的坏老爷爷即便做了同样的事情，也只会给自己招致不幸。\n尽管最后狗留下的只有灰烬，但善良的老爷爷还是将这些灰撒在枯树上，让枯木开出了鲜花，并因此得到了领主大名的赏赐；而东施效颦的坏老爷爷，反倒受到了大名的惩罚。\n\n主要通过「诚实善良的老爷爷」与「贪婪邪恶的老爷爷」这两种人物的对比来推进情节，这一故事因此被认为是所谓「邻家老爷爷主题」民间故事的代表之作。"],
+    "1": ["身高／体重：174cm·61kg\n出处：日本民间传说\n地域：日本\n属性：中立·善　　副属性：地　　性别：男性\n和经历了“剪舌麻雀”的故事的老爷爷是不同的人物。只不过，两者在气质上给人的感觉很相似。"],
+    "2": ["○性格\n善人。\n善良到甚至有些超凡脱俗的感觉。\n主张生活并不需要奢侈的物事，能够拥有些日常中微小的幸福就已经足够。\n不慌不忙、不吵不闹，总是保持从容的态度。\n给人一种他始终面带着微笑的印象。\n即便面对恶人，基本上也倾向于宽恕的态度。\n（在一些故事版本中，他最后甚至会把自己挖到的财宝分给坏老爷爷，使其悔改。）\n\n意外地很喜欢新鲜事物。\n与外表不符，能非常自然地做出典型“老爷爷式”的言行举止。"],
+    "3": ["○挖挖这里汪汪：EX\n狗领着老爷爷来到了某个地方，用吠叫声示意他「挖挖这里汪汪」。老爷爷虽然觉得很不可思议，还是用锄头试着挖了起来。结果，挖开的地方居然哗啦哗啦涌出了金币银钱——\n能够让自己用锄头挖开的地方出现金银财宝或是与之类似的「恩惠」的技能。\n此外，据说如果是邻家那个坏心眼的老爷爷来挖的话，就会有蛇或毒虫之类的东西涌出来。故本技能同时也具有让「不受欢迎的事物」出现的能力。\n对地面、地板等进行「挖掘」动作是必要条件。"],
+    "4": ["○墓木之臼：A\n狗被邻家的坏老爷爷杀害后，在埋葬狗的坟墓上，长出了一株茁壮的树木。\n因为怀念自己的狗（或者是被自己的狗托梦），善良的老爷爷以这棵树为材，做成了一个臼（或者同时做了配套的杵）。\n而后，每当老爷爷用这个臼捣年糕的时候，随着杵的上下捣动，臼中就会源源不断地涌现出金币银钱来——\n能够让杵的前端或是臼的内部出现金银财宝或是与之类似的「恩惠」的技能。\n此外，据说如果是邻家那个坏心眼的老爷爷来使用的话，就会有碎茶碗之类的废品、石头甚至秽物冒出来。故本技能同时也具有让「不受欢迎的事物」出现的能力。\n拿着杵做「捣」的动作，或者「捣」臼碗是必要条件。"],
+    "5": ["『让枯朽之木再绽鲜花吧』\n阶级：A　种类：对树宝具\n有效范围：1～40　最大捕捉：100人\n\nKarekinihanawosakasemashou\n因为邪恶的老爷爷烧掉了木臼，想着至少留下点念想的善良老爷爷就把烧剩下的灰烬带回了家。\n在回家的路上有阵风吹过，而随之飞舞的灰烬居然让原本枯朽的树木又开出了漂亮的鲜花——\n生成足以令枯朽树木重发新芽的，满溢着生命力的「灰烬」，并加以使用的宝具。\n这灰烬，也可以说是深爱着善良老爷爷这个主人的狗的生命本身。\n\n也就是说，此宝具就是播撒这「生命之灰」「象征着新芽与重生的灰烬」，为己方带来那重放的鲜花般的恩惠与生命力的活性化。\n而对敌方，则会带去如“坏老爷爷弄坏了领主大名的眼睛并受到责罚”这一情节般的不幸。"],
+    "6": ["○『FGO』中的人物形象\n《关于狗》\n有关它的犬种和名字有着各种说法，但毛色多被描述成白色。\n有“一只普通的小狗回应了将它珍重养育起来的善良老爷爷的善性”这层意思，但据故事版本的不同，也有狗其实是「顺着河漂流来的」「被装在箱子里漂流来的」「从龙宫来的」等说法。\n因为白犬时常会被看作拥有灵力的存在，故也可以推测，或许它并非凡犬，而是类似所谓「真神」（即日本狼的神格化）的，身具神秘血脉的存在。\n（并不是说它就是如此，也可能是它的远祖中存在如此的渊源）\n\n以从者之身现界的老翁，虽然对狗本身的存在和温暖的感触记忆犹新，但关于它的名字，却已经如在记忆的彼端一般朦胧。\n因而他通常都不会叫狗的名字，就算叫，每次叫的名字也都不一样。\n「老夫是怎么叫它的来着？　记得好像是叫‘波奇’\n　又好像是叫‘小白’……\n　名字姑且不论，这只狗对老夫我和老婆子来说就等同于自己的孩子，\n　这一点是确凿无疑的。」「汪汪！」\n\n也可以说他对名字并没有什么讲究，因为他有着喜欢新鲜事物、好奇心旺盛的一面，要是谁能帮他取一个好名字给狗的话，他或许也会直率地接受并使用。"]
+  }
+}, {
+  "collectionNo": 463,
+  "mcLink": "蛇女房",
+  "nicknames": {
+    "CN": ["蛇妻"]
+  },
+  "releasedAt": 1769158906,
+  "obtains": ["permanent"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/605200.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/6052004_merged.png"],
+  "mcSprites": ["蛇女房_model_1.png"],
+  "mcProfiles": {
+    "0": ["似乎是将在日本各地流传的「蛇女房」传说中登场的「蛇妻」「蛇母」等概念集于一体般的存在。\n以「三井的晚钟」中登场的蛇女房，以及「小泉小太郎物语」中登场的蛇母亲这两者的要素最为突出。\n出于「身为潜伏于阴影之中的蛇」「在一些故事版本中会去报复偷走了眼珠的邪恶领主」等缘由，本次以Assassin的职阶现界。\n\n「嘶哈哈哈，我是住在邻家的蛇女房哦——\n　不好意思啦，今天的土豆炖肉做得有点多了\n　……如果不嫌弃的话，可以帮我解决一些吗？」"],
+    "1": ["身高／体重：173cm·56kg\n出处：日本民间传说\n地域：日本\n属性：中立·善　　副属性：地　　性别：女性\n别名是Mrs.Snake。"],
+    "2": ["「三井的晚钟」\n流传于日本近畿地区三井寺附近的一则故事。\n一位形貌出众的女子与某个男子结为夫妻，并怀了孩子。她叮嘱丈夫说：「我给孩子喂奶的时候（或者生产的时候），请无论如何都不要偷看。」\n然而丈夫终究没能抵挡住自己的好奇心，偷看了一眼，只见一条盘成一团的蛇怀里抱着孩子。\n妻子便说：「既然已经被你看到了我的真身，我就再也不能与你一起生活了。我把自己的一只眼睛留在这里，请让孩子把它当作母乳来吮吸吧。」说完就离去了。\n孩子吮吸着那颗不可思议的白珠（她的一只眼睛），健康地成长着，但不知不觉间，那颗珠子逐渐变小，最终消失了。\n无计可施的男子登上山呼唤妻子，于是一条独眼的蛇现身了。\n男子说明了孩子的困境后，蛇女房便说道：「那么请把我的这一只眼睛也带走吧。但作为代价，我将什么都看不见了。请你敲响三井寺的钟，让我知道孩子健康平安。」说罢，便将剩下的那只眼睛也交给了男子。\n此后，孩子顺利地成长，三井寺也开始在傍晚敲钟，并在每年的除夕夜供奉“眼珠饼”。\n根据流传地区的不同，还有另一种故事版本，即蛇女房的眼睛被领主或盗贼夺走，她为此引发洪水或山崩，对恶人降下天罚。"],
+    "3": ["「小泉小太郎物语」\n一位年轻女子经常前往寺庙，但无人知晓她从何处来。\n寺里的僧人对此心生疑虑，便在她的衣服上悄悄别上一枚系着丝线的针。\n顺着那根线追踪而去，僧人来到了一处洞窟之中，只见一条大蛇正因被针刺伤而痛苦，却仍挣扎着想要产下婴儿。\n大蛇因针刺之伤而死去（或者是负伤逃走），而孩子则被人收养，取名为小太郎。\n这个小太郎长大后力大无穷，据说他能将满山的萩木丛（胡枝子）全部采伐，并捆束成两大捆。\n\n另外还有一种英雄传说式的版本：\n被收养的孩子（小太郎）后来前去寻找自己的蛇母，发现其真实身份乃是龙神，并在她的帮助下，将水引入故乡，造福乡里。"],
+    "4": ["○犀龙湖：B\n在小泉小太郎物语中，小太郎虽说是蛇生之子，\n但后来才揭晓，那生子之蛇乃是栖居在湖中的龙，名为犀龙。\n蛇（龙）自古以来就和水有着密切的关联，也有流传后世的传承记述，犀龙应儿子小太郎的请求，劈开大山将湖水引出，为百姓开辟出了平野与河流（犀川）。\n是操使水气的技能。\n\n○三井的晚钟：EX\n蛇女房为自己的儿子失去了双眼后，就通过聆听三井寺的钟声，来确认孩子是否仍旧无恙。\n而三井的晚钟被后世列为近江八景之一，那钟鸣声至今依然回响在大地上。"],
+    "5": ["○念子之母：EX\n显示其存在方式的基础为「母亲」一事的技能。\n母亲对孩子的爱是无限的。\n这份爱不仅倾注给自己的孩子，有时也会发挥在他人的孩子身上。\n是否会成为她想要去爱的对象，并不只由外表或年龄来界定，甚至在某些情况下，会超越敌我之分。\n也就是说，作为“母亲”的爱，有可能在某些场合反而成为一种负面效果。"],
+    "6": ["『眼球传承·慈育白珠』\n阶级：EX　种类：对人宝具\n有效范围：1～10　最大捕捉：1人\n\n为我可爱的婴孩，赠以母亲的眼睛。\n自己的真实身份是蛇一事被丈夫知晓之后，蛇女房就表示「已经再也无法与你一起生活了」，离开了他的身边。但作为代替，她将自己的一只眼睛化作一颗不可思议的白珠交给了他，并嘱咐丈夫将其留与他们的孩子。\n传说孩子就是把那白珠当作母乳般舔舐，健康茁壮地成长起来。\n据后续的故事中「在舔舐的过程中白珠逐渐消失」「为此苦恼的父亲再次前往蛇母处，取回了剩下的另一只眼睛」等情节也可以看出，这枚眼球既是物理意义上「有形的神秘」，同时也是一种会随着使用不断流失的消耗品——可以理解成她自己割舍而下的「力量结晶」。\n\n将蛇（龙）的五感之一直接剥离下来这一行为本身所具有的不可逆性，在涉及代价的魔术理论上，理所当然地可以把这枚眼球化作足以承载规格外的强大力量的事物。\n更甚者，由于这份力量的指向被严格限定为唯一的「愿望」，使得这一宝具只要以符合该愿望的方式使用，便能发挥出非比寻常的效果。\n而那愿望，当然就是——\n\n希望持有这白珠的孩子，能够健康茁壮地成长。\n\n在概念上生成出来的慈育白珠，能够付与受赠者加护与强化，\n以保障其健壮的「成长」。\n选择化作眼球的形态，惟其如此才能够陪伴在孩子身边，这样一份纯粹的母爱。"]
+  }
+}, {
+  "collectionNo": 464,
+  "mcLink": "芙萝拉",
+  "releasedAt": 1769158906,
+  "obtains": ["eventReward"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/1002000.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/10020004_merged.png"],
+  "mcSprites": ["芙萝拉_model_1.png", "芙萝拉_冥界花园_model.png"],
+  "mcProfiles": {
+    "0": ["罗马神话中的花之女神、春之女神。\n虽然她通常被传述为罗马神话独有的神祇，但在希腊神话中，也有这样的传说：春之宁芙克萝丽丝（Chloris）被西风之神仄费罗斯（Zephyros）掳走，之后成了花之女神，而这位克萝丽丝有时也被认为与芙萝拉是同一存在。\n据说，芙萝拉在成为花之女神时，被赐予了一座「万花盛放的花园」。"],
+    "1": ["身高／体重：152cm·45kg\n出处：罗马神话\n地域：欧洲\n属性：秩序·善　　副属性：天　　性别：女性\n她是广义上人能够想到的所有『花』的女神，可以为几乎所有的植物带来祝福。"],
+    "2": ["○『FGO』中的人物形象\n罗马信仰中的花之女神芙萝拉。\n将这其中最为纯粹的「热爱、珍视花朵的精神」抽取出来得以成立的Alterego。\n芙萝拉不单是花之女神，同时也被认为是四季之始的春季的女神，甚至还被当作青春女神受到信仰，\n因此她以春日新芽一般的年幼少女的姿态显现。\n无论她与希腊神话中的宁芙克萝丽丝之间到底有没有关联，身为从者的她都对过去的事情没有记忆。\n简而言之，她只是以「当下存在于此的花之女神」的身份，竭尽自己所能地努力照料着眼前的花园。"],
+    "3": ["○花之神核：A+\n显示她是如花草萌发般诞生的女神一事的技能。\n具有维持精神与肉体绝对性的效果，但遵循花的规律时例外。\n几乎能够完全缓和精神系的干涉，肉体也不会成长，无论摄取多少热量，体型都不会变化——不过，同样在遵循花的规律时例外。\n包含了神性技能在内的复合技能。\n\n○献与你的花神节：EX\n花神节（Floralia），也就是芙萝拉节，是古罗马乃至现代欧洲举办的花之节庆。\n藉由色彩缤纷的繁花所承载的「幸福」「祝贺」的意象，芙萝拉（以及她的花）只要在场，就能够为人的精神带来积极正向的效果。"],
+    "4": ["○妊娠之花：A\n原本是宝具级别的技能。\n罗马主神朱庇特在未借妻子朱诺之力的情况下独自生出了密涅瓦。\n自觉有损脸面的朱诺便前往芙萝拉那里寻求帮助，称「自己也想要能够独自产子」，芙萝拉就送给她一朵神奇的花。\n不可思议的是，朱诺刚一碰到这朵花就有了身孕，之后便独自生出了玛尔斯——神话如此记载。\n无关这段神话的真实性，这朵花确实蕴含着足以令女神受孕的，充盈到极点的「生命」「诞生」「发生」的概念。"],
+    "5": ["『万花盛放的辉彩花园』\n阶级：EX　种类：对人宝具\n有效范围：1～300　最大捕捉：视规模而定\n\nWorld's End Flower Garden\n据说是花之女神芙萝拉诞生之时就被赐予的，\n盛开有此世一切花朵的神秘花园。\n其具体所在尚无定论，但有时也会被认为与\n「在世界的西方尽头，永恒安谧的某座岛屿」存在某种关联。\n\n作为从者的芙萝拉，会将这座花园以固有结界的形式展开。\n花园的规模（在不考虑资源消耗的前提下）可在一定程度上自由设定。\n芙萝拉的花园中栽培的不止有普通的花朵，连蕴含有魔术性质幻想的花朵，\n以及在神话中被传述为「就这样，○○化作了花」的那些花朵，也都以近似原种的形式栽培其中。\n作为花园的管理者，芙萝拉能够以花为媒介，将它们所具有的神话特性引发出来。"],
+    "6": ["『浅眠幽冥的常世花园』\n阶级：EX　种类：对人宝具\n有效范围：1～300　最大捕捉：视规模而定\n\nUnder World Flower Garden\n具备春之女神、丰收女神的性质，同时身为冥界女王的普洛塞庇娜（对应希腊神话的珀耳塞福涅）原本管理着的，属于冥界领域的花园。\n作为同类神明，与普洛塞庇娜结下友谊的芙萝拉，也拥有管理这座花园的权限。\n哪怕是在芙萝拉的那座「盛开有此世一切花朵」的花园里，也无法栽种「仅在彼世开放的花」——\n所以对芙萝拉来说，这座花园也同样是非常宝贵的，让她充满兴趣的，安谧美好的重要场所。\n管理着世间一切花朵的芙萝拉的「里侧」花园。\n\n和第一宝具相同，作为从者的芙萝拉在经过「普洛塞庇娜的绽放」（=管理权限确认）手续后，\n会将这座花园以固有结界的形式展开（但两座花园无法同时展开）。\n这座花园中的花朵具有冥界的性质。根据品种的不同，有保管灵魂、抽取灵魂等各式各样的效果。\n\n——神话中所传述的，以全年气候温和、繁花盛放著称的乐园，死者的安息之地“至福乐土（Ēlýsion）”，最早被认为是位于世界西方尽头的岛屿，后来才逐渐与冥界联系在一起。这显示了一个可能，即最后都由芙萝拉之手管理的两座花园或许「彼此相连过」。"]
+  }
+}, {
+  "collectionNo": 465,
+  "mcLink": "得墨忒耳",
+  "nicknames": {
+    "CN": ["农神", "德墨忒尔"]
+  },
+  "releasedAt": 1770973310,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/306400.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/3064004_merged.png"],
+  "mcSprites": ["得墨忒耳_model_1.png", "得墨忒耳灵衣11模型.png"],
+  "mcProfiles": {
+    "0": ["大地与丰饶的女神。\n克洛诺斯神与瑞亚神的女儿，\n也是主神宙斯的姐妹，位列奥林波斯十二神之一。\n与古老的大地母神盖亚拥有许多共同的特质。\n\n“得墨忒耳”这一名字被认为意指「大地母亲」，\n而她作为母亲的形象，尤其是与爱女珀耳塞福涅相关的逸闻传说，至今仍广为流传。"],
+    "1": ["身高／体重：170cm·??kg\n出处：希腊神話\n地域：欧洲\n属性：秩序·中庸\n副属性：\n　　第一、第二灵基：天\n　　第三灵基：星\n性别：女性\n○生产管理者：D++\n作为机神得墨忒耳的性质所残留的侧面。\n当这一侧面表现得较为强烈时，她会更倾向于以生产设施的管理与运营者的身份行动。\n具体来说，对应的是第二灵基阶段的得墨忒耳。\n其性格与言行与第一灵基并无太大差异，但在细微之处，仍能隐约窥见作为管理运营者的痕迹。"],
+    "2": ["以清秀而又不失艳丽的女性形态示人。\n作为“母亲”的自觉极为强烈，不仅疼爱自己的孩子，也同样怜爱他人的孩子。\n\n对于行星上的智慧生命，也即地球人类，\n得墨忒耳都怀有近乎本能般强烈的母性。\n这一点，源自她真正的身份。\n希腊神话中的女神得墨忒耳，\n其根基（原型）正是……\n\n——机神得墨忒耳。\n或称真体机神得墨忒耳。\n她是曾君临古代亚特兰蒂斯的奥林波斯十二机神之一柱，\n也是自遥远宇宙彼端飞来的大舰队中的一舰，负责星际航行物资生产的生产设施舰。"],
+    "3": ["星际航行物资生产设施舰，得墨忒耳。\n她是构成纵横宇宙的星际航行舰队的舰船之一，\n能够源源不断地生产舰船与智慧生命所需的各类资源，\n并且具备将死亡的有机体、腐朽的有机物进行再利用、资源化的机能，\n是如同“舰队之母”一般的存在。\n最为鲜明地继承了作为生产设施原型舰的盖亚之性质，\n同时也是孕育并导出其权能／法则的纳米机器生产装置。\n\n抵达地球之后，得墨忒耳追随了旗舰宙斯。\n她为史前文明（亚特兰蒂斯）的人们带来丰饶，\n将自身重新定义为大地的女神，\n并将自己所司掌的法则“丰饶”与“母亲”的概念相互融合，\n最终成为奥林波斯十二机神之一柱——机神得墨忒耳。\n\n在漫长的岁月中，她对古代亚特兰蒂斯的史前人类施以慈爱和庇护……\n然而据称在公元前约12000年，\n她持续抵御“白之毁灭”的猛烈侵袭以守护亚特兰蒂斯，\n最终粉碎崩解，沉入海中。\n\n机神得墨忒耳，消失。\n然而，作为女神的得墨忒耳并未消亡。\n虽然失去了作为其根基的机神（真体），\n但作为女神的概念却得以存续。\n\n和其他的十二神一样，\n她那用于在行星上进行交流，采取了接近人类的姿态活动的生体终端（拟体），\n奇迹般地留存了下来。\n\n此后的得墨忒耳不再是奥林波斯十二机神，\n而是作为由主神宙斯的终端／宙斯拟体\n统率的奥林波斯十二神，\n与在行星上自然诞生的小神群一同，守望着从大西洋延伸至地中海的神代世界。\n\n——以上，正是即便在魔术世界中也尚未被揭示的，泛人类史往昔的一部分。"],
+    "4": ["『汝乃躬耕星辰之丰饶』\n阶级：A+　种类：对军宝具\n有效范围：10～60　最大捕捉：60人\n\nScream Eleusis\n开垦、耕耘这广袤无边的大地的得墨忒耳的呼声。\n基于假想展开的『真体／机神得墨忒耳』的攻击机能。\n是为了将大地破坏到极小单位，成为各种资源的「素材」而存在的大陆级破碎机构。\n身为大地的母亲兼管理者的得墨忒耳，鲜少会在地上施放它……\n但只要施放，就会变作与过去她思念女儿珀耳塞福涅时相同的，宏大的，饱含哀叹的呼声吧。\n\n由于终归只是假想展开，\n处于仅将其机能从高次元中抽取出来的状态，\n故『真体／机神得墨忒耳』不会在物理层面上出现，破坏力和效果范围也受到很大限制。不过，要粉碎眼前的障碍，威力还是绰绰有余。\n\n　◆\n \n『汝乃收割神明之钢刃』\n阶级：C++　种类：对神宝具\n有效范围：1～2　最大捕捉：1柱\n\nAdamas Kronos\n得墨忒耳手持的，以神钢精金（Adamas）锻成的镰刀。\n既是宣示“丰饶”之权能的宝具，同时也是具备“弑神／屠戮不死”效果的概念武装。\n得墨忒耳更中意它作为农耕用具的镰刀形态，并不习惯将它当作武器操使，\n因此宝具的评级较低。\n\n虽是昔日的父神克洛诺斯在伤及天空神乌拉诺斯时所使用的刀刃的碎片，\n但并不能发挥出当年重创乌拉诺斯的那种可怖的力量。\n本作中基本不会进行真名解放。"],
+    "5": ["女神珀耳塞福涅，得墨忒耳深爱的女儿，\n并没有作为机神的真体。\n也就是说，并非巨大机神得墨忒耳，而是拥有与人类相似的外形的女神得墨忒耳／得墨忒耳拟体和宙斯拟体结合，才生下了珀耳塞福涅这个孩子。\n\n在提坦之战（Tītānomakhiā）以前的时代，各个舰船似乎是通过彼此之间的连接，进行情报交换、运算与设计，最终共同建造出新的舰船……\n但在十二机神成立以后，他们基本上都是以模造了人类姿态的生体终端“拟体”进行活动。\n因此，并非出于情报和计算的结果，\n而是在爱与冲动、故意与偶然等诸多因素影响下，诸神孕生了子嗣。\n就和人类一样。\n\n○厄里倪厄斯的胎动：EX\n作为得墨忒耳·厄里倪厄斯（第三灵基）的■■，\n即『■■■■』这一存在形态的性质。\n这是从大地母神盖亚那里继承而来的■■■■本身。\n———原本搭载于生产设施原型舰·盖亚之上的■■■■■■■■■■■■■■■■■■■■■■■■。\n那悄然栖息于机体控制用操作系统内部的存在，被得墨忒耳从母亲那里继承了下来。", "女神珀耳塞福涅，得墨忒耳深爱的女儿，\n并没有作为机神的真体。\n也就是说，并非巨大机神得墨忒耳，而是拥有与人类相似的外形的女神得墨忒耳／得墨忒耳拟体和宙斯拟体结合，才生下了珀耳塞福涅这个孩子。\n\n在提坦之战（Tītānomakhiā）以前的时代，各个舰船似乎是通过彼此之间的连接，进行情报交换、运算与设计，最终共同建造出新的舰船……\n但在十二机神成立以后，他们基本上都是以模造了人类姿态的生体终端“拟体”进行活动。\n因此，并非出于情报和计算的结果，\n而是在爱与冲动、故意与偶然等诸多因素影响下，诸神孕生了子嗣。\n就和人类一样。\n\n○厄里倪厄斯的胎动：EX\n作为得墨忒耳·厄里倪厄斯（第三灵基）的基础，\n即『复仇女神』这一存在形态的性质。\n这是从大地母神盖亚那里继承而来的破坏冲动本身。\n———原本搭载于生产设施原型舰·盖亚之上的大规模报复用歼灭操作系统『厄里倪厄斯』才是其真面目。\n那悄然栖息于机体控制用操作系统内部的存在，被得墨忒耳从母亲那里继承了下来。"],
+    "6": ["○第三灵基『得墨忒耳·厄里倪厄斯』\n在失去了女儿的悲伤的尽头，历经了永恒的哀叹——\n得墨忒耳便有可能落得的下场，自大地不断夺去生命的邪神。\n那种可能性作为「有可能存在的一个侧面」成立的假想（if）的灵基，便是得墨忒耳·厄里倪厄斯。\n\n原本不是轻易便能成立的存在，\n不过，一旦获得了圣杯之类强大魔力源的情况下……\n再加上，如果她还经历了能让神代时「失去孩子」的记忆再度闪回的刺激性体验的话，厄里倪厄斯便能够让这一灵基成立吧。\n哪怕那是未来才会发生的事情，只要得墨忒耳·厄里倪厄斯成立，就会在英灵座上留下记录，\n会有让灵基「产生这样的倾向」的风险。\n虽说是分灵，但毕竟以神灵从者的形式现界本来就是稀有事例，这种情况应该不算常见才对……\n\n　◆\n\n『汝乃收割星辰之血刃』\n阶级：A+　种类：对舰宝具\n有效范围：10～70　最大捕捉：80人\n\nAdamas Kronos Erinyes\n在伤及天空神乌拉诺斯时所使用的刀刃，令其力量的一部分显现的产物。据推测可能是搭载于第三代旗舰克洛诺斯之上的反物质系武器，但其详情不明。\n\n通过真名解放，德墨忒耳真体的拟似构成体将会显现并变形为攻击形态，拟似发动作为隐藏机能（权能）的最终武器“神钢精金·克洛诺斯（Adamas Kronos）”。\n将前文所述的宝具『汝乃收割神明之钢刃』原本所不应具备的真正价值——破坏之权能进行假想展开。\n通常灵基的得墨忒耳并不能够使用。\n因为较之『汝乃躬耕星辰之丰饶』所使用的力量更加接近权能，所以每次使用它都有引发灵基自毁、消灭的风险。"]
+  }
+}, {
+  "collectionNo": 466,
+  "mcLink": "雅克·德·莫莱(Saber)",
+  "nicknames": {
+    "CN": ["男团长", "雅雅"]
+  },
+  "releasedAt": 1773219706,
+  "obtains": ["limited"],
+  "aprilFoolAssets": ["https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaGraph/106600.png", "https://static.atlasacademy.io/JP/External/JP_AF_2026/CharaFigure/1066004_merged.png"],
+  "mcSprites": ["雅克·德·莫莱(Saber)_model_1.png"],
+  "mcProfiles": {
+    "0": ["以Saber职阶现界的雅克·德·莫莱，\n是一位虔诚的修道士，同时也是一名骑士。\n圣殿骑士团几个世纪以来无端蒙受的种种污名终归得以洗雪，\n而他就是以这之后历史观为基础而诞生的从者形态。\n在西岱岛被处以火刑之时，他确实曾吐出诅咒的话语。\n而成为从者后的莫莱，对最终走向衰亡的法国王室，\n心中只有怜悯，并无憎恨。\n他所想的仅仅是“给我把借的钱还回来就好”。"],
+    "1": ["身高／体重：180cm·68kg\n出处：史实\n地域：欧洲、塞浦路斯、叙利亚地域的十字军国家\n属性：秩序·善　　副属性：人　　性别：男性\n羊、羊还挺可爱的吧……"],
+    "2": ["『圣殿骑士团』是身负守护前往圣地耶路撒冷巡礼者之使命的骑士修道会。\n莫莱是它的第23任团长，也是最后一任团长。\n13世纪时，他出生于勃艮第伯国莫莱地区的一个小贵族家庭。21岁时加入骑士团，成为骑士，并参加了骑士团的最后据点阿科城的守卫战。然而在没有十字军援军的情况下，城市最终陷落。骑士团总部迁往塞浦路斯岛之后，他依旧没有失去夺回圣地的热情，并主张改革逐渐腐败的骑士团，最终就任团长。\n\n骑士团依靠各国诸侯的捐赠以及金融业务积累了巨量的财富，在欧洲各地拥有超过一万处管区，其资产规模足以与一个王国相匹敌。\n这几乎可以说是现代银行业的先驱，而莫莱也有了与银行行长相类似的地位。\n即使在骑士团逐渐迷失目标、堕落蔓延的情况下，莫莱仍然坚持以一名虔诚修道士的身份自守，并始终以夺回圣地耶路撒冷为目标。\n觊觎着骑士团的巨额财产的法国国王腓力四世，给骑士团扣上了黑魔术、恶魔崇拜等异端罪名。\n在被囚禁并遭受拷问之后，莫莱最终被处以火刑。在临刑前，他向腓力四世以及其傀儡教皇克雷芒五世发出了诅咒。\n而事实上，之后这两人确实都在不到一年的时间里相继身体衰弱而死。"],
+    "3": ["性格认真严谨而有些怕生。\n给人的第一印象往往是不擅社交，甚至显得有些脆弱。\n然而一旦进入谈判场合，这种印象便将完全改变，会表现出顽强而坚韧的精神力。\n而且随着本人身体状况的恶化，他在辩论中展露的锋芒反倒会愈发锐利，能够寸步不让地将对手逼入下风。\n\n坚守着圣殿骑士团的誓言，『清贫、守节、服从』及『宁死不降』。\n由于骑士团的金库被视为神之所有物，因此在金钱问题上的态度极为冷静务实。\n不会掺杂个人感情，总是力求达成绝不会让自己这边吃亏的交易。\n不过他很容易犯胃病，常常有呕吐的症状，每当这种时候，他就会拼命去想一些可爱的东西来转移注意力。"],
+    "4": ["○骑士团的誓言：A\n『宁死不降』『清贫、守节、服从』。\n年轻的莫莱满怀希望铭刻于心，\n并终其一生都未曾忘却的圣殿骑士团的神圣誓言。\n\n○慈善的劝募：A\n向欧洲各地的领主宣讲骑士团崇高的使命，\n并促使其捐募财产，强力的营业谈判术。\n其态度温和、平静，有时却也会不容拒绝地强势推进。\n\n○巡礼的守护者：B\n作为向神奉献自身，守护信徒与信仰的\n圣殿骑士团的骄傲。\n也是莫莱作为最后一任团长，\n始终致力于忠诚履行职责的矜持。"],
+    "5": ["『如此漫长的巡礼之途』\n阶级：C　种类：对人宝具\n有效范围：1～100　最大捕捉：2人\n\nPèlerinage du Temple\n圣殿骑士团荣光与衰亡的历史。\n披覆着那辉煌幻影的剑骑冲锋。\n从发祥地耶路撒冷的所罗门神殿遗址，\n到巴黎塞纳河西岱岛的火刑场，\n宣示着这跨越了两百年岁月的，骑士团的生存方式。\n在焚身烈火的包围之中仍挥剑而战的\n最后一任团长雅克·德·莫莱的英姿，\n恰似那将熄的灯火，在最后反而绽放出更甚的明光。"],
+    "6": ["所谓『复归异端（le relaps）』——\n即中世纪天主教之教会法中指称「再堕落者」的词汇。\n也就是指曾承认自己的异端之罪，并向教会宣誓「绝不再传播或实践异端教义」从而获得减刑，却又再次回归原先的异端信仰的人。\n其中最著名的例子，大概就是圣女贞德了。一说她曾一度签署顺从教会的声明而免于死刑，之后却又坚持自己确实听到了真正来自神的声音，\n因此被认定为“再堕落者”，最终被处以火刑。\n莫莱同理，他一度在残酷的拷问下屈服，承认自己为异端，但后来又撤回供词，在公开场合为骑士团的清白辩护，\n最终未获赦免，被认定为“再堕落者”。\n\n“Foreigner”和“Saber”职阶的莫莱。\n两个看似截然不同，却又隐隐在某处有些相似的存在，若说二者间存在某种决定性的差异的话——\n“Foreigner”的莫莱既无法完全相信神，也无法完全相信自己，对于自认异端的叛道之举而深感悔恨；\n而“Saber”的莫莱则是即便如此，也能承认自身的错误，坚守自身的清白与正义，为将它们在神的面前贯彻到底而自豪。\n这种灵魂形姿上的分别，正凸显了二者之间的决定性差异。\n宁死——不降。"]
+  }
+}, {
+  "collectionNo": 467,
+  "mcLink": "普勒拉蒂",
+  "nicknames": {
+    "CN": ["横飞姬"]
+  },
+  "releasedAt": 1777114914,
+  "obtains": ["limited"],
+  "mcSprites": ["普勒拉蒂_model_1.png"],
+  "mcProfiles": {
+    "0": ["『大家好呀！　又到了普勒拉蒂TV的时间啦！\n　下周再见吧！　下期节目是「幻术系炼金术士」\n　「吉尔·德·雷的盟友」「魔术世界的愉悦犯」\n　三集连播哦！』\n『啊嘞嘞嘞？怎么感觉大家的反应怪冷淡的呀？』\n只会引发混乱的幻术系男女组合正式加入迦勒底！\n趁现在要把他们赶走还来得及。"],
+    "1": ["身高／体重：152cm·38kg\n出处：史实+α\n地域：意大利+α\n属性：混沌·恶　　副属性：天\n性别：是男性？还是女性呢？\n从远古时期开始身体的性别就在男女之间不断变换，哪怕是同一具身体，也可以靠幻术迅速切换性别，就算深究这个也没有意义啦。"],
+    "2": ["弗朗索瓦·普勒拉蒂，出身意大利的炼金术师，同时也是当时的贵族吉尔·德·雷的盟友。\n在吉尔·德·雷被逮捕并受到异端审判之时，普勒拉蒂也被指控为共犯者。他在审判中被判魔术研究、恶魔崇拜罪，一度被处以终身监禁，却成功越狱。然而，据说在吉尔被处刑的数年后，他最后也被处以死刑了。\n\n不过，他的知识以及部分魔术回路已经植入到了一些孩童或是人工生命体当中，并被保存在世界各地。一旦普勒拉蒂死去，继承了其魔术刻印、记忆与知识的某一个体便会苏醒，从而继续活动。\n但需要注意的是，那终究不过是单纯继承了记忆与知识的另一个体而已。\n\n在魔术世界中，普勒拉蒂常以“愉悦犯”的身份四处插手各种事件，但往往还没来得及搅乱局势，就被当地的强者收拾得血肉横飞、被迫退场。"],
+    "3": ["原本是随着时代的变迁不断更换姓名延续至今的存在。而他后来被吉尔·德·雷的疯狂所吸引，成为他的盟友，最终选择与其共赴命运的结局。在吉尔死后的六年间，他一边暗中布置各种计划，一边向敌对者展开复仇，随后被处以死刑——时至今日，留存于世的只有那些继承了他的记忆与知识的活祭品，代代延续下来。也正因为那些不过是仅仅继承了记忆与知识的其他个体，他作为英灵所明确保留的生前记忆，只到被处刑的那一刻为止。\n弗兰切斯卡则是弗朗索瓦在不同时代所使用的另一侧面，甚至连性别都会因时代而加以区分。至于哪一性别才是其本来面目，早已不再具有意义。\n不过，男女之间在性格上略有差异：弗朗索瓦倾向于以客观的视角品鉴事物，而弗兰切斯卡则更偏向以主观的视角享受人生。\n\n不管是哪一个形态，他们完全不顾自己的性命，倾尽全力玩弄对手的性格都不会改变，算是非常棘手的魔物了。"],
+    "4": ["○幻术（奇想天外）：A\n○精灵的弟子：B\n这两个技能都是后天习得的。那是远比他自称“普勒拉蒂”的时代更古早的往事了。那时他周游世界，在某群湖之精灵那里学习了魔术，作为其证明而获得了这些能力。据说，那群湖之精灵的幻术是以某位魔术师为参考发展而来的，但普勒拉蒂远远望见那名魔术师时，便察觉对方并非人类，而是梦魔，于是失去了兴趣。而那位魔术师，似乎也对同样更接近魔物而非人类的他毫无兴趣。\n虽然他和湖之妖精们之间有诸多交流，但针对其中拥有格外强大的力量，甚至如不列颠女神般的个体（摩根），他却察觉出「那是个不得了的家伙」，连靠近都没有靠近过她。\n\n『螺湮城教本』\n阶级：EX　种类：对理宝具\n有效范围：1～99　最大捕捉：视野范围内\n\nPrelati's Spellbook\n普勒拉蒂曾服用自行调配的药剂，在丧失理性的状态下行使魔术，从而以天文学尺度上极低的概率同『不可与之连接的场所』发生了连接。由此，他将个中原理以意大利语记录在原本是魔术礼装的白纸经典中，把『连接本身』加以封印。故而已经无法再现，而唯一能够开启连接的这本魔导书，被他转赠给了身为他盟友的骑士。除非对方在灵魂层面上将它归还，否则这一宝具永远无法使用。"],
+    "5": ["『螺湮城并不存在，故世间疯狂永无止境』\n阶级：A　种类：对军宝具\n有效范围：1～80　最大捕捉：不定\n\nGrand Illusion\n“曾向自己的盟友展示恶魔之形姿”或是“普勒拉蒂本人就是恶魔”这类传说，同他原本所具有的幻术、血统相结合，由此升华而成的宝具。\n如某条世界线所示的，能够欺骗世界的织物（Texture）本身的大魔术，是因为身处阿忒的残渣有相当程度残留的世界才得以实现的绝技。在与迦勒底共同前行的世界中，就无法达到同样的水平了。\n\n\n『女神于此消融，故为人之愚行献上祝词』\n阶级：B+　种类：对理宝具\n有效范围：1～50　最大捕捉：300只\n\nHolos Tis Theás Tis Trélas\n通过以幻术与魔力强行驱动，暂时再现疯狂与愚行的女神阿忒之力，并对周围施加影响的宝具。无论敌我，只要处于作用范围内，就能够分别改写每个对象的认知，并随意地施加增益与负面状态，是非常棘手的宝具。"],
+    "6": ["非人亦非神的某种存在，近似于以非常规形式诞生的魔物。\n奥林波斯的女神阿忒，原本是司掌人类的疯狂、愚行与迷妄之神（并非机神，而是类似软件程序般状态的神），由于宙斯的迁怒，她被打落至特洛伊之地。\n\n而这位阿忒，出于对诸神的一点小小的回敬，试图在某个世界线的特洛伊之战中，通过把某个『角色』替换成他人来搅乱诸神的安排——然而即便如此，特洛伊之战依然如正确的世界一样爆发，一众英雄最后也和与原本的历史一样的人们交战、相爱，或者走向毁灭。\n\n女神阿忒因此大受震撼，为人类的强大与疯狂所倾倒，在理解到自己已经没有存在的意义之后——她依然想要见证这一切，便选择了自我消融于世界之中，而这一过程也通过神之视角波及到了其它世界的自己。\n在这一过程中，拥有自由意志的女神残渣则化作了普勒拉蒂。\n\n○关于雪原市的圣杯战争\n在一个与本次特异点更加不同的世界线中，普勒拉蒂的角色也有所反转。\n在那个世界里，弗兰切斯卡作为人类魔术师存在，而被召唤的英灵普勒拉蒂则是少年姿态。不仅如此，原本以Ruler职阶被召唤的苍白骑士却如其名般以Rider职阶现界；而本应以Rider职阶登场的理查一世，则以Saber职阶被召唤，命运的走向显得大相径庭。\n化为阿忒的弗兰切斯卡，或许曾以神之视角窥视过那个世界，但她从未向任何人提及，连御主弗朗索瓦也不例外。"]
+  }
+}, {
+  "collectionNo": 468,
+  "mcLink": "希波吕忒",
+  "releasedAt": 1777114914,
+  "obtains": ["eventReward"],
+  "mcSprites": ["希波吕忒_model_1.png"],
+  "mcProfiles": {
+    "0": ["驰骋于忒耳摩的沃野之上的亚马逊女王。\n战神阿瑞斯的女儿，同时也是虔诚敬奉阿耳忒弥斯的巫女。\n身为王、半神、巫女，以及姐姐……\n而如今，则作为一介从者，与迦勒底一同奔走于世界！\n\n「只要你怀有反抗不公的气概，你便同样是亚马逊人。\n　但，若你所磨砺的锋刃，反倒化作加诸他人的不公，\n　我便会阻挡在你的面前。」"],
+    "1": ["身高／体重：159cm·50kg\n出处：希腊神话\n地域：希腊～黑海沿岸\n属性：秩序·善　　副属性：地　　性别：女性\n亚马逊女王，同时也是战士们的统帅。有妹妹彭忒西勒亚和安提俄珀。"],
+    "2": ["一切受压迫之人的守护者。若说斯巴达克斯是受压迫者心中“反抗”的象征，那么希波吕忒则更接近于庇护他们、使其免受暴虐之徒侵害的守护者。作为亚马逊女王的这种存在方式，在她们姐妹几人中其实也各有不同的表现。\n\n\n由于与两位妹妹年龄差距较大，她们之间直接相处的时间大概并不长，但在月之女神阿耳忒弥斯的庇护之下，她们彼此相连，因此对彼此的了解就如同长年相伴的家人一般。\n\n至于阿喀琉斯与忒修斯，作为女王和战士的统帅，她认为「妹妹们也是独立的存在，这是她们自己的问题」；但作为姐姐，她个人的种种思虑也实在不少。在听取对方的说法时，她就算无法全盘认同，也会给予一定程度的理解，因此不至于像彭忒西勒亚面对阿喀琉斯时那样发展成致命的冲突。\n本来，她是那种会条分理析地从部族的起源开始说明「你的言行对亚马逊而言究竟是多么残酷的侮辱」的类型，但出于对妹妹的顾虑选择了克制。"],
+    "3": ["○性格\n在迦勒底的希波吕忒表现出极其认真严谨的性格，但也正因为过于认真，偶尔会出现用力过猛反而落到空处的情况。比如看到“恰赫季斯金字塔姬路城”时，她是既不会发笑，也不会无视，更不会发怒或直接接受，而是会判断『这种形态能作为据点一定也有它的道理』，进而一本正经地分析其起源的那种类型。\n\n总之，她连“苍辉银河”这种东西也会认真思考，所以当她看到Amazones CEO时，会「怎么了，妹妹？你把手掌朝上的这个姿势……是有什么仪式性的意义吗？」这样陷入迷惑好一阵子。而且她会一直严肃地尝试理解“苍辉银河”，直到自己完全理解一切为止，让事情颇为麻烦。\n\n反过来说，只要她认真听完并真正理解了某件事，那么无论多么离奇荒诞，她都会以正面、真诚的态度去面对。哪怕是伊丽莎白分裂成好几个，或者机械伊丽亲在她眼前与怪兽战斗，又或者出现会“NOBUNOBU”怪叫的谜之生物、甚至是双足行走的鲨鱼，她也不会调侃或无语，而是会一本正经地面对它们。\n也真是让人有点不知道该说什么好了。"],
+    "4": ["○对御主及迦勒底的态度\n因为见证了对方在安条克和雪原市的行动，认为对方无论是作为战士还是亚马逊的盟友，都有着令人欣赏的素质。\n\n在迦勒底内，她时常到处向女性从者们发出「你们要不要也来加入亚马逊」的邀请。有时也会看到她和斯巴达克斯认真地探讨有关压迫的话题，但斯巴达克斯有没有理解对话本身值得怀疑。不过，希波吕忒这边倒是会好好消化并接受他的言辞。\n\n尽管赫拉克勒斯是曾杀害她的人，她却出人意料地能够与之正常交流。至于出现在旁边用居高临下的眼光夸夸其谈的伊阿宋，她本来也是感觉可以像对待普勒拉蒂那样，直接用拳头听了算了，但有关他夸耀赫拉克勒斯的部分，她还是会坦率地听取。\n「即使失去了理性，大英雄的本质也没有改变。\n　这样我就安心了。……嗯，非常安心。」"],
+    "5": ["『战神的军带』\n阶级：A　种类：对人／对城宝具\n有效范围：―　最大捕捉：自身\n\nGoddess of War\n被视同其父阿瑞斯的分体的军徽旗改制成束带之物。\n能够大幅提升使用者的神性和筋力、耐久、敏捷、魔力的数值，但若要提升至一定程度以上，在神秘稀薄的现代社会便较为困难。\n希波吕忒的军带曾经由赫拉克勒斯之手辗转到阿德墨忒手上，之后便下落不明了。\n有鉴于此，虽然彭忒西勒亚和安提俄珀也持有军带，但它们究竟是完全相同的物事，还是说存有多条相同形制的军带，都不得而知。\n\n\n『颠覆傲慢的愤怒』\n阶级：B++　种类：对军宝具\n有效范围：1～99　最大捕捉：999个\n\nHúbrin Anatrépōn Erinyes\n亚马逊传承中的豪斧一击。与坐骑化作人马一体的状态，伴随着飞扬的瓦砾疾驰至空中，随后由高空向敌人猛然劈下。既是挥斧一击这种行为本身精炼所至的极点，同时，在战神和月之女神的加护下，这斧击还能够唤起目睹之人的勇气，令所见个体的力量得到大幅提升。显示出即便面对强敌仍要坚持战斗下去的决意，是象征反抗压制之力量的宝具。"],
+    "6": ["与其说是女王，不如说是兼具巫女和战士统帅气质的武人。\n\n对于赫拉克勒斯，她所怀有的感情，是将之看作力量的象征、纯粹的英雄这样的憧憬之情，与恋慕之类的感情截然不同。近似于少年漫画的主人公对自己的宿敌所抱有的感情。正因如此，直到死去的那一瞬间，她一直在后悔，后悔自己在被误解的状态下死去，后悔自己因为刹那的迟疑而未能全力以赴应战，对英雄赫拉克勒斯而言如此失礼。\n\n她在宝具中挥下的战斧，与赫拉克勒斯手持的战斧是同一件。据说这柄战斧曾被赠与名为翁法勒的女性，而对于赫拉克勒斯本人挥舞这柄斧头一事，希波吕忒则表示，『只要是为了击溃那些企图蹂躏世界之人的无理暴虐，或是为了守护御主而使用就够了。它就是为此而存的武具。』要是她看到伊阿宋为了一己私欲撺掇赫拉克勒斯使用它，那恐怕就要变成用拳头说话的情况了。\n\n○关于雪原市的圣杯战争\n她保有着被召唤至雪原市参与圣杯战争的记忆，但由于多个平行世界的记忆彼此混杂，时常会陷入混乱。既有刚被召唤便败退的记忆，也夹杂着最终胜出，乃至世界陷入危机的记忆片段，因此她有意不去深究其中细节。不过，无论是哪一种情况，她都必定坚持到了最后，贯彻了作为亚马逊战士统帅的矜持。\n\n在某一个世界的雪原市圣杯战争中，她曾与一位英雄再度相逢——\n至于具体经过，此处暂且按下不表。"]
+  }
+}, {
+  "collectionNo": 469,
+  "mcLink": "无地王约翰",
+  "releasedAt": 1777712527,
+  "obtains": ["limited"],
+  "mcSprites": ["无地王约翰_model_1.png", "无地王约翰_model_2.png", "无地王约翰_model_3.png"],
+  "mcProfiles": {
+    "0": ["不受祝福的『无地王』。愚蠢无能的『失地王』。\n狮心王的弟弟，同时也是反叛者。\n他果真是一位昏愚的君王吗。\n这已经无从验证。即便在迦勒底也是如此。\n因为作为英灵显现的他的故事，未必还会沿着生前的轨迹重演。\n\n『……以黑狮子之名，宣告这片土地之腐朽。\n　无论尘烟或是灰烬，皆不会有任何留存。』"],
+    "1": ["身高／体重：185cm·70kg（第一灵基・第三灵基）\n　　　　　　165cm·53kg（第二灵基）\n出处：史实\n地域：欧洲\n属性：中立·恶　　副属性：人　　性别：男性\n通称『无地王』。狮心王的弟弟，在诸多故事中常常作为罗宾汉的敌人出现。"],
+    "2": ["○第一灵基\n这一形态，严格来说既是无地王约翰，同时也不是无地王约翰。\n其为古今东西，那些被民众所畏怖的『暴君、昏君、愚王』汇聚而成的暴虐诅咒之集合——黑狮子。\n如今的形态，是将诅咒填入某位被他击碎灵核的英灵的铠甲中形成的。然而，为何那位灵核已被粉碎的英灵的铠甲，会作为约翰的所有物一直留存下来，这一点连他自己也不甚了解。\n他曾反复推测某一种解答，却又在脑中将其否定——而在这一过程中累积的烦躁，也使得暴君的诅咒愈发浓重。\n\n虽然记忆本身与其他形态的约翰是共享的，但人格却基本是截然不同的存在。不过，一旦知晓那些会让其他形态的约翰受到打击的事实，黑狮子也会受到相当程度的冲击。"],
+    "3": ["○第二灵基\n看上去不过15岁上下的年轻姿态。\n在父亲的庇护下，被寄予厚望精心培养，正从少年期向青年期过渡的约翰。\n或许这一时期，才是约翰一世人生当中的全盛期吧。\n由于约翰出生时没有可供分封的土地，父王亨利二世对此心怀愧疚，因此格外宠爱约翰。而约翰也不同于其他兄长，对父亲始终忠诚顺从。\n然而，在他步入青年之后——却转而投向与父亲对立的兄长狮心王理查一世一方，其背叛之举也将父亲逼向了失意而终的结局。\n\n「被父王溺爱的那段时光才是我的『全盛期』吗\n　……哈哈，也是，像我这种人，最多也就是这样了。\n　我并不介意。毕竟事实如此啊。」"],
+    "4": ["○昏君的魅力：A\n「……余身边，姑且也是有过宣誓效忠于我的人的。\n　虽然九成的后来都背叛了，剩下的那些里，在得知兄长归国后\n　甚至还有因为刺激太大猝死的。\n　……威廉·马歇尔倒是另当别论……\n　他曾数次劝谏余，还照顾过余的儿子\n　……但余并不喜欢他。毕竟，他那样的人正是\n　兄长所憧憬的英雄故事里登场的，理想骑士的化身啊。」\n\n○无地王的矜恃：A\n「被世界上的人们批判辱骂，余已经习惯了。虽然是习惯了……\n　反倒是『约翰并非无能，而是狮心王的债务\n　拖垮了一切』这种论调，我不太能接受。兄长的挥霍无度是兄长的事情，\n　和余的无能一码归一码。不要把我\n　当作攻击兄长的借口。」\n\n○伪神转生：B\n「我说，御主。要是能把你们储存的圣杯借我几个，\n　说不定就能做到和在安条克还有雪原市的我一样的事情哦。\n　你问打倒敌人后要怎么办？\n　当然是要对你们复仇了。……所以，\n　可不要一时大意就把圣杯交给我啊？」"],
+    "5": ["○第三灵基\n作为一个人类已经完全枯朽，行将就木的约翰王的形姿。\n\n失去了兄长和姐妹，失去了国土，也失去了财富与名声。也正因如此，年轻时期（第二灵基）的约翰认为，要承载诸神之力，其外在形象理应是这一姿态。\n在这一状态下的约翰，基本上恶意与憎恨已经淡薄，但那只是因为他将自己认知为『不过是执行年轻的自己所设定之复仇的，名为昏庸的系统罢了』。然而，这并不意味着复仇的行动会停止。\n\n『反转宪章·无界的世界』\n阶级：A+　种类：对军宝具\n有效范围：1～99　最大捕捉：999人\n\nInversio Libertatis Oraculum\n将民众『想要从愚王的统治中得到拯救』『想要推翻昏君』『想要对暴君复仇』之类的愿望，经由无常之果实的力量反转，以此为暴君之力加以增幅，击溃大地的宝具。\n因为现下成了迦勒底的从者，已经无法使用无常果实之力，所以是通过残留在灵基中的记忆感触强行再现出来的。\n这纯粹是凭借他自身的才能得以实现的，如果约翰生在魔术师家系的话，说不定他的天赋就能开花结果呢。\n\n在第三灵基的状态下，不仅土地，连历史本身也会被他封入仿造了大宪章（Magna Carta）的羊皮纸中一并崩坏。\n或许是因为对他来说，土地=历史的意象格外鲜明吧。"],
+    "6": ["这个世界的约翰，既是对兄长怀有强烈嫉妒与憧憬之心的有才能的『弟弟』，同时也是在这种感情中挣扎一生的愚王。\n从幼时起，他就是家族中唯一能够理解年长自己9岁的兄长狮心王的烦恼与缺陷之人（母亲也多少看出来了一些，但他则理解了更多）。为了将兄长从名为王——也就是英雄的桎梏中解放出来，他不断采取了各种行动。\n兄长在阿科的围城战中犯下了杀俘的暴行后，因未能阻止此事而后悔不已的约翰，表面上顺应腓力二世的谋划，试图妨碍兄长的归国。在这期间，他企图让自己先登上王位，藉此将兄长从名为王的诅咒中解放出来。\n然而，尽管他看穿了兄长，却没能理解民众。\n民众连那场留名史册的惨烈屠杀也能称颂为狮心王的英雄之举，为此而绝望的约翰，由此不断滑向愚王的歧途。\n那究竟是他原本的能力所致，还是为了兄长的名誉故意扮演昏君的角色，已经无人知晓。\n\n恐怕就连约翰本人也不清楚了吧。\n\n○关于化作特异点的雪原市圣杯战争\n\n他在被封入梦境世界前不久，曾与恩奇都的御主，合成兽银狼对峙。即使手臂被对方咬住，他仍轻轻抚摸着那只狼的颈项。\n\n「……抱歉啊。我利用了你的朋友，让他消灭了。」\n\n说完，他将银狼放走，任其逃离城市。他抚摸着正舔舐自己咬出的伤口，仿佛想要治愈它的银狼的喉咙，最后笑道。\n\n「……至少，按你喜欢的方式奔跑到最后吧。\n　你不必拥有语言，也无须记住文字。……毕竟，\n　就算没有故事，你也能去往任何地方啊。」"]
+  }
+}, {
+  "collectionNo": 470,
+  "mcLink": "终末的Archer",
+  "nicknames": {
+    "CN": ["乌尔德", "羊弓"]
+  },
+  "releasedAt": 1780484530,
+  "obtains": ["limited"],
+  "mcSprites": ["终末的Archer_model_1.png", "终末的Archer_model_2.png", "终末的Archer_model_3.png"],
+  "mcProfiles": {
+    "0": ["■■■■，■■■■■■、■■、■■■■■■■。\n其中负责掌管■■的女神便是终末的Archer。\n\n没有了■■，人之生存便无从谈起。\n那么，一切命运便都是■■之物。\n\n因此，我即是真正的——", "北欧神话中，有着司掌过去、现在、未来的三位女神。\n其中负责掌管过去的女神便是乌尔德。\n\n没有了过去，人之生存便无从谈起。\n那么，一切命运便都是过去之物。\n\n因此，我即是真正的命运女神。"],
+    "1": ["身高／体重：172cm·58kg\n出处：■■■■\n地域：■■\n属性：秩序·中庸　　副属性：■　　性别：女性\n■■■■■■■■■■■■■。", "身高／体重：172cm·58kg\n出处：北欧神话\n地域：欧洲\n属性：秩序·中庸　　副属性：天　　性别：女性\n以三女神中的长女自居。"],
+    "2": ["在北欧神话中，所谓“命运”被视同诸神所定之物。\n\n而操纵命运的，正是命运的女神们——\n也即，被称为“诺伦/Norn”（复数为诺尔尼尔/Nornir）者。\n\n乌尔德在时间之中也掌管着“过去”。\n若将人生比作纺织成形的丝线，\n她便是位于丝线起点的存在。\n\n不过，她并不会操控那已被纺出的丝线。\n正因其不可改变，过去方为过去；\n也正因其之既定，命运方为命运。\n\n——至少她过去曾是这样认为的。"],
+    "3": ["○命运神的神核：A\n同样是包含了神性技能在内的复合技能。\n作为命运三女神诺尔尼尔之一，以保有神核的形式现界。\n原本的阶级属于规格外的水准，但在迦勒底召唤的情况下停留在A阶级。\n\n○原初之卢恩：―\n持有北欧的魔术刻印卢恩。\n\n○命运的织者（过去）：A\n命运女神捻成金丝，量定降生者所行的人生、去路和寿数。\n在魔术世界中，一种说法认为，相比起有具体人格、君临世界的神明，命运女神们更接近令“命运”的概念在神代世界中得以运作的机械性存在。\n据说，主张这一说法的北欧系魔术师曾提出命运女神的想象复原图，描绘了纺出、捻合、编成、织就金丝，仿佛纺车和织机合为一体的三位奇异存在，此人后来发狂而死。\n\n○昔日神印：EX\n连神明的命运，三女神都能凭借卢恩加以印刻。\n即便是一度以强绝的力量君临阿斯加德的北欧诸神，也终究在命运牵引下迎来了诸神黄昏，终结了其存在。\n\n○编织者：B+\n乌尔德之名意为「命运」「织者」。\n可以说，乌尔德正是最能代表命运女神诺尔尼尔的神性吧。"],
+    "4": ["○关于乌尔德\n北欧神话中，她们三位女神与那些以特定自然现象为基础的神明截然不同。\n人类自不必说，就连诸神也都处于“命运”的框定之中，\n在这样的神话观念里，这三位女神被视为在诸神中更偏向系统性的存在。\n\n○关于迦勒底的乌尔德\n自称我行我素、天真烂漫的大姐姐。\n或许是因为她曾是司掌“过去”的女神，又或许是因为不习惯被当成从者使役，\n她被付与的现代知识存在一定程度的扭曲。\n\n就连第二再临时的服装，她本人也误以为是「贴合了现代的究极时尚装扮」。\n甚至还觉得“说不定自己有望成为迦勒底的潮流引领者呢”。\n\n性格温柔、稳重，看似可以与之平和相处，\n但其思考方式在本质上并非人类而是神灵。\n有着几乎没有人情味可言的机械性的思想。"],
+    "5": ["『美丽的世界树之泉』\n阶级：EX　种类：命运宝具\n有效范围：0～10　最大捕捉：10人\n\nYggdrasil Urðarbrunnr\n传说在延伸至诸神之领域阿斯加德的世界树之根源处，有着命运女神诺伦居住的殿堂，以及一泓美丽的泉水。\n这方泉水被视为最为美丽的风景之一，凡是进入其中者，都会获得美丽的肌肤。\n而泉水正是以命运三女神中的长姐乌尔德之名命名。\n\n伴随着真名解放显现的世界树与泉水，\n会为有效范围内的所有友方付与超再生能力，并使其肌肤焕发美丽的光辉。\n取决于乌尔德的意向，想必连拟似的不死效果也能够付与吧。\n在『FGO』中基本不会使用。\n\n『纺织古旧过去之丝』\n阶级：EX　种类：命运宝具（过去）\n有效范围：0～5　最大捕捉：6人\n\nUrðarþráður Forn\n暂时性地篡改过去。\n不论何人都有过去，都有曾经身为弱者的时期。\n而从弱者成为强者的契机，同样也是人生的一部分。\n乌尔德的宝具能够「将抽出的过去加以篡改，使对象完全无力化」，是十分恶毒的手段。\n假如某人成为强者的契机是获得圣剑，那么她便会将其过去改写为“未能获得那把圣剑”。\n\n更甚者，还具备能够通过「切断丝线」的行为，令「被篡改的过去产生反作用回归正确形态」时的庞大能量泄漏，\n并将这些能量转化为攻击所用的设计。\n\n换言之，「先擅自篡改对方的过去，再利用其试图恢复原状的力量对其造成伤害」，\n是极其惹人嫌恶且难以应对的攻击方式。"],
+    "6": ["通关某个关卡后将会揭晓"]
+  }
+}, {
+  "collectionNo": 471,
+  "mcLink": "阿斯卡拉福斯",
+  "nicknames": {
+    "CN": ["小福"]
+  },
+  "releasedAt": 1782903764,
+  "obtains": ["limited"],
+  "mcSprites": ["阿斯卡拉福斯_model_1.png", "阿斯卡拉福斯_model_2.png", "阿斯卡拉福斯_model_3.png"],
+  "mcProfiles": {
+    "0": ["希腊神话中，阿斯卡拉福斯是揭发“珀耳塞福涅曾食用石榴”一事的神。\n相传他是冥河之神阿刻戎与一位宁芙之子。\n脸上总挂着恶作剧般笑容的少年执事。"],
+    "1": ["身高／体重：145cm·39kg\n出处：希腊神话\n地域：希腊\n属性：秩序·恶　　副属性：天　　性别：男性\n请把所有事情都交给执事吧！"],
+    "2": ["冥府河神阿刻戎与宁芙之子（也有说法称他是斯缇克斯之子），于冥府庭园中彷徨流连之神。\n女神得墨忒耳的女儿珀耳塞福涅被冥王哈得斯掳去了冥府。当她终于能够获释的时候，阿斯卡拉福斯却出面揭发称，「珀耳塞福涅已经吃过了冥府的石榴，不能允许她离开冥府」。\n因此，每年有三分之一（或者一半）的时间，珀耳塞福涅都不得不留在冥府，而在此期间，女神得墨忒耳会令大地停止产出收获。\n另外，也有说法称，愤怒的得墨忒耳将阿斯卡拉福斯的身体变作了猫头鹰，令他化作了人类眼中的预示凶兆之鸟。"],
+    "3": ["○先兆的凶鸟：A\n宣告凶兆的技能。\n某种意义上属于有限的未来视，只能够预见不幸，在这一点上与悲剧的预言者卡珊德拉的神谕颇为近似。\n阿斯卡拉福斯凭借这一技能，以亲身见证他人的不幸，品味他人的绝望为乐。也可以将其称作极小的因果律操作。"],
+    "4": ["○冥庭的修剪：A\n彷徨流连于冥府庭园的阿斯卡拉福斯持有的技能。\n体现了他能够打理各种冥府植物的技艺。\n成为从者的情况下，他能够直接对魔力本身进行剪定，付与友方大量的活力，并使敌方迅速衰弱。\n\n○无归的石榴：A\n冥后珀耳塞福涅曾吃下的石榴。\n能够付与对象不死性与冥府的能力，并大幅强化其魔力。\n只不过，是以缔结死亡的契约为代价。"],
+    "5": ["『我宣告，那无从逃离的绝望』\n阶级：C　种类：对人宝具\n有效范围：1～20　最大捕捉：30人\n\nProminyma tis Atychias\n技能「先兆的凶鸟」的逆向解释。\n也即一种改变命运的宝具，\n并非预知凶兆，而是因为阿斯卡拉福斯宣告了凶兆的到来，所以凶兆便会来临。\n凡是听到宣告之言语者，都会因心脏麻痹等各种突如其来的厄运，瞬间陷入濒死的危机。"],
+    "6": ["其真面目，乃是冥河之神阿刻戎与儿子阿斯卡拉福斯以非自然的形式融合而成的从者。\n原本的阿斯卡拉福斯（作为神灵来说）并不是多么强大的存在，是通过和父亲融合，才得到了超规格的力量。\n这也难怪，毕竟冥府河神阿刻戎可是有时被称作冥府本身的神灵。\n\n此外，正如『先兆的凶鸟』和『我宣告，那无从逃离的绝望』是来自他被变成猫头鹰的传说，阿斯卡拉福斯的能力有相当一部分都依托他自身之外的事物而存在。\n因此他的灵基处于不稳定的状态，而且事实上他是讨厌他人的不幸的，尽管如此却仍要尽力完成自己的使命。……为了终有一日，能够迈步向前。\n\n『席卷吞没吧，冥府之河』\n阶级：A　种类：结界宝具\n有效范围：1～40　最大捕捉：1000人\n\nPotamós toû Káto Kósmou\n令阿刻戎的真正姿态，即冥府之河显现的宝具。\n与其说是宝具，不如称之为真正姿态的解放。世界各地的神话中几乎都有着“冥府”或“阴间”的概念，而“河”在其中多数里都承担着重要的职责。\n河的此岸即生者之现世，河的彼岸便是死者的彼世。\n一旦阿斯卡拉福斯·阿刻戎行使这一宝具，便会以自身之存在改写覆盖世界，将其化作冥府本身。\n敌对者会被席卷而出的阿刻戎河冲刷进这座临时冥府的深处，最后被漆黑之光彻底吞没。\n此宝具发动的场上，凡不具备冥府或死之属性者，都会遭受剧烈的伤害，绝大多数能力也会被强行剥夺。\n\n另外，在迦勒底尼亚乐园中，它曾以「黑水」的形式存在，但那与阿斯卡拉福斯·阿刻戎藉由宝具生成的冥府之水性质有别。\n这可能是神明阿刻戎与神灵阿斯卡拉福斯·阿刻戎之间的灵魂差异导致的。"]
+  }
+}, {
+  "collectionNo": 472,
+  "mcLink": "格蕾·Lily",
+  "nicknames": {
+    "CN": ["剑格蕾"]
+  },
+  "releasedAt": 1783328573,
+  "obtains": ["eventReward"],
+  "mcSprites": ["格蕾·Lily_model_1.png", "格蕾·Lily_model_1.png", "格蕾·Lily_model_1.png"],
+  "mcProfiles": {
+    "0": ["给予守墓人格蕾的另一种可能性。\n持有全新形态圣剑的她的形姿。"],
+    "1": ["身高／体重：137cm·32kg\n出处：『君主·埃尔梅罗Ⅱ世事件簿』、\n　　　『君主·埃尔梅罗Ⅱ世的冒险』\n地域：英国等\n属性：秩序·善　　副属性：人　　性别：女性\n在迦勒底尼亚乐园觉醒的，全新成长的格蕾！和Lancer职阶的她相比，身高似乎稍微矮了一些。"],
+    "2": ["过去，某一族人试图制造的王之容器。\n其肉体忠实地重现了过去的英雄，可以发挥出现代人类所不可能拥有的性能。\n……本应如此，但在这次的事件中，唐突发生了幼儿化。\n思考方式本身和以前的格蕾并无差别，但精神往往会受到肉体变化的影响，身处幼年期的她有着孩童特有的好奇心，再长大一些又会进入青春期，因此总是容易心绪悸动、慌乱不安。\nSaber职阶的她尤其显得活力满满！"],
+    "3": ["○现世身的可能性（圣剑）：A\n显示了自己身为曾经的王、未来的王的容器而存在一事的技能……的变化形态。\n她的灵基保有着从者本不可能具有的“成长的可能性”。\n\n○封印礼装解除（圣剑）：A\n封印着圣枪的礼装亚德，也随着格蕾的变化，呼应着圣剑获得了全新的形姿。\n根据不同状况所进行的特殊限定解放也习得了以前没有的变体形态。"],
+    "4": ["○黄金的宿命：A\n令自身作为王之现世身的资质活性化，以强绝的魔力强化各种能力。\n这一姿态下的格蕾，甚至连全新的圣剑都能够轻松驾驭。\n\n○迦勒底尼亚的祝福（表）：A\n表现了格蕾·Lily在迦勒底尼亚乐园所获得的经验的技能。\n那段充满乐趣的迦勒底尼亚的经历，始终在激励着她前行。"],
+    "5": ["『如期而至的宿命之剑』\n阶级：EX　种类：对城宝具\n有效范围：1～99　最大捕捉：500人\n\nExcalibur Logos\nLogos意为“逻辑”“法则”或是“自然规律”。同原本的星之圣剑相比，格蕾所持有的这把圣剑，等同于规律法则本身的体现。\n也就是说，虽然威力较之原本的圣剑有所不如，但更擅于斩断概念、魔术、诅咒或是灵性存在。\n因其性质依托于宿命而存在，阶级属于规格外的EX级。"],
+    "6": ["在迦勒底尼亚乐园的冒险结束以后，\n格蕾依然会时不时地切换成这一灵基。\n据她所言，这样一来映入眼帘的事物，传入耳畔的声响，全都会变得焕然一新。\n据说，时而还能看到女神得墨忒耳微笑着出现在这样的她身旁。"]
+  }
+}, {
+  "collectionNo": 473,
+  "mcLink": "格蕾·Lily(Lancer)",
+  "nicknames": {
+    "CN": ["枪格蕾"]
+  },
+  "releasedAt": 1783328573,
+  "obtains": ["eventReward"],
+  "mcSprites": ["格蕾·Lily(Lancer)_model_1.png", "格蕾·Lily(Lancer)_model_2.png", "格蕾·Lily(Lancer)_model_3.png"],
+  "mcProfiles": {
+    "0": ["给予守墓人格蕾的另一种可能性。\n持有全新形态圣枪的她的形姿。"],
+    "1": ["身高／体重：138cm·33kg\n出处：『君主·埃尔梅罗Ⅱ世事件簿』、\n　　　『君主·埃尔梅罗Ⅱ世的冒险』\n地域：英国等\n属性：秩序·善　　副属性：人　　性别：女性\n在里侧迦勒底尼亚乐园觉醒的，全新成长的格蕾！和Saber职阶的她相比，体重似乎稍微沉了一些。"],
+    "2": ["过去，某一族人试图制造的王之容器。\n其肉体忠实地重现了过去的英雄，可以发挥出现代人类所不可能拥有的性能。\n……本应如此，但在这次的事件中，唐突发生了幼儿化。\n思考方式本身和以前的格蕾并无差别，但精神往往会受到肉体变化的影响，身处幼年期的她有着孩童特有的好奇心，再长大一些又会进入青春期，因此总是容易心绪悸动、慌乱不安。\n不过，Lancer职阶的她同时也带有一些大小姐式的上流气质。"],
+    "3": ["○现世身的可能性（圣枪）：A\n显示了自己身为曾经的王、未来的王的容器而存在一事的技能……的变化形态。\n她的灵基保有着从者本不可能具有的“成长的可能性”。\n\n○封印礼装解除（圣枪）：A\n封印着圣枪的礼装亚德，也随着格蕾的变化获得了全新的形姿。\n根据不同状况所进行的特殊限定解放也习得了以前没有的变体形态。"],
+    "4": ["○黑鸦守墓人：B\n身为在大英帝国内值得大书特书的陵园――布拉克莫亚的守墓人之继承者，即便化作幼小的姿态，她也没有丢失诸多可以对抗恶灵的技术。\n倒不如说，因为觉醒了对自身作为从者的灵基的认知，她的能力反而得到了进一步提升。\n\n○迦勒底尼亚的祝福（里）：A\n表现了格蕾·Lily在里侧迦勒底尼亚乐园所获得的经验的技能。\n那段无比充实的里侧迦勒底尼亚的经历，始终在激励着她前行。"],
+    "5": ["『奠基于终焉的梦之塔』\n阶级：EX　种类：对城宝具\n有效范围：1～99　最大捕捉：10人\n\nRhongomyniad Mythos\n在『君主·埃尔梅罗Ⅱ世的冒险』也曾使用过的，闪耀于终焉之枪的觉醒版本。\n尽管作为宝具而言其本质是相同的，但最大输出时的形态之类会根据格蕾的状态调整变化，以免给她造成太大的负担。\nMythos意为“神话”“传说”“虚构”，以及“梦”。虽说是觉醒，但并非是指它变得更加强大，而是接近将积累在尽头之枪上的传说、神话意象投影出来的意思。\n也就是说，其能力比起实际上的圣枪，更强调它受人传颂的能够维系世界的『性质』。\n承受此枪之一击者，哪怕是神灵或强大的龙种，大半部分能力都会遭到封印。因其性质依托于梦而存在，阶级属于规格外的EX级。"],
+    "6": ["在迦勒底尼亚乐园的冒险结束以后，\n格蕾依然会时不时地切换成这一灵基。\n据她所言，这样一来映入眼帘的事物，传入耳畔的声响，全都会变得焕然一新。\n据说，时而还能看到女神得墨忒耳·厄里倪厄斯微笑着出现在这样的她身旁。"]
+  }
+}, {
+  "collectionNo": 474,
+  "mcLink": "哈桑·萨巴赫",
+  "nicknames": {
+    "CN": ["山中小伙", "山中小伙,山中青年,王哈Lily", "山中青年", "王哈Lily"]
+  },
+  "releasedAt": 1785661283,
+  "obtains": ["limited"],
+  "mcSprites": ["哈桑·萨巴赫_model_1.png", "哈桑·萨巴赫_model_2.png", "哈桑·萨巴赫_model_3.png"],
+  "mcProfiles": {
+    "0": ["冠位暗杀者。\n被认为是“Assassin”一词词源的暗杀教团，\n作为其首领的『山中老人』之初代。\n为了将现下仍未熄灭的Beast之火种彻底扑灭，\n他徒步（从地狱）来到了迦勒底。\n而他的真正姿态，究竟是———"],
+    "1": ["身高／体重：188cm·70kg（第一灵基·第二灵基）\n　　　　　：208cm·无法测定（第三灵基）\n出处：中东、山中老人\n地域：中东\n属性：秩序·恶　　副属性：人\n性别：男性（第一灵基·第二灵基）\n　　　？？？（第三灵基）\n初始的姿态，看起来就是个\n并无特异之处的名门望族的贵公子。\n据说他喜欢的词语是『知识、信任、勇气』。"],
+    "2": ["即后来的『山中老人』。\n在伊斯玛仪派尚未分裂，\n后来成为暗杀教团尼查里派的组织尚未设立之前，作为一位传教者的姿态。\n在冥想之中，他因某个梦魔的恶作剧而踏入地狱（徒步近七十年才抵达），并在那里窥见了诸多真实。\n\n地狱的攒楛之树（Zaqqum）。\n司掌地狱之火的马利克（Mālik）。\n恶魔晒衣陀乃（Shaytan）之王易卜劣斯（Iblīs）。\n崇高的第七层天之无极树惜德拉（Sidra）。\n\n青年将人类的归宿，其罪业的清算，悉数记录在心。回到地上之后，他便将地狱之火寄宿于剑中，作为对『人之恶性』的警示。\n据说，就连后来的历代『山中老人』，也无人曾见过他最终的姿态。"],
+    "3": ["○性格、说话口吻\n沉着、冷静的男性口吻。听来离阴郁一步之遥。\n只会以简短、锐利的形式讲有必要的讲的事情。虽然很容易令对话变得机械僵硬，但其中也确实包含着他的感情。\n面对愚蠢之人时会不留情面地表现出冷酷的态度，\n但不会轻视弱者或低于自己的人，反倒还对其怀有尊敬之意。\n在迦勒底时，基本以从传教者成长为首领的第二灵基为主。\n\n内向、处世主动。\n不喜欢花里胡哨的事情，一味专力于学习、祈祷和生存，不掺杂任何其它。\n认定自身的全部都应为昭示伟大之神的教谕而存，\n将一天等分为三，三分之一读书，三分之一练剑，三分之一祈祷，如此度日。\n甚至连睡眠，他都认为是并非属于自己而属于神的，根本不曾私有过任何事物。\n\n原本是记录某一宗派的财政等状况的文官，但却出于“因此就不去锻炼身体未免可笑”的想法，修习了剑术。\n虽然不被旁人理解，但他从未因此苦恼。\n也从未对反对神之教诲之人、攻击信徒之人展露愤怒。\n所做的惟有将之斩杀而已。"],
+    "4": ["○信仰的加护：A\n后来的『山中老人』所持有的主动技能处于常时发动状态。\n能力值中会有许多++号，正是出于这一加护的作用。\n本人强大的精神力催生了近乎奇迹的肉体强化效果。\n\n○气息遮断：C++\n这一时期的气息遮断尚未抵达幽谷之域。\n\n○单独行动：B\n强烈的信仰之心和高度的独立性化作有形之物的产物。\n即使遭受对立宗派的压迫，而为了与之对抗着手创立独属自己的宗派也是无可奈何。\n\n○天使的肉体：A\n『天性的肉体』的超级上位替换。\n兼具高阶级的『战斗续行』『高速咏唱』『心眼』效果的究极技能。\n……不过，终有一天他会自行掘弃自己的内脏而失去这一技能。\n\n○三十只鸟：A\n与灵鸟西摩格（Sīmurgh）同在者。\n为一名对象付与『不死之身』『天启』『王圣』。\n属性的附加对自身没有效果，但除此之外的效果则能够强化、加速自身的精神与肉体。\n\n○攒楛之树：EX\n生长于地狱的罪人之树。\n将滋润『地狱所有罪人』喉咙的『凝聚地上一切苦难之滴』洒下战场，令敌对者们露出与罪人们一般畏怖的神情。"],
+    "5": ["『晚钟天使』\n阶级：C　种类：对人宝具\n有效范围：1～20　最大捕捉：10人\n\nMalak al-Mawt\n死告天使亚兹拉尔的别名。\n亚兹拉尔是司掌死亡的天使，其躯体高大无形，有无数眼与口舌，传说其数目刚好等同于『地上生息的人类的数目』。\n也即是说，它便是监视地上所有人类之死亡的机构，每有一只眼晴闭合，就是一个生命的消亡。\n\n冠以那位天使之名的记录者使用的至高暗杀剑技。\n传说那记录者曾借冥想踏入地狱的境界，凭此一击\n便击败了十九只狱火天使扎巴尼亚（Zabaniya），\n后来还将天使们的技艺传授给了自己的弟子们。"],
+    "6": ["『三十又十九之死』\n阶级：EX　种类：对人宝具\n有效范围：0～99　最大捕捉：30人\n\nSī Zabaniya\n伟大的教诲。当受敬奉的先贤。应守护的世界。\n皆是未达完满之事物。\n再如何高洁的精神，再如何天成的肉体，仅凭它们都无从抵达先知所宣示的理想。\n归根结底，身为人之存在本身就会孕生恶，抑或容许恶之存在。\n即便拥有天使肉体的青年也不例外。\n无论历经多少修炼，积累多少经验，也无从触及理想，甚或只是一味拉远同它的距离。\n在那份绝望的尽头，青年晓悟。\n并非从一开始就被赐予了一切。\n而是从一开始，一切就都是冗余。\n青年不是经梦魔的指引才踏上旅途，\n而是凭借自己的意志与双脚，再度奔赴地狱。\n于其尽头，成为了无还之人类[人]。\n\n他亲手剜掘出自己的肉、骨与内脏时，其躯壳便化作了地狱的具现，或是通往天堂的深渊[孔]。\n他是曾受灵鸟西摩格的擢选，却偏离了荣光的道路，最后成为惩罚罪人的天使之人。\n\n其名为苍之亚兹拉尔。\n抵达剑士的高峰以后，\n将自己的一切于地狱之火中焚尽的男人。"]
+  }
+}, {
+  "collectionNo": 475,
+  "mcLink": "红阎魔(Berserker)",
+  "nicknames": {
+    "CN": ["水麻雀", "水麻雀,狂麻雀,泳装麻雀", "泳装麻雀", "狂麻雀"]
+  },
+  "releasedAt": 1786532467,
+  "obtains": ["limited"],
+  "mcSprites": ["红阎魔(Berserker)_model_1.png", "红阎魔(Berserker)_model_2.png", "红阎魔(Berserker)_model_3.png"],
+  "mcProfiles": {
+    "0": ["迎接夏日之海的阎魔亭年轻老板娘。\n不知道是不是对在海边提供饭食的店铺有了兴趣，\n她以准备万全之势开张了『回转海之家』。\n经营、烹调、传菜、特训。\n纵情享受阎魔大王亲自认证的特别服务，\n直到刻入骨髓吧！\n\n……哎？特训指的是？"],
+    "1": ["身高／体重：130cm·??kg\n出处：日本民间传说、宇治拾遗物语等\n地域：日本\n属性：秩序·善　　副属性：地　　性别：女性\n「虽然不擅长游泳，但是做菜的活就交给我吧啾！\n　有我的特制料理绝不会让你们陷入苦夏啾！」"],
+    "2": ["○性格\n内向、处世主动。\n外表可爱，但比起少女，她更具备剑士、官员的性质。\n认真而深思熟虑，因此无论面对任何人，\n都能做到不卑不亢真诚以对。\n认为自己应当充分履行自己被赋予的作为监视官的职责。\n并非自我中心地生活的性格，但也不讨厌、不排斥自由奔放的人。\n气质接近无比公正而冷静的法官，\n但事实上，她是个将蒙受的恩情视为宝物，\n并百般珍视的忠义之雀。\n在她看来，人类基本上只不过是接受监视与审判的对象；\n但由于她始终铭记着自己曾受一位老爷爷帮助的恩情，\n因此对人类格外宽容。\n\n这次因为身处夏日海滩，她换上了即使弄湿也没关系的服装（泳装），\n第二灵基的服装则是负责传菜的工作服。\n\n第二灵基是为在海滩上尽情玩耍的从者们端上苹果汁，滋润他们喉咙的服务员。\n第三灵基是专门在海滩上训练那些长出赘肉的从者们的地狱恶鬼教练。"],
+    "3": ["○对魔力：B\n虽说是剑士，到底也还是个孩童。在节庆之夜自然会心胸雀跃。\n作为剑士的对魔力有所削弱，就是因为想要玩耍的心情变强烈了。\n\n○气息遮断：C\n虽说是老板娘，也难以应付夏天。\n更别说是南国之海，心情难免会变得松弛。\n原本的隐密性有所削弱，脸上的笑容也变多了。\n\n○单独行动：A\n『贤者蓑衣』的恩惠，隐藏穿戴者的身姿，并将来自世界的强制力——从现世的驱离——加以缓和。红阎魔能够在不给御主带来负担的情况下行动。\n\n○腹语术：EX\n为了舌头被斩断后也能说话而特训的成果。能令对自身施加的『技能封印』无效化。\n\n○迷途之家的友人：EX\n为什么红阎魔能够一手运营起巨大旅馆·阎魔亭？\n其缘由来自生前的红阎魔最后在迷途之家咽气一事。\n迷途之家虽是『土地的怪异』，但拥有心智，\n而治愈了其心灵的正是红阎魔——阎魔大王曾言道。\n迷途之家的加护伴随在红阎魔的左右，这一次，\n也作为『回转海之家』发挥了作用。\n\n○夏日狱卒：EX\n鬼之狱卒，或者说，运动部的恶鬼教练。\n以身着运动夹克的姿态，对那些松懈、懒散度日的从者严加斥责，并加以锻炼。\n其中有一半，混入了作为异灵存在的『大人红阎魔』。\n※不会对战斗中的数值产生任何影响。"],
+    "4": ["○雀之净身：EX\n就算是老板娘，换上泳装自然也能享受大海。\n因为太过享受，不但怠慢了平日必修的剑术锻炼，\n还不觉间和店员们一起聚餐，食量也变大了。\n从者不会发胖之类的定论，在红老板娘的料理面前可不适用。\n所以，尽管靠游泳来消耗卡路里吧。\n遮断紫外线的防晒措施也要做好。\n红阎魔如此发誓。\n\n○回转膳食：A\n由心眼（伪）变化而来的产物。\n对视觉干扰的耐性。以及也被称为第六感、不祥预感的，\n源自天赋才能的危险预知。\n虽然因为泳装导致身为剑士的敏锐变得迟钝了些，\n但取而代之发挥出来的是极其出色的，足以弥补这一点的直觉。\n回转海之家提供最顶级的炒荞麦面、咖喱、拉面、法兰克福香肠，可以说是一个“海边迷途之家”了。\n要留心避免产生任何的投诉或是纠纷，力求让所有顾客满意而归……\n红阎魔如此发誓。\n为己方全体端上食物，施加强化。\n食物有固定的顺序：\n1.炒荞麦面 2.咖喱 3.拉面\n4.法兰克福香肠 5.烤串 6.芭菲。\n存在满腹判定，一般的从者能吃到第二道，巨大属性的从者则能够吃到第四道。\n至于第五、第六道，则是结合宝具之后，展露的更高层次的大胃王之巅峰。\n罕见的情况下第一道料理会以稀有料理「传说中的饭团」替代。\n这种情况下，第一道就能直接吃饱。"],
+    "5": ["○斩首翁的针山剑：EX\n阎雀裁缝拔刀术，奥义之穷极。\n使用山中老人所传授的『告死之剑』施展的\n最大最长之拔刀术。\n自如操纵八热大地狱之一，等活地狱中折磨亡者的针山，\n将其以剑的形式挥舞。\n正可谓无愧于地狱大王代行者之名的狱门剑。\n原本是只有异灵化的红阎魔才能使用的大招，\n但藉由来自仪来河内的强化，似乎也能够暂时性地使用。\n只要对方身负罪孽，即使身处现世，也要执行刑罚。\n甚至不惜提前执行裁决。\n不过话说回来，Alter形态的自己身材修长，看起来真帅气呢啾……\n红阎魔如此喃喃自语。\n若满腹判定结果为空腹状态，威力还会进一步提升。\n\n\n『十王满腹·葛笼宴海』\n阶级：EX　种类：对人宝具\n有效范围：20　最大捕捉：30人\n\nJyuuou Manpuku Tsuzura no Enkai\n将用于镇抚成灾恶灵的供品堆积得满满当当，\n让恶灵吃饱喝足后升天的神前宴会剑。\n在甚至能令地狱十王都感到满足的料理面前，\n无论憎恨还是愤怒都将烟消云散。啾啾。"],
+    "6": ["被召唤到具有冥界要素的乐园\n仪来河内一侧的迦勒底从者。\n被拉来冲绳特异点的时候，阎魔大王嘱咐：\n\n「冲绳的夏天很不错。和地狱的酷热不同，有着清爽的暑气。\n　虽然热的时候也确实热得像地狱一样就是了。\n　总之，好好玩吧。」\n\n因此算是被准了假，但在夏日海边玩闹的\n红阎魔却压抑不住自己与生俱来的老板娘精神，\n开始经营『回转海之家』。\n以仪来河内中的类狱卒管理者们为目标客源，\n生意相当兴隆。\n\n这之后又因为种种事态承袭了阎魔大王（也被冲绳当地语言称为Inmaō）的名号，并发现了仪来河内中的魂灵（Mabui）被某人夺走的事态。\n“这可是头等大事”，红阎魔一方面这样想着，想要赌上阎魔的骄傲将其取回，另一方面，海之家又实在无法放着不管。\n就在想着“到底如何是好……”的时候，她遇到了亚兹拉尔，\n便把仪来河内势力的首领职责交给他代行了。"]
+  }
+}, {
+  "collectionNo": 476,
+  "mcLink": "Kingprotea(MoonCancer)",
+  "nicknames": {
+    "CN": ["泳装帝王花", "泳装帝王花,泳装花花,白花", "泳装花花", "白花"]
+  },
+  "releasedAt": 1786532467,
+  "obtains": ["limited"],
+  "mcSprites": ["Kingprotea(MoonCancer)_model_1.png", "Kingprotea(MoonCancer)_model_2.png", "Kingprotea(MoonCancer)_model_3.png"],
+  "mcProfiles": {
+    "0": ["BB从自身切分出去的五个欲身（Ego），\nSAKURA FIVE之一。渴爱的Alterego。\n过去曾是被封印在虚数空间尽头的废弃物，历经种种，成为了协助迦勒底的从者。\n这次是和Kingprotea Alter一起，\n在『回转海之家』担任看板娘的职务。\n由于店铺的规模、提供的料理都是按照Protea她们的体型设计的，\n普通客人往往会被吓得目瞪口呆，转身逃走；但其中也会有一些居民感觉『挺有意思』并欣然接受。\n能够为人们提供帮助，很开心。\n第一次打工，也很开心。\n而且，Alter能够和自己一起工作，也让她觉得相当不错。\n就这样，手里端着超巨大料理和超巨大啤酒的夏日大小姐，\n在店内忙碌地来回穿梭着。"],
+    "1": ["身高／体重：30～60m·??t（未公开）\n出处：Fate/EXTRA CCC\n地域：SE.RA.PH\n属性：秩序·善　　副属性：地　　性别：女性\n「这是头一次周围的人们没有特别在意我们，\n　还有如此坦率放开的心情……！\n　有好多至今为止没能做的事情，我都想要挑战一下！」"],
+    "2": ["○南海的Kingprotea\n过去Kingprotea并非『因为喜欢御主才爱御主』，\n而是『因为御主爱自己所以喜欢御主』，不识恋情只识爱。\n然而，在迦勒底度过的时光，以及与御主之间的交友关系，\n使得她的内心逐渐成长。\n\n摆脱了那无论怎么汲取都无法得到满足的『渴爱』。\n一味渴求之心只会将对方啃食殆尽，只有互相认可、互相给予的关系才正是『心之食粮』。\n\n虽然只是稍有所感，也切实体会到这一点的Kingprotea，\n也改变了原本『因为被人类拒斥，所以自己也要拒斥他们』的性质。\n即使被人类畏惧，自己也不会厌恶对方。\n即使被人类逃避，自己也不会陷入消沉。\n\n相信着从来不会区别对待身为巨人的自己的御主（相信着这样的人们肯定还存在于别处），\nKingprotea终于获得了能够努力成为自己所憧憬向往的『理想新娘』的强大。\n\n　　　◆\n\n话虽如此，从根本上说她到底还是巨大怪兽。\n依旧保有难以配合人类尺度行事&根本想不到配合人类尺度行事的冒失女孩属性。\n并不好战，但并非出于『厌恶、害怕』。一旦开战，无论对手多么弱小（低等级的对手），她都会毫不留情地予以歼灭。"],
+    "3": ["○狂化：C\n『诞生自人之精神，拥有人心的巨人』。\n那便是Kingprotea的内核，也是她的苦痛。\n无论再如何渴望得到人类的爱，\n只能给世界带来危害的Protea终究无法和人类共享同样的价值观……\n话虽如此，但这一次，得益于南海居民们宽厚豁达的性情，\n以及从一望无际的海平线中感受到的解放感，\n她『唯独自己被世界排斥在外』的感觉有所减弱。\n因此，狂化的阶级似乎较之通常情况有所下降。\n只不过——\n\n○单独行动：B\n作为强大的魔力炉的Kingprotea，\n即使没有御主，也能够维持自身的灵基。\n\n○阵地建造：D\n持有破格级别的阵地建造技能。\n对能够让自身灵基无限膨胀的Kingprotea来说，世界本身就等同于自己的家，而承载着人类的自身的躯体，也等同于一座神殿。\n不过，这一次由于发生了『妖怪袭名』，她不会再无限制地成长，因此其灾害规模也大幅削减了。\n\n○高等从者：C\nKingprotea虽然持有复数女神的精髓，\n但这次各位女神的特性都有所减弱。\n\n○妖怪袭名（侦探）：A\n在冲绳特异点获得的特性。\n承袭了日本北陆、东北地区民间流传的妖怪，\n巨人『手长』的名号。\n不过，原本就是巨人的Kingprotea并不会因此产生『变成巨人』的变化。\n相对地，她依据“手很长→很擅长找东西”的个人逻辑习得了专属技能。\n称得上是世界首位的巨人侦探——大美少女侦探Lady Long Arm就此诞生。\n\n○妖怪袭名（法师）：A\n在冲绳特异点获得的特性。\n原本是作为『这个妖怪（大太法师）』被土地召唤而来的，但后来发现还存在着和自己同一灵基的其它个体，便承袭了手长、足长的名号。"],
+    "4": ["○成长菜单！：B\n技能『巨型规模』变化而来的产物。\n根据客人的点单，全力以赴地提供服务，名副其实的超特大服务。\n遵循“等待时间不要太长、分量不要太夸张、价格保持不变”的理念快速成长。\n之所以对善与恶属性的对象特攻，是因为她强烈抱持着『无论是什么客人的点单都想要回应』的想法。\n不过，无法获得对中立对象的特攻。\n\n○虫类搜索：A\n巨大的放大镜不会漏掉任何证据或是犯罪行为。\n无论是躲在大楼里进行非法交易的罪犯，\n还是在大楼最高层趾高气扬的幕后黑手，\n又或者藏在两栋大楼之间缝隙中的逃犯，\n都能从通过遥远高处的俯瞰，将他们的行踪看得清清楚楚。\n那仿佛一个天真无邪的孩子，在庭院里找到四处逃窜的小虫一般。\n\n○怪兽宝贝：EX\n技能『幼儿退行』变化而来的产物。\nSAKURA FIVE虽然有着人类的价值观，却又和人类截然不同。\n其中有着最为巨大烦恼的Kingprotea通过对『幼儿退行』进行适度调整，\n使自己变成了『不烦恼、不害怕、不在意』的性格，\n得以尽情地以自己最喜欢的怪兽姿态行动。\n处于这一状态的Kingprotea会变成无敌的宝宝怪兽。"],
+    "5": ["『巨影，落自南海之空』\n阶级：C　种类：对界宝具\n有效范围：30～60　最大捕捉：50只\n\nDaibocchi King Dive\nKingprotea最初承袭的妖怪名号……\n那便是『大太法师（Daidabocchi）』。\n传说大太法师是亲手创造山岳，创造国土的巨人。它被众人视为伟大的存在，受到崇拜、敬仰，也正因如此而受到畏惧。\n没有能够与自己交谈的同族，\n也没有能够安慰自己的友人。\n坐在山上，孤独地垂下头颅的巨人的身姿，\n正与Kingprotea的存在方式如出一辙。\n没错。与人类社会相隔绝孤立的大太法师，\n换句话说，就是现代社会所谓的『孤独人士（Bocchi）』。\n\n「不要叫我孤独人士啊——！」\n\nKingprotea将这样的心情转化为力量，为了恢复巨人的荣誉而奋起。\n不，是跃起了。\n为了再现大太法师曾经完成的伟业——\n如腾起大地、创造山岳般的奇迹，以此得到人们的爱。\n然而她胆怯的性格并没有改变。因此如果队伍中存在拥有『超巨大』特性的同伴，她就会鼓起勇气，威力也会随之提升。\n\n※另：实际上由于会有竞争对手出现并从中作梗，\n创造山岳的伟业会变成毁灭国土的灾害，敬请注意。\n此外，即使通过某种手段改变了战场地形，也请知悉，\nProtea们的冲击仍可能使地面开裂，导致周围一带化作汪洋。"],
+    "6": ["○关于Kingprotea·Alter\n并非『自己的缺点』被切分出去而生的分身，\n而是将其认知为『自己做不到的事情』具现化的别样存在。\n于Kingprotea而言，大概是\n『另一个世界的自己』\n『喜好完全不同却很合得来的室友』\n之类的感觉。\n不过，毕竟自己才是毋庸置疑的原型，\n「一定要分个高下的话，\n　果然还是我更强吧？」\n总想着要压过Alter一头。\n\n虽然对于Alter怀着恶意对待御主的行为感到有些不快，\n但也并不会因此就想要排除Protea·Alter。\nProtea·Alter虽然是她围绕御主的竞争对手，但同时也是『作为巨人的自己』。\n“Protea·Alter能够认可御主”。\n或者说，“Protea·Alter能够被御主认可”。\n这两件事对Kingprotea来说，是『像发生在自己身上一样开心』的事。\n\n○第三灵基\nProtea们持有技能『幼儿退行』。\n『黑幕』通过令这一技能失控，将Kingprotea作为最强怪兽释放到了城中。\n无垢而残酷。不论被如何叱责都完全不会听取教训的宝宝怪兽·Kingprotea就此诞生。\n因为处于幼儿退行的状态，所以宝贝力强得惊人……\n虽然很容易令人如此理解，但实际上并没怎么退行。\n她只是故意顺着『黑幕』的意思，沉浸在自己梦想中的『袭击城镇的怪兽』这一角色的扮演中罢了。\n说到底，怪兽是无所谓善恶的。\n它们既然是自然灾害，破坏城镇也不过是生存本能的一环。\n为了将这份信念付诸实践，怪兽宝贝会毫不留情地破坏城市。\n顺带一提，建筑物她确实会一脚踢飞，但那些四处逃窜的人们却会在千钧一发之际得到保护。\n宝贝Protea会将通常Protea的宝具『巨影，现于生命之海』所生成的乳海以微米级别的精度铺展在地面上，\n每当有人即将陷入摔倒、跌落或被压扁等危险状况时，就会让他们沉入虚数空间。\n等到城镇被彻底破坏完毕之后，再让他们从虚数空间上浮，令他们平安回到城镇。"]
+  }
+}, {
+  "collectionNo": 477,
+  "mcLink": "比肖内(Caster)",
+  "nicknames": {
+    "CN": ["术奶龙", "水奶龙", "水奶龙,泳装奶龙,术奶龙", "泳装奶龙"]
+  },
+  "releasedAt": 1786532467,
+  "obtains": ["limited"],
+  "mcSprites": ["比肖内(Caster)_model_1.png", "比肖内(Caster)_model_2.png", "比肖内(Caster)_model_3.png"],
+  "mcProfiles": {
+    "0": ["出于第一次南国出差，加上要消耗掉带薪休假的理由，\n比肖内决心要朝着泳装灵基的方向努力。\n\n如果能够切换成更擅长游泳的水龙系形态，应该就能换上泳装了。然而，她尝试搜索了自己体内的各种「龙之可能性」，却总觉得哪里不太对劲。至于利维坦这种重量级，已经有一位首席级别的前辈在了，实在不好意思再用就别提了……\n不过机缘巧合之下，她遇到了魔女。经过咨询和魔女的调整，她成功切换成了更接近「底比斯之龙」的姿态，顺利获得了泳装灵基。\n\n此外，难得的带薪假，不过得充实有意义可不行。这样想着的她便把目光投向了社会人士在水边的休闲活动之代表项目，「垂钓」。\n想到「我也听过喜欢垂钓的员工和隐藏身份的公司社长的传说……正合适啊！」，比肖内就这样开发出了以自己如今可以无限长出的龙牙为基础的垂钓技术。\n\n「我好像听说过，抛出鱼线和钓组叫作‘Cast’。\n　那么现在的我，毫无疑问就是Caster！　\n　嘿呀！」\n\n她一边把钓竿当作武器挥舞，一边抛出钓组，就这样全力投入到了这个夏日的出差与带薪假之中。"],
+    "1": ["身高／体重：148cm·52kg\n出处：传承\n地域：欧洲\n属性：混沌·中庸　　副属性：地　　性别：女性\n虽然喜欢夏天，但是会有很多半裸的男性出现让她很苦恼。"],
+    "2": ["「底比斯（忒拜）之龙」，是出现在希腊英雄卡德摩斯的传说故事里的龙/蛇。\n它是守护着阿瑞斯之泉的巨大毒蛇，被卡德摩斯所讨伐。\n传说，卡德摩斯后来依从雅典娜的神谕，将蛇的牙齿播撒在地，蛇牙便化作强壮的男子互相厮杀，而最终活下来的五人成为了卡德摩斯的追随者。\n这些人就被称为「斯巴托伊/Spartoi（得播撒者）」。\n也就是说，底比斯之龙正可谓是如魔女美狄亚所使役的那些，现今已经变成经典魔术的「龙牙兵（Dragon Tooth Warrior）」之原点的存在。"],
+    "3": ["○道具作成：C\n制作带有魔力的器具。\n这次比肖内主要是将自己的「牙」当作钓具（或者钓具的一部分）加以利用。\n据说它有着能够吸引不可思议的鱼类的力量。\n\n○熠熠生辉的社会人证明：C\n本来嘛，发给从者的迦勒底员工证（ID卡）或者名片什么的当然是没有的。但达·芬奇出于「如果这样可以让你有干劲的话」的理由，特别为她做了一份。（只起到一个造型上的作用，没有特殊功能）\n如今她已经知晓了。\n向第一次见面的对象递出名片时，\n心中那些微的紧张——和自豪的感觉。\n\n○向往的带薪休假：A\n第一次带薪休假！实在感恩～！\n话说，我明明还是个新人，真的可以吗？\n那是对社会人士而言最大的褒奖。\n一直以来只能从别人嘴里听到的，合法的不劳而获和完全退勤合而为一的，令人心跳不已、兴奋雀跃的带薪休假制度，让比肖内的期待和不安彻底爆发了。\n\n她之所以换上泳装，当然也是为了成功完成自己第一次出差外派——\n但同时，也是为了能够零失误地，完美享受人生第一次带薪休假。"],
+    "4": ["○夏日出差者：A\n第一次出差！为了不让公司声名蒙羞，我要努力！\n这份新人特有的直率决意。\n虽然看起来多少有些用力过猛吧……\n但比肖内原本所具有的谨慎与对未来的不安感并没有消失，因此并未达到失控特急列车那般的水平，最终只是稳定在「变得相对积极了一些」的程度。\n\n「请给我开张发票！　抬头写迦勒底就好！\n　……诶嘿嘿，这个台词，我早就想说一次试试了～」\n \n○于底比斯之泉：EX\n从无限的可能性当中（在魔女的帮助下），这一次选择的，作为被英雄卡德摩斯讨伐的「底比斯之龙」的性质。\n传说那条龙（蛇）曾守护着阿瑞斯的圣泉，拥有巨大的身躯，能够喷吐毒液。\n（虽然卡德摩斯讨伐它是在底比斯建国之前发生的事情，但由于这一事件与底比斯的建国有着密切关系，因此称其为「底比斯之龙」。）"],
+    "5": ["『龙牙幻想·当得播撒者』\n阶级：B　种类：对军宝具\n有效范围：1～20　最大捕捉：50人\n\nDraconic Spartoi\n过去卡德摩斯曾获授神谕称，「跟随母牛的指引，在它倒下的地方建立国家」。\n那母牛后来便倒在日后将要建起底比斯的土地上。而为了举行仪式，卡德摩斯令部下前往附近的泉源汲水，守护那处泉水的大蛇却几乎将他们杀尽。\n愤怒的卡德摩斯用岩石杀死了巨蛇，雅典娜便叫他把蛇牙播撒到地上。\n卡德摩斯依言而行，便有身具武装的男子从播撒处生出，（有说法称是卡德摩斯向他们投掷石块的行为成了导火索）开始互相厮杀。\n结果，最为勇猛的五人幸存下来，成为了卡德摩斯的新部下。\n\n这被认为是「将龙牙播撒在地就能创造出士兵」这一神秘的原型。现今，在魔术世界，它已经作为「龙牙兵」这一种类的魔术得到认知（存在拥有血肉的、呈骸骨状的等复数类型）。\n\n而其使用者之一便是大魔女美狄亚，经她之手调整了灵基的比肖内也获得了作为「源头之龙」将牙齿转变成士兵的能力。\n当然，她所创造的士兵可不是什么半裸男子之类，而是以魔力为素材的龙人骸骨士兵。"],
+    "6": ["○第一再临时的姿态\n夏日出差风，某种意义上是夏天的工作装。\n为了让她作为迦勒底外派的特异点解决部队成员，充分投入工作，服装设计上着重考虑了在水边行动时的便利性等因素。\n象征其所属的员工证，骄傲地闪耀在胸前。\n\n○第二再临时的姿态\n夏日带薪休假风。\n南国城市中漫步时的装扮，非常适合和最喜欢的上司两个人一起散步、泡咖啡馆之类的活动（她本人到底有没有勇气真的这么做另说）。\n由于舞台是在被大海环绕的南国岛屿上，为了只要有机会就能立刻下水玩耍，依然保留了泳装的性质。\n以及即使换成了更加私人的装扮，也还戴着员工证。理由是「想一直随身携带」。\n\n○第三再临时的姿态\n以某件充满幸福的道具为引，发挥了身为「可能性之龙」的本领，转换成了「获得了‘在其它领域就职’的幸福的夏日之龙」的可能性的状态。\n能力仍然属于底比斯之龙，但或许是认真起来的表现吧，外形上也稍微向乌洛波洛斯形态靠近了一些。\n那身被洁白、清纯而高雅的氛围所包裹的服装，简直就像……"]
+  }
+}, {
+  "collectionNo": 478,
+  "mcLink": "莉莉丝(Rider)",
+  "nicknames": {
+    "CN": ["水莉莉丝", "水莉莉活"]
+  },
+  "releasedAt": 1786698072,
+  "obtains": ["limited"],
+  "mcSprites": ["莉莉丝(Rider)_model_1.png", "莉莉丝(Rider)_model_2.png", "莉莉丝(Rider)_model_3.png"],
+  "mcProfiles": {
+    "0": ["疾驰于天，讴歌爱意吧！\n美索不达米亚的风暴之女，莉莉丝。\n以泳装形态堂堂登场。"],
+    "1": ["身高／体重：159cm·45kg\n出处：古代美索不达米亚神话\n地域：中东及欧洲全域\n属性：混沌·夏　　副属性：地　　性别：女性\n泳装分三种，每种她都喜欢。"],
+    "2": ["○为什么要换泳装？\n听说“夏天从者们都会换上泳装”，\n更何况得知某亚从者已经拥有三套泳装之后，\n到底是忍不住了。\n\n迦勒底的从者换上泳装的理由各不相同，\n但其中大多数都是拜托斯卡哈调整灵基，\n或者穿上由哈贝特洛特与克莱恩小姐制作的泳装灵衣，从而实现灵基变化的。\n莉莉丝原本也打算拜托斯卡哈调整灵基来换上泳装，\n但不知是不是因为彼此相性不佳，斯卡哈的调整最终失败了。\n无奈之下她只好改为拜托那两位。\n“再也没有那么尴尬的时候了”，\n莉莉丝后来这样说道。"],
+    "3": ["○于狂乱风暴中幻想：C\n即使身处肆虐的风暴中也能够自如行动。\n可以说，这正是风暴之女发挥的真正实力吧。\n属于避风的加护的亚种技能。\n\n○于沉溺之夜里微笑：B\n无论身处何种境地——哪怕是绝望的黑夜，\n她的微笑也不会消失。\n攻击辅助技能。\n只要有她在，夜晚便没什么好怕的。\n\n○于梦幻之恋中溶解：EX\n莉莉丝笑着说道：\n“既然已经知晓了爱恋，那么溶解而死，\n 不才是人鱼公主的正统结局吗？”\n没错，即便如此，那也是幸福的结局。\n将幸福与祝福给予身边之人，\n而自己则悄无声息地消溶而去。"],
+    "4": ["『乘风少女的无拘无束』\n阶级：B　种类：对人宝具\n有效范围：1～3　最大捕捉：1人\n\nSe'arah Na'arath Khurbán\n别名Storm Girl Freely。\n将平素使用的空中滑板化作刻有三位天使之名的巨大护身符的宝具。\n连同背后的双翼，那纵横驰骋、无拘无束的姿态\n正符合「翱翔天空」的形容。\n在这一过程中她还会将风暴与灾厄的能量卷向敌人。\n与外表清爽轻快的形象截然相反，能够造成相当恶劣的伤害。\n\n『歌唱如风暴般的爱恋吧』\n阶级：EX　种类：对军宝具\n有效范围：1～5　最大捕捉：14501人\n\nLashir Se'arah Ledodi\n莉莉丝将具有相当质量的歌声直接轰向敌人，\n纯粹的攻击型宝具。\n她歌唱爱恋时的热情越是强烈，攻击力也就越高。\n和「歌声属于声波，声音即是波……」这种科学意义上的解释不同，\n歌曲本身就包含着攻击力。\n\n「要坠入一场爱恋，哪怕为此生命垂危\n　也是在所不惜的不是吗？」\n\n本人如是说道。"],
+    "5": ["○莉莉丝的泳装解说\n【第一再临】\n以伦家本来的状态为基础，\n整体风格更加明快的泳装！\n发型也改成了马尾，更加有活力！\n不过果然最关键的还是这件荧光色的夹克！\n和夏天非常搭吧！呀吼！\n\n【第二再临】\n哎呀……哈哈。是动物比基尼啦……\n连伦家自己也觉得好像有点太大胆了～。\n才、才不是伦家自己的主意哦？\n只不过嘛，你看，伦家平时穿得也不多吧？\n所以说……想着像这样……更有冲击力一点……\n这么说了她们俩就……\n\n咳咳。\n顺带一提，这条尾巴并不是泳装，\n而是装在背包上的。所以不能随伦家心意而动。\n现在比较烦人的是，只要召唤出莉莉姆，就有很高的概率被扯住！\n动物的尾巴到底为什么会让人忍不住想去摆弄呢——？\n\n【第三再临】\n第一、第二再临是伦家的。那么第三再临就是我了。\n不过这身，严格来说比起泳装，\n更像是泳装兼偶像服装吧。\n\n或者说是配合宝具氛围的泳装吧。\n\n呵呵，今后找个机会和基列莱特一起二重唱，似乎也不错呢。\n\n呵呵呵……\n\n啊，没有，我什么都没打算做，真的什么都没有啦。"],
+    "6": ["○莉莉丝的夏天\n\n7月×日\n——那么，夏天来了。虽然也有想过，\n伦家这样的从者到底能不能享受夏天呢，\n但御主都说希望伦家能好好享受了，\n那就这样决定了。\n\n才不是因为对某基列莱特有三套泳装\n这件事产生了竞争心理。绝对不是。\n\n听说想换泳装的时候去拜托斯卡哈就可以，\n伦家就赶紧联系了她。\n\n「那要开始啰。」「拜托啦！」\n\nBOMB！\n\n伦家的灵基就这样爆掉了。差不多就这样。\n「嗯，我和你之间的相性差到了致命的程度。\n　还真是稀罕啊。」\n这算什么嘛。\n\n「放心吧。还有别的办法。\n　去委托哈贝特洛特和克莱恩吧。」\n\n诶，真的假的。……真的假的……\n\n8月△日\n因为一直没能去委托，几天就这样耗过去了。\n克莱恩小姐姑且不论，和哈贝特洛特之间多少有点尴尬吧。\n毕竟，伦家有那段地狱的记忆，而且还记得相当清楚。\n就像是自己应该偿还的罪孽一样。\n\n至于基列莱特嘛，现在也还是那啥嘛，\n所以一码归一码，倒也没什么。\n\n可是哈贝特洛特就有点……\n怎么说呢……实在是把她卷进了太多事故里了。\n\n哎，也可以说明伦家就是这么拼尽全力嘛。\n拼到即使自己的矜持沾满了污泥，也完全无所谓的程度。\n\n……今年夏天就算了吧——\n\n这样想着，还没敲门就背过身去。可她却叫住伦家：\n\n「喂——干什么呢你？　咱都从斯卡哈那里知道情况了。\n　设计方案是克莱恩出的，\n　接下来选一个就行啦！」\n\n就这样，在哈贝特洛特，不，是哈贝特洛特大人和克莱恩大人的帮助下\n伦家和我变成了泳装从者！\n\n天空湛蓝，阳光耀眼，正值夏天。\n那么，就和御主一起好好享受吧！\n\n……不过话说回来，换上泳装再站在御主眼前什么的，\n是不是莫名其妙地非常羞耻啊？\n\n基列莱特居然已经三次了？真行啊！"]
+  }
+}, {
+  "collectionNo": 479,
+  "mcLink": "Kingprotea·Alter",
+  "nicknames": {
+    "CN": ["水黑花", "泳装黑花", "黑帝王花"]
+  },
+  "releasedAt": 1786698072,
+  "obtains": ["limited"],
+  "mcSprites": ["Kingprotea·Alter_model_1.png", "Kingprotea·Alter_model_2.png", "Kingprotea·Alter_model_3.png"],
+  "mcProfiles": {
+    "0": ["在『FGO第二部第七章　纳维·米克特兰』中初登场。\n在异闻带中，Kingprotea被敌人卡玛索茨改造成了异灵（Alter）。\n此后，她作为迦勒底的敌人挡在众人面前，\n但被击败之后，便一边不情不愿地抱怨，一边协助迦勒底。\n作为站在人理一侧的从者参战，最终退场。\n\n之后在奏章Ⅲ中，又经BB之手被调整为\n和Kingprotea同时成立的另一灵基，再度登场。\n最后在月之迪拜拯救了陷入危机的御主，\n闹着别扭退场了。\n\n这一次登场的Protea·Alter，\n就是承接上述活跃而来的连续存在。\n虽然一副俯视迦勒底御主的态度，\n但只要御主开口拜托，还是会以“没办法”的态度出手相助。"],
+    "1": ["身高／体重：30～60m·90～10万t\n出处：Fate/Grand Order\n地域：SE.RA.PH、南美异闻带\n属性：混沌·悪　　副属性：地　　性别：女性\n「之前我都是看场合退场的哦。\n　认真打的话我可是一场都没有输过。\n　毕竟，小不点们怎么可能打得过巨人嘛？」"],
+    "2": ["○说话口吻\n十五岁以上二十岁未满的少女口吻。\n可能是因为自尊心很强，会刻意使用优雅得体的措辞，\n然而性格中的恶劣之处却无法完全掩饰，总是不自觉地带着俯视对方似的尖锐语气。\n本人对此并不感到羞耻，反而认为这是理所当然。\n否定、攻击性的口吻与礼貌的措辞混用，而使用礼貌措辞时据本人所说，是因为\n『对方明显比自己档次低下』\n『对方已经陷入了不得不依赖自己的状况』。\n所以才会故意以端庄优雅的大小姐口吻说话，以进一步凸显对方的悲惨与卑微。\n\n虽然本人刻意掩饰着，但这种『高傲大小姐』口吻\n才是Kingprotea·Alter原本的说话口吻。\n『想要对人类温柔』\n『想要和人类成为朋友』\n虽然是Kingprotea所拥有的本能欲求，\n但自尊心极强的Alter不愿让他人看到这一面，或者说不愿承认这一点，\n因此始终扮演反派的角色。\n\n○狂化：E-\n（在表面上）并不为身为巨人一事而烦恼或羞耻，\nProtea·Alter的精神十分安定。\n因此她的狂化等级也低得惊人，甚至低到让人怀疑“是不是已经根本不存在狂化了”的程度。\n只不过——"],
+    "3": ["○阵地建造：B\n持有破格级别的阵地建造技能。\n对能够让自身灵基无限膨胀的Kingprotea来说，世界本身就等同于自己的家，而承载着人类的自身的躯体，也等同于一座神殿。\n不过，这一次由于发生了『妖怪袭名』，\n她不会再无限制地成长，因此其灾害规模也大幅削减了……本该如此，但不知为何，阶级没有像处于相同条件下的Kingprotea那样下降得那么多。\n是在哪里耍了什么小聪明……\n会把别人家的建筑物整个据为己有的，那种小聪明……\n\n○高等从者：C\nKingprotea虽然持有复数女神的精髓，\n但这次各位女神的特性都有所减弱。\n\n○妖怪袭名（怪盗）：A\n在冲绳特异点获得的特性。\n承袭了日本北陆、东北地区民间流传的妖怪，\n巨人『足长』的名号。\n不过，原本就是巨人的Kingprotea并不会因此产生『变成巨人』的变化。\n相对地，她依据“腿很长→很擅长逃跑”的个人逻辑习得了专属技能。\n称得上是世界首位的巨人怪盗——大美少女怪盗Miss Tall Foot就此诞生。\n\n○魔兽袭名：A\nKingprotea·Alter原本就是Kingprotea在南美异闻带中异灵化后的姿态。\n不仅获得了中南美神话所传颂的统治冥界的巨兽索奇托纳尔（Xochitonal）的精髓，更使原本属于秩序·善的Kingprotea发生反转，释放出自身心中的黑暗（Ego），并随心所欲地挥使其力量，成为了『人类的威胁』。\n后来，BB想到可以将Protea·Alter作为独立的SAKURA FIVE个体加以利用，\n便将她作为独立灵基登记于SE.RA.PH之中，并在此过程中令她接受了与其他SAKURA FIVE不同的调整。\n其它的SAKURA FIVE都组装了复数女神的精髓，\n而Protea·Alter则被附加了复数巨大魔兽的精髓。\n它们分别是中南美的巨兽索奇托纳尔、北欧的巨狼芬里厄（Fenrir），\n以及印度的罗刹巨人康巴哈那（Kumbhakarna）。"],
+    "4": ["○高位菜单！：A\n技能『巨型规模』变化而来的产物。\n从高高在上的头顶接受客人的点单，\n端上大到必须仰头才能看清的菜品，\n再一边俯视着那些因为吃不完而剩下食物的客人，一边为他们结账，\n名副其实的超高高在上式服务。\n遵循“不要太费工夫、分量要盛到极限、价格要市价十倍”的理念快速成长。\n之所以对中立属性的对象特攻，似乎是因为她「一看到模棱两可、优柔寡断的客人就会火大」。\n对全体的强化倍率比对自己的要少。\n本人表示是因为“只是看在自己脚边跑来跑去的己方可怜，才把多余的料理施舍给他们罢了”。\n\n○虫类盗窃：A\n巨大的怪盗绝不会放过任何目标。\n无论是有众多警卫监视的艺术品，\n还是堆放在厚重门扉之后的现金，\n又或是层层锁闭保护的研究成果，\n只要连同整栋建筑一起偷走，就没什么不同了。\n因为怪盗的目的并不是金钱，而仅仅是『夺取』本身。\n那仿佛一个顽劣的孩子，随手摧毁沙滩上的城堡一般。\n\n○暴君宝贝：A\n技能『幼儿退行』变化而来的产物。\n对自身核心中的幼儿性进行随心所欲的解释、调整，\n彻底释放出『不道歉、不悔改、不留情』的性格，\n并由此获得了作为怪兽尽情肆虐，发泄平日积攒的怨气的正当理由。\n处于这一状态的Kingprotea·Alter，\n会化身为令人恐惧的宝宝怪兽。\n另外，还附带了作弊般的『对非超巨大特攻』效果，\n平等地在精神上看不起所有不具备超巨大特性者。"],
+    "5": ["『巨影，奔向矮小之夜』\n阶级：C　种类：对军宝具\n有效范围：1～50　最大捕捉：1（？）\n\nRākṣasa King Pit\n也作Protea Alter King Pocket。\n当发现颇有价值的物品时，\nKingprotea·Alter便会毫不客气地将其一把抓起，据为己有。\n随后，她会潇洒地穿过街道逃之夭夭，\n再将其藏进秘密藏身处的金库之中。\n然而，对于三分钟热度的Protea·Alter而言，\n一旦某样东西成为自己的所有物，它同时也便失去了价值。\n收藏起来的物品再也不会得到她的关注，\n直到腐朽也永远无法从金库中重见天日。\n\n……以上是Alter本人的说法。\n她最终究竟有何目的暂且不论，实际上，被她得手的物品几乎从来没能成功运到她的藏身处。\n怪盗的逃亡总是被大侦探阻拦，结果便是被盗物品得以脱离险境，\n而她自己则一路将街道搅得一团糟。\n\n○关于Kingprotea\n虽然是自己诞生的理由、原因，\n但Alter并不会因此对她抱有什么尊重。\n对于自诩最强的Alter而言，\n仅仅是与自己处于同等层次的存在，\n就足以让她感到不快。\n『笨手笨脚还很碍眼，\n　希望她消失却又无法置之不理的妹妹』\n大概就是这种感觉。\n如果御主准备要和其他从者结成伴侣，\n她大概会全力把双方一起摧毁。\n但如果对方是Kingprotea，\n则可能只会撂下一句\n「行吧行吧，品味这么差的俩人还真是般配呢。」\n挖苦完转身就走。"],
+    "6": ["○性格\n内向、处世被动。\n源于绝对优势的傲慢，\n以及源于绝对孤立的骄矜，二者并存，实在是非常麻烦的性格。\n\n基本上厌恶着弱小的人类和脆弱的世界，因此没有主动和谁产生联系的意愿。\n或许也是因此，不假思索地抱持着怨念、愤怒和偏见。\n不如说，根本没空去思索。\n原本会变成那种宅在房间里憎恨世界的性格，但她到底是巨人Kingprotea。\n自己是最强的这一点是毋庸置疑的事实。因此，她并没有走向憎恨世界，而是变成了一个俯视世界、怜悯世界的存在。\n\n『自己明明这么强，却没有谁来认可自己』\n『像自己这样强大的存在，\n　还要向弱小的周边存在低头简直不可理喻』\n因为怀有这样的想法，Alter总是十分不满。或者说，总是在闹别扭。对于诞生自渴爱的自我（Ego）的她而言，\n来自他人的爱就是『虽然碍事又令人不快，却又渴望得不得了的事物』。\n认定能够被他人所爱的方法惟有『夸耀自己的力量』一途，\n因此对于想要的东西、喜欢的东西，都会尽全力去强取。\n在这个过程中还形成了令人困扰的性癖，\n『对方越是讨厌和抗拒自己就越兴奋』。\n\n对『喜欢的东西』的态度也和Kingprotea不同，\n比起『得到对方的喜欢』，\n更看重『被对方畏惧』。\n和用恐惧支配对方稍有不同，\n那是因为对Alter而言，被畏惧会令她感觉『自己被对方需要』。\n然而，在无止境的恐惧之后，等待着双方的只有悲剧。\n要么对方的精神彻底崩溃，\n要么她亲手将对方本身摧毁。\nAlter对此非常清楚。\n因而为了不遇到『真正能让自己想要去爱的事物』，每天都约束着自己。\n\n　　　◆\n\n另外，非常喜欢蛋糕，\n不如说是超级喜欢制作蛋糕。\n梦想是开一家自己理想中的蛋糕店。"]
+  }
+}, {
+  "collectionNo": 480,
+  "mcLink": "小野小町(Archer)",
+  "nicknames": {
+    "CN": ["弓小野", "水小野", "泳装小野"]
+  },
+  "releasedAt": 1786698072,
+  "obtains": ["limited"],
+  "mcSprites": ["小野小町(Archer)_model_1.png", "小野小町(Archer)_model_2.png", "小野小町(Archer)_model_3.png"],
+  "mcProfiles": {
+    "0": ["英灵·小野小町转为泳装灵基的姿态。\n她本人虽然对眼前的状况感到惊讶，却依然乐观地认为：\n『像这样轻盈的和服，我还是第一次穿呢。』\n\n然而另一方面……\n随附在小野小町灵基上的灵体·小野篁，却有着截然不同的想法。\n他解禁了通常灵基下从未使用过的弓与太刀，并摆出要以惊人气势保护小町的架势……！\n\n那拉满地狱之弓，射出火焰箭矢的姿态，\n说是Archer职阶也已经没有任何不妥了！"],
+    "1": ["身高／体重：160cm·49kg\n出处：史实、小野小町传说等\n地域：日本\n属性：中立·中庸　　副属性：天　　性别：女性\n真名解放时召唤出的『阎魔大王』并非地狱里的阎魔本尊，而是以地狱（本次为八热地狱）之力将其身姿之拟化具象化的产物。"],
+    "2": ["性格基本上和原灵基一致，\n但也是享受着泳装灵基的状态……\n正确来说，是因为『穿着所谓泳装之形制的衣物』这件事本身而乐在其中。\n对于生前所不存在的『泳装』，\n她最大的感受便是其行动的便利性和轻盈感。\n\n另外，随附在灵基上的灵体小野篁，\n似乎对泳装灵基潜藏的危险性——即比平时更少的布料，以及比平时更多的露出度——抱有相当大的危机感。"],
+    "3": ["○菩萨的化身：—\n本灵基并未发现技能「菩萨的化身」，\n不会变为接近菩萨的灵基。\n\n○盛夏少女漫画展：A\n泳装灵基的小野小町给自己定下的目标。\n那便是，\n『最少也要在这个夏天看完100本少女漫画』。\n这个夏天，小野小町会见缝插针地看少女漫画。\n\n○夏时恋人（援）：B\n为夏日恋情加油助威的技能。\n本人自认为是在「为恋爱加油应援」……\n但或许是因为指定的对象实在过于模糊，\n又或者是由于某种修正力正在发挥作用，\n产生的效果仅限于『提升己方的能力值』。"],
+    "4": ["○应有节制（夏）：EX\n原本预定登记的技能名称是「篁之女（夏）」，但由于小野篁本人的强烈主张，最终改成了现在的名称。\n与通常灵基一样，身为平安时代前期的贵族兼歌人，有身为冥官侍奉阎魔大王之传说的小野篁，会以灵体的形式现身并对敌对存在发动攻击。\n相比通常灵基，攻击变得更加猛烈，似乎是因为担心转为泳装灵基的小野小町……\n\n「所谓的夏日泳装灵基――」\n「听闻这对于现界的女性英灵而言，\n　是放松并舒缓身心的甚好之机。」\n「然而，」\n「然而，」\n「无论身处何种场合，切勿要忘记节制。」\n「应有节制！」\n\n以上是今年夏天的灵体·小野篁的发言。"],
+    "5": ["『恶业所感·琰魔法王』\n阶级：B+　种类：对罪宝具\n有效范围：1～50　最大捕捉：100人\n\nAkugoushokan Enmahouou\n暂时召唤出阎魔大王的拟化身，使八热地狱之力显现于指定空间，将一切身负恶业之人悉皆灼烧殆尽。\n\n被认定原本并非小野小町的宝具，\n而是小野篁之宝具的假想展开。\n泳装灵基的小野小町本人所拥有的宝具，只有常时发动型的『小町传说·容彩』一件，并没有登记任何真名解放发动类的宝具。"],
+    "6": ["由于持续接触以少女漫画为主的现代文化，\n作为其结果，英灵·小野小町终于察觉到了『变身的自己』。\n在通常灵基下，是通过意识的开关来进行灵基变化的，\n但这次她兴致勃勃地准备了『变身用粉饼盒（地狱粉饼盒）』。\n似乎还构思了好几句变身时的名台词。\n\n第一灵基是变身前的姿态。\n相当于通常灵基的第一灵基，\n平时的小野小町。\n\n第二灵基是变身后的姿态。\n相当于通常灵基的第二灵基。\n精神稍微成熟了一些，能够以更加沉着的方式行事的小町。\n\n第三灵基是变身以后，经过更进一步变身，得到强化后的姿态。\n言行举止仍然是第二灵基的样子。\n\n（本次泳装灵基并未发现「菩萨的化身」技能，\n　不会演变成接近菩萨的灵基）"]
+  }
+}, {
+  "collectionNo": 481,
+  "mcLink": "哈贝特洛特(Pretender)",
+  "nicknames": {
+    "CN": ["水哈贝喵", "泳装哈贝喵"]
+  },
+  "releasedAt": 1786784470,
+  "obtains": ["eventReward"],
+  "mcSprites": ["哈贝特洛特(Pretender)_model_1.png", "哈贝特洛特(Pretender)_model_1.png", "哈贝特洛特(Pretender)_model_1.png", "哈贝特洛特(Pretender)灵衣11模型.png"],
+  "mcProfiles": {
+    "0": ["头顶着宽大的草帽，迦勒底所属的妖精哈贝特洛特。\n如外表所示，暂且放下了制衣裁缝的工作。\n为夏日的大海而心潮澎湃，温柔善良、充满勇气的守护妖精。"],
+    "1": ["身高／体重：50～60cm·10kg～80t\n出处：不列颠岛妖精史、冲绳传承\n地域：苏格兰、冲绳\n属性：中立·善　　副属性：地　　性别：女性\n「咱可是守护大家的城镇的妖精！\n　就算现在很小也是能变超大的！」"],
+    "2": ["○能力\n不知是出于何种缘由，被冲绳的守护神兽“石狮爷（Shīsā）”托付了灵基，并与之融合的夏之哈贝特洛特。\n攻击手段也从原本利用纺线的形式，转变为动物特征更明显、更直接的攻击。\n此外，用来变装的『狮爷连帽布偶装』也是哈贝特洛特自己缝的。\n因为没能很好地表现出狮爷的勇猛，她还专门和它道了歉：\n「如果能回迦勒底，咱肯定能做出更好的\n　……对不住啦，石狮爷。」\n不过石狮爷自己倒是前所未有地中意这一身的样子。\n\n○性格\n内向、主动。\n虽然不太张扬，\n但会精力充沛地去做该做的事、想做的事。\n喜欢善人，讨厌恶人。\n但由于她本人是中立的，所以虽能区别善恶，却不会认定两者的优劣。\n哈贝特洛特基本上不会憎恨他人。\n平和『很轻松所以好』。\n纷争『很麻烦所以不好』。\n这就是她的价值观。基本上是个只要能愉快地做裁缝工作就很快乐的妖精。\n\n这次由于在制衣裁缝方面的能力比平时有所下降，内心其实颇为失落。\n但一码归一码。\n作为借助狮爷力量守护城镇的『正义的伙伴』，心里的使命感正熊熊燃烧。"],
+    "3": ["○骑乘：A\n虽然没能携带纺线用的缝纫台，取而代之的是，现在常骑乘着狮爷行动。\n和狮爷的配合十分默契。\n\n○道具作成：E-\n由于变成了狮爷洛特，作成技能的水准显著下降了。\n真可惜。\n\n○妖精眼：E-\n由于变成了狮爷洛特，明快的双眼变作了燃烧着正义的瞳眸。\n怎会如此，她反倒变得更容易相信坏人的瞎话了啊。\n\n○守护妖精：EX\n「这可是秘密哦，其实咱是守护妖精怪兽来的！」\n无论发生怎样的地震、台风、火灾，都绝对、绝对要守护自己的栖身之所，\n狮爷洛特如此发誓。\n虽然无法守护城堡、要塞、街市、阵营之类大规模场所，但如果只是一栋房子就能竭尽全力守护到底。\n付与自己身后（右侧一格）的从者打消自身职阶克制的防御相性不利状态。"],
+    "4": ["○守护神兽：A\n狮爷洛特会从人们『对和平的祈愿』中现身。\n与石狮爷合为一体的哈贝特洛特不仅会守护新娘的时髦美丽，\n也会守护城镇居民的和平。\n\n○邪魔驱返：A\n狮爷洛特那威武的身姿和锐利的目光。\n能够驱退各种邪魔，令它们尝到苦头。\n付与队伍全体诅咒、毒、灼伤无效状态，\n并获得暴击星。\n\n○南海大决战：EX\n狮爷洛特的怒气和勇气都达到顶峰时，\n传说中的大怪兽就会出现。\n仅限一回合内，根据暴击星的数量获得复数次攻击强化效果。\n如果持有最大HP提升状态，则还会根据其次数进一步获得强化。"],
+    "5": ["『涌流大海的狮子英姿』\n阶级：EX　种类：对怪兽宝具　\n有效范围：3～70　最大捕捉：1只\n\nChibirāsanu Habetrot\n通过与石狮爷的灵基合为一体，并收集了岛上满盈的魂灵（Mabui），\n哈贝特洛特得以化身『传说中的守护神兽』。\n面对着全长60米，体重80吨的超巨大身躯所释放的能量，\n想必不论是怎样的侵略怪兽都会感到畏惧吧。\n\n然而不管是多么大火力的热射线，其目标最多也只能是『一只』。\n毕竟怪兽与怪兽之间的对决就应该是这样才对嘛。\n但虽然是单体宝具，却有着充满浪漫意味的特性，\n『敌人数量是复数个』的时候，威力会得到提升。"],
+    "6": ["本次被选中前往夏日冲绳特异点的从者。\n本来是满怀兴致打算陪着玛修，顺便好好享受夏日大海的，\n却在灵子转移前一天突然失联。\n\n哈贝特洛特经『黑幕』之手被先一步灵子转移到了冲绳，\n并在那里失去了记忆。\n倒不如说原本都应该是死在那里了。\n在那时她却遇到了同样即将遭到『黑幕』毒手杀害的冲绳守护神兽石狮爷。\n濒死的石狮爷将力量托付给了哈贝特洛特，\n而她就这样开始为了守护冲绳而行动起来，哪怕连自己是谁都还不知道。\n\n在海岸边击退威胁冲绳和平的侵略怪兽——巨怪Māgīmun的\n正义妖精怪兽就此诞生。"]
+  }
+}, {
+  "collectionNo": 482,
+  "mcLink": "代达罗斯",
+  "releasedAt": 1789556469,
+  "obtains": ["limited"],
+  "mcSprites": ["代达罗斯_model_1.png", "代达罗斯_model_2.png", "代达罗斯_model_3.png"],
+  "mcProfiles": {
+    "0": ["希腊神话中大名鼎鼎的名匠。\n原本是雅典的工匠，发明有各式各样的工具与基础技术，\n却受嫉妒心的驱使杀害了发明锯子的外甥塔洛斯，因此遭到流放。\n他逃亡至克里特岛，在米诺斯王名下工作，又留下了诸多发明。\n其中规模最大的，便是建造在克诺索斯宫地下的大迷宫（Labyrinth）。\n然而，他经公主阿里阿德涅之口泄露了大迷宫的破解方法，\n因而触怒了米诺斯王，与儿子伊卡洛斯一同遭到囚禁。\n虽然他制作羽翼逃出了大迷宫，却在途中失去了伊卡洛斯。\n也有说法称，此后他得到西西里岛的科卡洛斯王的庇护，\n他与科卡洛斯王合谋，将追索自己而来的米诺斯王杀害。\n\n以「仅有一只机械右臂的姿态」现界，象征着其登峰造极的技艺和不与外界交涉的状态，和冠以妻子瑙克拉忒之名的自动人偶一同行动。"],
+    "1": ["身高／体重：103.2cm·357.3kg（第一灵基）\n出处：希腊神话\n地域：欧洲\n属性：中立·恶　　副属性：人　　性别：男性\n\n以上是代达罗斯的单体数据。\n自动人偶瑙克拉忒的规格如下。\n\n身高／体重：115.1cm·489.1kg（第一灵基）\n出处：希腊神话\n地域：欧洲\n属性：中立·恶　　副属性：人　　性别：女性\n\n※两人的身高／体重会根据灵基阶段而变化\n※因为战斗中会合体，故被视为兼具男性和女性"],
+    "2": ["因其性格乖僻难解、自尊甚高，\n而以舍弃人性，将自己转变为非人之姿的形式现界。\n基本上只会对实现他人发来的「委托锻造」一件事感兴趣。\n只要有「委托锻造」的订单，就无论客户的善恶敌我之分，\n都会进行作业。\n\n◆\n\n除Berserker职阶之外，还具有Caster的职阶适性。\nCaster职阶的代达罗斯会以未经机械化改造的壮年男性姿态现界。\n但由于能够对话，反倒更能凸显出他性格上的棘手之处。\n身边没有瑙克拉忒陪伴，拒绝他人插手自己的工作，排斥任何战斗，\n只进行严酷而无趣的锻造作业。\n此外，由于他没有那副称得上小型泛用工业设施的机械身躯，\n凡是缺少的设备都必须由他亲手打造。\n不过，利用当地资源制造出的工具、工房、工厂以及工业区，在他离开之后也会留在那里。\n那和时代不相匹配的技术=超前技术（Over Technology）一旦不受控制地扩散传播，\n不可避免地会对人类史造成影响。\n出于这种危险性的考虑，通常召唤下不会召唤出Caster职阶的代达罗斯；\n只有在作为针对更加危险的技术灾害的反制力量时，他才有可能被召唤。"],
+    "3": ["○高速设计：A\n作为代达罗斯之锻造作业的起点的技能。\n无论自己的还是他者的，能够瞬间理解一切人类的构想与想象，\n并将其落实为具体设计的能力。\n从令其成形所需的基础技术，到细节设计，都能在瞬间掌握。\n虽说理论上足以突破任何技术上的壁垒，但在实际锻造过程中，\n所需的技术与设备全都必须由他亲手准备。\n若要制造出与文明水平相差悬殊的物品，\n就得花费掉天文数字般不现实的成本和时间吧。\n此外，若要将他人的构想付诸现实，\n即使是外行人随意粗糙的想象，也会原封不动地将其设计出来。\n因此，最终制造出的往往也可能是危险物品，或是荒诞无稽的无用之物。\n\n○文化英雄：B\n拥有为远古人类带来技术与智慧的传说。\n然而，他所创造的作品与情报没有好坏善恶之分，\n往往会产生巨大的影响，招来无法预测的混乱。\n被召唤的时代的文明水平越高，\n其影响力与危险性便会以加速度不断增强。\n代达罗斯原本拥有A阶级的这一技能，\n但在Berserker的灵基下，其阶级有所下降。\n\n○锻造神的坩埚：C\nCrucible of Cyclops\n在「资源」层面为代达罗斯独自建造广阔无边的大迷宫这一伟业\n提供了支持的宝具。\n至今仍寄宿有天之余火，\n从中能够无穷无尽地取出各种各样的金属。\n英灵代达罗斯原本持有的宝具。\n本作中作为技能持有。"],
+    "4": ["『再度翱翔吧，不坏之翼』\n阶级：A+　种类：对军宝具\n有效范围：100　最大捕捉：800个\n\nIkaros Ascends Again\n为了因鲁莽而坠落身亡的儿子伊卡洛斯所设计的，\n全长约120米的超巨大飞行体。\n具备能够规避各种危险的高水平航行控制能力、极高的抗冲击性能，\n以及通过无数被称为「羽毛」的飞行礼装进行迎击的能力，还被赋予了专精持续航行的性能设计。\n与代达罗斯一同被连锁召唤的幻灵伊卡洛斯，会通过真名解放凭依在飞行体上，\n并与代达罗斯夫妇协同作战。\n「羽毛」同样由伊卡洛斯逐一直接操控，\n能够以精确无比的飞行轨迹贯穿目标。\n虽然也不是完全不能将其作为移动手段使用，\n但为了维持航行，需要消耗庞大到难以想象的魔力，\n而且由于没有驾驶舱，乘坐体验也很烂。\n\n作为最终手段，伴随着伊卡洛斯自身所拥有的极强的「坠落」概念，\n还能发动破坏性的对地突入攻击。\n即使再次坠落大地，伊卡洛斯也不会死去。\n在经过代达罗斯夫妇的整备之后，他还会一次又一次地重新飞向天空。\n\n——曾经，在某次召唤之中，身处逆境的人与英灵拼尽全力挣扎，以自身的一切奋起抗争。\n在那场甚至得到了神明祝福的战斗中，代达罗斯发现了新的幻想，并建造出了这架羽翼。\n既然这并非对神明的反叛，而是决心再度奋起之人的意志，那么诸神如何不会给予祝福？\n昔日向圣杯许下的愿望已经实现，而这件宝具也作为全新的伟业，被铭刻于英灵座之中。"],
+    "5": ["随灵基再临的阶段变化，机体概念也会切换。\n第一灵基：专精于极限作业环境的锻造师装备。\n第二灵基：广泛应对各种锻造作业的工艺师装备。\n第三灵基：能够进行空中作业和整备工作的飞行技师装备。\n各灵基阶段的机体参数如下：\n第一灵基（锻造师装备）\n　代达罗斯：103.2cm·357.3kg\n　瑙克拉忒：115.1cm·489.1kg\n第二灵基（工艺师装备）\n　代达罗斯：99.5cm·321.5kg\n　瑙克拉忒：118.5cm·465.8kg\n第三灵基（飞行技师装备）\n　代达罗斯：91.4cm·129.7kg\n　瑙克拉忒：153.2cm·559.8kg\n \n○失落工巧：A\n投射于诸多发明类传说的留白之中，\n名为「如果是他的话，说不定连这个那个都能制造出来」的无数幻想的累积。\n能够以被认定为自己作品的幻想为模版，\n设计并制造额外的宝具。\n能够成为宝具模版的，只有英灵本人的性格与生前记忆，\n和能够与御主的思想及信念产生共鸣的幻想，决非比比皆是的东西。\n并且，能够用这一技能制造的宝具，每次御主契约内仅限一件。\n虽然有这么大的限制，但设计完成的宝具可以进行再生产和再整备，\n因此能够成为其他从者所不具备的，作弊般的王牌。\n恐怖大迷宫的赝品，以及献给坠亡之子的不坏之翼，\n似乎都是通过这一技能得以实现的。\n战斗中不会使用。"],
+    "6": ["宛如「失控技术」之化身，\n因此他才得到了Berserker的职阶——乍看之下或许会让人产生这种想法，\n实际却并非如此。\n「狂化（改造）」技能实则是用来抑制失控的最后一道安全保险，\n也是他人性的象征。\n那么，令那位绝世名匠决心哪怕将自己改造成机械之身也一定要完成的\n最后的发明，究竟是什么呢？\n\n若能从「搂着仅有手臂的绝世名匠，陪伴在他身边的小小伴侣」的身姿中\n寻找到这个问题的答案，那么或许也能够期待，\n他最终仍会是选择站在「人」之一侧的存在吧。\n\n『往昔何日的不朽微笑』\n阶级：B　种类：对人宝具\n有效范围：0　最大捕捉：自身\n\nNaukrátē Alloy Heart\n仿照了代达罗斯那在神话中几乎没有被提及的\n妻子瑙克拉忒制成的自动人偶。\n\n这一宝具的本质不在于其素材或构造。\n那是过去，绝世名匠想要仅靠自己的技艺来将亡妻的人格与记忆重新构筑，\n并使之获得永恒的一次尝试。\n机体不过是容纳宝具的容器，\n宝具的本体则是以「无形态且无质量的究极合金」造成的雕塑\n——将妻子的人格和记忆铭刻其中的记录媒介。\n在被召唤时，从机体最初被组装出来的那刻起，\n该宝具就处于常时发动状态，不断地自动更新着记录，\n即便机体本身完全损坏甚至代达罗斯退场，\n也能无损地保存记录内容。\n因此，通过过去历次被召唤的机会，\n她一直保存着连代达罗斯本人都无法保有的记忆。"]
+  }
+}, {
+  "collectionNo": 483,
+  "mcLink": "玉藻艾莉亚",
+  "releasedAt": 1792746069,
+  "obtains": ["limited"],
+  "mcSprites": ["玉藻艾莉亚_model_1.png", "玉藻艾莉亚_model_2.png", "玉藻艾莉亚_model_3.png"],
+  "mcProfiles": {
+    "0": ["TAMAMO Nine的成员之一，玉藻艾莉亚。\n\n美丽，梦幻，其所有的一切都专为获得他者爱怜，\n与生俱来的公主殿下。\n\n虽然职阶是Rider，却并未骑乘什么，抑或是统率什么军势，\n因为她所操使的乃是众多的人类，立于他们之上的顶点。\n\n她的魅力具有拟似性质的领袖魅力或是魅惑的效果，\n无论性别年龄，男女老少都会深深为她而着迷。"],
+    "1": ["身高／体重：139cm·33kg\n出处：Fate/EXTRA CCC\n地域：SE.RA.PH\n属性：中立·善　　副属性：地　　性别：女性\n用诸如「还请您赏脸让妾身看看」这样温软细腻又注重礼数的口吻说话。"],
+    "2": ["乍一看之下是位令人难以捉摸的玉藻。\n轻飘飘晕乎乎，摇摇晃悠悠然。\n有种陆生水母般的空游无依感。\n连玉藻前的好友刑部姬都不由歪头感叹：\n「这真是分灵？感觉已经完全是另一个人了吧。」\n\n即使什么都不做，也会有人为她做些什么，\n她就是这样超天然系的惹人怜爱的女孩。\n\n没有“自己正被他人怜爱”的自觉。\n并非是她迟钝天然，而是因为她有意通过咒术，\n封住了自己对这种事的『意识』。\n这是由于她的信条：\n一个『被人所爱』的女人，必得缺乏自己『被人爱着』的自觉。"],
+    "3": ["○骑乘：EX\n并非自己骑乘驾驭某物，而是属于会有谁来主动充当坐骑的公主殿下。\n\n○惹人爱怜的装束搭配：EX\n无论性别年龄，对男女老少都能发挥出\n令人无法置之不理的可爱魅力，一种拟似的领袖魅力技能。\n若是对象已经有了特定的恋人，或是拥有强大的对魅惑能力、信念等，\n便能够摆脱这一效果。\n\n○怀恋少女的变幻无垢：A\n虽然无法变幻成他人，\n但可以通过行为举止的微调，来提升自身的魅力与好感度。\n玉藻艾莉亚会行使专精恋爱的变化之术，\n让对象更容易产生「她该不会喜欢我吧？」的错觉。\n初恋杀手。\n\n○咒层·狂奔歌：B\n虽然不怎么会用咒术，但只要将声音融入歌曲，\n便能令对手陷入魅惑、混乱的状态。\n此外，正如“狂奔”之名所示，\n也能付与己方强烈的增益效果。\n\n○都市拥抱·无限恋：EX\n将自身的恋心稀释至极限，从而使其覆盖整座都市。\n被纳入技能对象的都市，将与她的一切行动产生联动。\n例如，她若施行回复效果，便能使回复效果遍及整座都市，还能够区分敌己双方。"],
+    "4": ["『回眸一笑·空吞海麒』\n阶级：EX　种类：对都市宝具\n有效范围：1～500　最大捕捉：一座都市\n\nKaibouissyou Kuudonkaiki\n通过与技能都市拥抱·无限恋间的联动，\n从而发动的超大规模宝具。\n\n令自己的爱马海月麒麟（艾莉亚叫它麟亲）扩张成长，\n把都市整个吞入其中加以控制的支配型宝具。\n\n身处其内者，无论是怎样的强者，\n也无从违抗玉藻艾莉亚的命令，对她生起的反抗之心\n则会自动化作伤害。\n惟有领有其它都市的一国之王，\n才能摆脱其支配。\n\n另外，海月麒麟能够将吞下的都市的全部能量\n转化为攻击，其吐息足以与抵达神兽级别的龙种相匹敌。\n\n『回眸一笑（百媚生）』一语用于形容女性（即杨贵妃）回首展露微笑时的绝代魅力，\n典出中国唐代的诗人白居易的『长恨歌』。\n\n※海月麒麟\n供玉藻艾莉亚骑乘的幻想种。\n平时会化作一只巨大的狐狸。\n\n其真面目是巨型水母（海月）。\n只要魔力足够，就能无限成长，\n直到长成足以吞下都市的大小。\n\n虽然不具有攻击性，但它既然从属于玉藻艾莉亚，\n对妨碍艾莉亚的人就绝不会留情。"],
+    "5": ["玉藻艾莉亚是众所周知的TAMAMO Nine之一尾。\n蛊惑男人，使其堕落而灭亡——这是『妲己』所具备的性质，\n而艾莉亚持有的性质与其最为接近。\n\n然而，这并非她本人的愿望。\n她只是一个将『渴望被爱，也渴望去爱』这一愿望，纯粹具现成形的存在。\n……也正因如此，反而更可以说她的性质[本性]十分恶劣了。\n\n毕竟，她只需一个举手投足，便能得到某个素不相识之人的爱。\n她垂下眼帘，便会有人为了抚去她的悲伤而奔走行动；\n她嫣然一笑，便会有人将此视为自己得到的一切奖赏。\n\n然而同时，玉藻艾莉亚又没有『自己正被人爱着』的自觉。\n\n能够被任何人所爱之人，一旦意识到自己如此受人爱怜，\n便会变得无比傲慢吧。\n而一旦那些爱着她的人察觉到这种支配性的情感，\n爱便会在转瞬之间消失殆尽吧。\n\n正因为缺乏这种自觉，才会有这样的爱。\n这也可以说是玉藻艾莉亚最大的武器。\n\n另外，据说在平安时代末期，玉藻前作为名唤“藻女”的宠妃，\n受到当时的最高统治者鸟羽上皇宠爱的那个时期，\n所具有的属性就和玉藻艾莉亚十分接近。"],
+    "6": ["○对御主的态度\n或许是因为御主所拥有的耐性，\n即使给予了她信任，却似乎并不会爱上她。这令她心中多少有些烦闷。\n她摆出一派「一定会让御主重新看到我」的架势，接连抛出各种各样的追求手段。\n\n尽管早已习惯了被人所爱，却并不擅长去爱别人。\n每当自己所爱之人没有回应自己，她的心便会泛起阵阵刺痛。\n\n然而不知从何时起，她却发现，\n就连这份刺痛本身，也渐渐变成了喜悦。\n\n铭刻在胸中的这份刺痛，以及那似苦犹甜的思恋的滋味，\n将玉藻艾莉亚的心绪变得轻飘而悠荡。\n\n人便是将这种感情，唤作“恋心”。"]
+  }
+}, {
+  "collectionNo": 484,
+  "mcLink": "卑弥呼＆壹与",
+  "releasedAt": 1794394872,
+  "obtains": ["limited"],
+  "mcSprites": ["卑弥呼＆壹与_model_1.png", "卑弥呼＆壹与_model_2.png", "卑弥呼＆壹与_model_3.png"],
+  "mcProfiles": {
+    "0": ["传说中的邪马台国初代女王「卑弥呼」与第二代女王「壹与」的梦幻联动，将在今夏俘获你的心！\n\n总之就这样，两人换上了漂亮的泳装。\n\n一位凭借压倒性的光之力量，另一位凭借超绝技巧所操纵的暗之力量，将挡在面前的敌人接二连三打得落花流水，其组合名为「邪马台GIRLS」……等等，壹与，我们是在说泳装的事情对吧。\n\n嗯、对，应该是这样没错啦……能不能多往可爱的方向调整一下呢。\n\n对对，难得穿上了泳装，就应该展现出既漂亮又可爱的风格嘛。\n\n那么，未来亲，就拜托你啦！"],
+    "1": ["身高／体重：161cm·53kg\n出处：魏志倭人传\n地域：日本\n属性：中立·夏　　副属性：地　　性别：女性\n「邪马台国初代女王，卑弥呼！」\n\n身高／体重：155cm・43kg\n出处：魏志倭人传\n地域：日本\n属性：中立·夏　　副属性：地　　性别：女性\n「同上的二代女王，壹与！」\n\n——光与暗之力，此刻合一！"],
+    "2": ["那么就先从卑弥呼小姐开始吧！\n\n邪马台国初代女王卑弥呼，实在相当有名的始源之巫女。原本性格开朗，却为了履行女王的职责而深居神殿，日复一日地降下神谕……不过，那都是过去的事了。\n\n如今，她终于从职责的束缚中解放出来，化身为身着泳装，尽情享受夏日的女王系阳光活力少女！\n无论什么事情，都尽管交给活力满满又可爱的卑弥呼小姐吧！\n\n不过，听说她在恋爱方面似乎就没那么有活力了。\n\n「呵呵，阳光灿烂，真舒服～」\n\n接下来，就轮到壹与小姐了！\n邪马台国的第二代女王壹与。她继承了伟大的前代女王之位，始终支撑着国家的发展，但最终，国家还是逐渐走上了灭亡之路……当然，关于这段历史，众说纷纭。\n\n总之，这次她也换上了泳装，以当代的方式尽情享受夏日！一位后辈系又略带几分精明的女孩，就这样来到了你的身边！\n虽然看起来文静乖巧，但该出手的时候，她可绝不会含糊！\n\n事实上，听说她在恋爱方面反而是积极主动，会步步紧逼的类型。\n\n「让我们一起创造许多快乐的回忆吧！」"],
+    "3": ["「我是转学生卑弥呼——！」 「我是壹与——！」\n\n既然难得有此机会，她们便不满足于只穿泳装，还特意准备了制服造型，想要体验一番学生时代的感觉。\n\n一边是充满同学气息的水手服风格，另一边则是带有学妹气质的西装风格。两人一左一右，摆出了毫无破绽的架势。\n\n然而，这不过是为了隐藏身份一时身披的伪装。她们正是为了与世间邪恶战斗，从悠久岁月彼方降临于此的传说组合：\n\n「超古代巫女传说·邪马台GIRLS」！\n\n据说，就是这么一回事。\n虽然听起来像是在开玩笑，但事实上，身着神代女王礼装的她们，战斗力已经强悍到了完全不容小觑的程度。即使是那种动画第一季中盘的BOSS级别的敌人，也能被她们秒杀。与可爱的外表截然相反，简直就是天生的人形兵器。\n\n甚至连Pretender职阶，也是基于上述理由，凭借邪马台国女王的特权，以强行通融的超规处理法才勉强归入其中的。\n\n「这样真的没问题吗？」 「总会有办法的啦！」"],
+    "4": ["○光之力：A\nSunlight Power\n将卑弥呼那压倒性的魔力量直接转化为力量。其战斗风格堪称力之邪马台国女王，尽显王者风范。\n\n○暗之力：B\nDark Moon Power\n壹与精妙绝伦的魔力操控技术，使她能够发挥出堪称技之邪马台国女王的战斗风格。\n\n在夏日天空之下，光与暗合二为一，看起来简直强到无敌。\n\n○邪马台合击技：B\n虽然她们只是看气氛和气势来施展合击技，但由于彼此的相性本就很好，因此能够发挥出超乎本人想象的力量。\n话虽如此，两人仍处于不断成长的阶段。真希望到了临近最终话的时候，她们能够在克服种种困难之后，让阶级继续提升。\n\n「最终话是什么啊？」「是什么呢。」"],
+    "5": ["『超古代巨神·埴轮信』\n阶级：B　种类：对城宝具\n有效范围：1～60　最大捕捉：600个\n\nChoukodai Kyoshin Haniwa Nobbu\n将曾在灾厄之日复苏、令邪马台国陷入无尽恐惧的七尊神体——火、水、地、岚、光、暗、狂——合而为一，并将其召唤出来加以正确使役的绝技。\n无论是卑弥呼一人，还是壹与一人，都很难将其控制；但只要两人力量合一，便能够实现这一点。\n\n可谓“对付危险的家伙，就得派出更危险的家伙啦”这一精神的结晶。\n\n『八十御珠神兽镜』\n阶级：A　种类：对军宝具\n有效范围：1～80　最大捕捉：800个\n\nYasomitama Shinjuukyou\n卑弥呼的另一面镜子与壹与的勾玉合体进化而成的宝具。是初代女王卑弥呼与二代女王壹与所施展的最强合体拳脚攻击。\n\n还具有概念宝具的一面，能够将目标纳入镜面结界之中，借助光与暗之力产生的反作用，令其强制升华。\n\n两人身上所穿的女王礼装，分别由传承于邪马台国与狗奴国的神代织物制成，据说其中蕴含着早已在遥远过去失落的神秘力量什么的。\n\n——此刻，自彼方，降临此方！"],
+    "6": ["在遥远的过去，两人做过一场短暂的梦。\n\n早晨醒来，就去森林里拾捡橡子，到海边采集蛤蜊，与年纪相仿的孩子们欢闹嬉戏。祈愿着平凡而微小的幸福，日复一日地生活下去。\n\n如果能够这样生活，该有多好呢。因为人与人之间的纷争，而无法实现这样的生活，又是多么令人悲伤的事情啊。\n\n两人都没能作为普通的女孩活着。或许，那是一件无比痛苦的事情；或许，也是一件无比寂寞的事情。但为了让大家露出笑容，两人已经在那个时代竭尽全力。\n\n而那段时光终究迎来了终结，但即便如此，两人曾经度过的那些日子，也一定会与如今活着的人们的日常相连，并通向她们所坚信的未来。\n\n没错，两人此刻与你十指交握的手，正是普通的女孩曾梦见过的平凡而微小的幸福。\n\n与你在遥远的未来一同见证的，夏日之梦。"]
+  }
+}, {
+  "collectionNo": 485,
+  "mcLink": "杂贺孙一(Rider)",
+  "releasedAt": 1794394872,
+  "obtains": ["limited"],
+  "mcSprites": ["杂贺孙一(Rider)_model_1.png", "杂贺孙一(Rider)_model_2.png", "杂贺孙一(Rider)_model_3.png"],
+  "mcProfiles": {
+    "0": ["夏日杂贺——现在开始。\n\n第三代杂贺孙一，身着为应对炎夏而准备的局地战斗用装备“泳装型对魔力装束”登场。可、可不可爱什么的先不要管啦。\n\n与以常规实弹火力为主的装备不同，这次她将魔力驱动的光束类武器作为主要装备。据说，这些装备都是高杉重工制造的，不过贷款似乎相当难搞。\n\n「不过，今年的杂贺可不只有这些。」\n\n孙一亲得意地挺起胸膛，指向的方向……\n\n——那片天空中翱翔的黑翼，究竟是！？"],
+    "1": ["身高／体重：150cm·38kg\n出处：史实\n地域：日本\n属性：秩序·夏　　副属性：人　　性别：女性\n「Archer，不对是Rider。要说为何……」"],
+    "2": ["首先，就从蹦蹦风格开始介绍。\n\n可爱的泳装，搭配游泳圈和光束杂贺步枪，构成了相当均衡的武装配置。顺带一提，头上那个看起来像兔耳朵的东西其实是声呐哦。至于毛茸茸的尾巴嘛，那个……是防冲击缓冲垫，就算一屁股坐到地上也能安心的设计。\n\n总而言之，是无论何时都能在海滩上立即开始杂贺作战的均衡型的杂贺海滨风格，\n\n接下来是泳装忍者风格。\n\n装备了海用护目镜、双持光束枪以及防刃夹克，以近身战斗为主的杂贺风格。围巾也很帅气，所以我很喜欢。\n\n腰部以下的装备比较单薄，这毕竟是泳装，也没办法。而且这可是泳装忍者风格，所以一点都不会羞耻。……真的不会。"],
+    "3": ["最后是女仆风格。\n\n身穿女仆装，装备双持突击光束步枪，属于侍奉型杂贺风格。从打扫房间，到以物理手段收拾坏蛋，无论委托人有什么需求，杂贺都能一一满足的杂贺全新营业模式。\n\n顺带一提，穿着这身打扮进行移动贩售时，销售额总会莫名其妙地特别好。\n\n以上，便是能够灵活运用三种风格、驾驶喷气滑板「燕尾（Swallow Tail）」驰骋于夏日海面的杂贺新潮骑手。\n\n然而，她的本领还不止于此。带着更进一步的秘密武器，那个孙一亲将在这个夏天，以火力全开的姿态降临！\n\n「今年的杂贺可大不一样！不，应该说是大不两样！」"],
+    "4": ["○蹦蹦骑行：B\n乘上为了适应水上高速战斗而准备的喷气滑板「燕尾」，能够在波涛之间自由驰骋。\n\n○杂贺海战：B\n即使是在海上，杂贺也不会降低自身的战斗性能。为了应对近岸水域的战斗，采用了以光束武器为主而非实弹火力的装备配置。海上也能杂贺作战。\n\n○F・S・A：C\n即「全金属·杂贺·军械库（Full-Metal Saika Arsenal）」的缩写。指充分运用综合火力支援兵器「八咫乌MG-01」的能力。由于尚未熟练掌握，因此阶级较低。\n\n○对魔力：C\n由兼具驾驶服功能的泳装型对魔力防护服而来的技能。无论是泳装风格、泳装忍者风格，还是女仆风格，都是能够满足委托人各种需求的万能杂贺风格。\n\n「蹦蹦跳跳，咻啪啪啪啪，Made/Maid in Saika！」"],
+    "5": ["『铳神·八咫乌MG-01』\n阶级：C　种类：对军宝具\n有效范围：3～300　最大捕捉：100人\n\nJuushin Yatagarasu MG One\n由高杉重工与达·芬奇亲共同合作开发的综合火力支援兵器。\n除了能够以空战形态独立提供火力支援之外，还可以与操纵者合体，从而发动大范围饱和攻击。新世代杂贺的机动兵器，也是杂贺的黑翼。\n\n据说其性能有口皆碑，但不管怎么说，贷款负担似乎相当不得了。\n\n尽管如此，似乎还是有开发二号机的计划。梦想着与尚未现身的第四代杂贺搭档作战的孙一亲对此满怀期待。\n\n「杂贺的黑翼与白翼，肯定会火。」\n\n——总而言之，明天的杂贺，说不定就是你！"],
+    "6": ["午餐时段，孙一亲在迦勒底的食堂里，漫不经心地看着电视动画。就在这时……\n\n——灵光一闪！\n\n帅气的飞机翱翔而来，和帅气的机器人合体，获得强化，然后取得完美胜利。这、这一定就是新时代的杂贺所需要的东西！\n孙一亲立刻兴奋地跑回自己的房间，在笔记本上写下计划，还兴致勃勃地画起了设计草图。\n\n然而，最终完成的却是与自己的想象截然不同的，看起来像是软萌吉祥物的八咫乌。孙一亲大失所望，觉得这样的东西根本不可能火起来。于是她使出究极预案，委托他人来协助设计。\n\n经过超知名艺术家的设计协力，再加上与一家来路可疑的军火产业公司联手，她的梦想终于得以实现。\n\n「此即杂贺之漆黑羽翼，铳神·八咫乌 MG-01！」\n\n——嗯，或许只是一场夏日之梦吧。"]
+  }
+}, {
+  "collectionNo": 486,
+  "mcLink": "松永久秀",
+  "nicknames": {
+    "CN": ["松永弹正"]
+  },
+  "releasedAt": 1794394872,
+  "obtains": ["eventReward"],
+  "mcSprites": ["松永久秀_model_1.png", "松永久秀_model_1.png", "松永久秀_model_1.png", "松永久秀灵衣11模型.png"],
+  "mcProfiles": {
+    "0": ["日本战国时代屈指可数的枭雄，松永久秀。\n\n凭借卓越的政治手腕与军事谋略，纵横驰骋于乱世，并因将军遇刺案、东大寺大佛殿焚毁案等诸多恶名，将其名号镌刻于历史。然而，这些恶名之中也掺杂了不少后世的创作加工，其真实面貌至今仍未有定论。\n\n热爱茶道，喜好搜集名贵茶具，也是一位颇精于风雅一道的稀世风流茶人。\n\n晚年再度举起反抗织田信长的旗帜，据说最后是与珍藏的名物茶釜「平蜘蛛」一同迎接了自己的结局，至今依然有与此相关的传说流传。"],
+    "1": ["身高／体重：153cm·46kg\n出处：史实\n地域：日本\n属性：混沌·善　　副属性：人　　性别：女性\n「乱世枭雄，炸弹正亲登场！　诶不是，\n　说谁是枭雄呢！」"],
+    "2": ["关于其出身有多种说法，至今尚无定论，不过起初是出仕三好长庆，逐渐崭露头角，凭借卓越的政治手腕与军事谋略，一步步成为大和统治者，可谓战国一代枭雄。\n\n主君长庆死后，三好家内部爆发权力斗争，随后又发生了将军足利义辉遇刺案、东大寺大佛殿焚毁案等一系列事件。在这场动荡之中，松永久秀的名字也伴随着种种恶名，开始传遍天下。\n\n此后虽向织田信长称臣，却两度举兵反叛。 天正五年（1577年），于信贵山城自尽。\n\n同时也是一位醉心茶道的稀世风流茶人。据传，临终之际，他与自己秘藏的名物茶釜「平蜘蛛」一同走向了死亡。\n\n凭借谋略纵横乱世，又以茶道极尽风雅的男人。\n\n「不过嘛，现在就如你所见，是个炸弹辣妹啦！」"],
+    "3": ["不知为何，在成为从者时，他的性别发生了反转，摇身一变成了炸弹辣妹。虽然给人以“到底怎么回事？！”的荒诞感，但本人倒是玩得相当开心。\n\n尽管外表是这副模样，但由于骨子里认真的性格，正经接纳了身为女性的自己，结果连精神性也逐渐女性化了。\n不过，他作为参考范本的对象，偏偏是“宅男友好的辣妹”“昭和时代的偶像”之类，因此反应模式和言行举止多少让人觉得有些年代感了。\n\n曾在某个特异点与迦勒底交战，之后看似消灭退场了，现在却又顺势回归。或许是觉得就这样登场的话冲击力不够，甚至还以泳装姿态百无禁忌地出来了。\n\n「穿上超绝可爱泳装的，炸·DAN·正！」\n\n——你肯定很高兴吧，对吧！"],
+    "4": ["○炸·DAN·正！：B\n战国炸弹辣妹。将说起炸弹正就一定会提到的“和茶釜一起自爆”这个超有名轶事化作技能的产物。各种意义上火力很高。B阶级是炸弹（Bomber）的B。\n\n「呜哦哦哦哦！要死就一起死吧诸位～！」\n\n顺带一提，通称的“弹正”其实是官职名，但因为这个叫法更为人所知，所以她本人也这么自称。\n\n○大恶党：C\n三大恶行什么的不过是家常便饭，对弹正亲而言，下克上就是自爆搞砸才会有，明天的谋反率高达300%（因为一天要谋反三回），凡此种种全盛期的大恶党风范虽然听着已臻传说之境，但也有说法认为她其实没有那么邪恶。\n\n○真瓦津日：C\n展露在某个特异点吸收的谜之神明大人的力量。看似是利用了神代演算能力的复杂魔术，但说到底就是靠骰子决定运气好坏的随机技能。\n\n○古天明平蜘蛛：EX\n弹正亲的宝物。光是拿在手上就能让她兴致高涨的稀世珍品。爱不释手到恨不得要用带子绑在身上寸步不离地携带。虽然不相关，她的武器是名为“不动国行AXE”的万能炸弹正兵器。"],
+    "5": ["『大爆炸·DAN·正！』\n阶级：B　种类：对军宝具\n有效范围：1～10　最大捕捉：100人\n\nBIGBANG·DAN·JOU！\n限定召唤与自身同化的真瓦津日神，为了重现那段过于有名的轶事而发动的自爆对军宝具。B阶级当然是取自炸弹（Bomber）的B。\n\n伴随着被称为灾厄之神，由庞大魔力资源凝聚而成的巨大骰子状神体一同现身。一边碾压敌人，一边产生爆炸，不由分说地将大范围区域炸飞。\n\n可谓是把“爆炸收尾什么的，真是最差劲了——！”贯彻到了极致。\n\n「大爆炸·DAN·正——！！！」\n\n哎呀，那个，以爆炸收尾什么的，毕竟算是我的标志性人设，所以倒也没什么。不过，实际手操起来终究还是挺难搞的，或者说，真的很累人……\n\n嘴上虽然这么抱怨，最终还是会回应大家的期待，弾正亲就是这样。\n\n「啊哈哈哈哈哈！干脆全都不管统统都炸飞吧！」"],
+    "6": ["「既然是我看中的人，那你可得做好觉悟了。」\n\n谋反、背叛、下克上，弾正亲可谓恶名昭彰，但她骨子里却是个相当忠义的人。倒不如说，是对自己看中的人有着异常严苛的要求。\n\n成为从者后的愿望也是：将昔日自己认定能够成为统领天下之人的主君三好长庆之死视为自己的责任，并寻找自己所追求的「绝对的王」。是个对自己严苛、对他人也同样严苛，甚至近乎疯狂的理想主义者。\n\n而正因为对自己要求严苛，所以即便是作为偶像或辣妹时的言行举止，也会全心全意地认真发挥。这也算是性格的副作用吧。\n\n不过嘛，我就是这样一路走到今天的。可说到底，我终究还是对别人抱有太高的期待了啊。\n\n人终究是人，不可能像神明一样活着。而倘若真要实践那样的活法，那也就称不上是人了。连这么理所当然的道理都不明白，始终在漫无目的地彷徨……\n不，或许我其实早就明白了，只是不愿意承认罢了。\n\n就这样，在一路彷徨的最后抵达的地方，我却遇见了一个仿佛随处可见，却又仿佛世间绝无仅有的「人」。\n\n「这算什么……——真是蠢透了。」"]
+  }
+}, {
+  "collectionNo": 487,
+  "mcLink": "炸药利休",
+  "nicknames": {
+    "CN": ["水利休", "水千利休", "水驹姬"]
+  },
+  "releasedAt": 1794819672,
+  "obtains": ["limited"],
+  "mcSprites": ["炸药利休_model_1.png", "炸药利休_model_2.png", "炸药利休_model_3.png", "炸药利休灵衣11模型.png"],
+  "mcProfiles": {
+    "0": ["那么，利休与驹姬便由此以夏日泳装的姿态，来您御前拜会了。\n\n炸药（Dynamite）利休，以及可爱（Cutie）驹。您可能会觉得莫名其妙，完全不知道这一上来是在说些什么，但实际上，我们完全担得起既炸裂（Dynamite）又可爱（Cutie）的名号，这一点绝无虚假，请您放心。\n\n虽然不太明白究竟是怎么回事，但听这气势唯独可以确信的是似乎有什么不得了的事要发生了。\n\n———是的，还请尽情领略这份炸裂（Dynamite）吧。"],
+    "1": ["身高／体重：132cm·132kg(第一灵基·第二灵基)\n出处：史实\n地域：日本\n属性：混沌·夏　　副属性：人　　性别：女性\n「是的，还请称我为炸药利休。」\n\n「也请叫我可爱驹吧！」\n\n身高／体重：190cm·1000kg（第三灵基）\n出处：史实\n地域：日本\n属性：混沌·夏　　副属性：人　　性别：女性\n「Sexy＆Beauty！」"],
+    "2": ["这个夏天，利休换上了泳装。\n\n终于抵挡不住驹姬那“好想要泳装、好想要泳装”的光线，利休最终同意与她一起订制成套的泳装。可真到了准备的时候，身为茶人的讲究便显露了出来，结果反倒比驹姬本人还要更加精益求精，甚至到了这般地步。\n\n也正因如此，最终完成的泳装显得格外高质奢华，堪称不负茶圣之名的杰作。\n\n「看来，我似乎有些过于兴奋了呢。」\n\n然而，你们尚不知晓。利休，不，应该说是炸药利休，其实还有另外两次变身……\n\n倘若你们做好了踏入更进一步领域的觉悟，终有一日，便会知晓“Dynamite”一词的真正含义。\n\n「呵呵呵……不知诸位，可做好觉悟了？」"],
+    "3": ["来自出羽国的可爱驹，登场！\n\n超级惹人怜惜，超级可爱的公主，变身成为泳装姿态。据说，她那可爱到极致的模样已经传遍天下名扬四方云云。\n\n然而，正因为实在太过可爱，反倒让担心不已的亲族们坐立难安，甚至还特意送来了家传宝刀护身。似乎还随附了撬棍之类的更适合用来暴力解决问题的玩意儿。另外还有鲑鱼。\n\n总而言之，虽然周围的人们闹腾得不可开交，但她本人依旧一如既往地我行我素，似乎正悠然自得地享受着这段时光。\n\n没错，因为对她而言，此时此刻，正是字面意义上无可替代的珍贵时光。\n\n「来来，御主大人，和驹一起享受这场假期吧！」"],
+    "4": ["○Sexy＆Beauty：EX\n以压倒性的美，向世间展现崭新而鲜活的价值。面对那过分的性感与美丽，任何与之对峙者，都会不由分说地被彻底折服。\n\n○悠远之黑：A\n那黑暗源自星空的深渊，因而永无尽头，吞噬一切，令万物沉没其中，缓缓浮荡。\n\n○Re/Q：B\n炸药利休所展现的宇宙茶道风格。\n茶碗之中展开的，是能够吞噬一切的黑洞。而一切被吞噬之物，都将在其中获得崭新的价值，重获新生。\n闲寂之雅趣的一种形态。\n\n○领域外生命（Re）：C\n顾名思义，将真正来自领域外的生命纳入自身，经过压缩、染黑，最终与之同化的状态。由于压缩了极其庞大的魔力能量，其灵基的比重也因此变得异常巨大。\n\n「肩膀稍微有些酸痛了呢。」"],
+    "5": ["『浑然一体』\n阶级：Ｃ　种类：对人宝具\n有效范围：1　最大捕捉：1只\n\nKonzen'ittai\n将一切悉数纳入漆黑，令其与己身融为一体的融合宝具。\n\n『于奈落绽放之花』\n阶级：Ｃ　种类：对人宝具\n有效范围：1　最大捕捉：1只\n\nNarakunisakuhana\n将对象拖入深邃的赤红之渊中镇伏，使其化作片片花瓣。\n\n『涅槃寂静·万物一如』\n阶级：A　种类：对人宝具\n有效范围：1　最大捕捉：1只\n\nDynamite Re/Q\n别名Nehanjyakushou Banbutsuichinyo。\n将纳入自身的魔力集中于一点，以超高密度魔力凝聚成拳并轰击而出，炸药利休的究极一击。\n其威力并不仅仅局限于单纯的破坏力，甚至连同对方原有的价值观都能一并摧毁。正可谓直击人心之拳。\n\n「万物皆浑然，合为一体……那么，此即，炸裂（Dynamite）！」"],
+    "6": ["今夜，崭新的美将展露世间。\n\n炸药利休，正是以自身之躯，将字面意义上的Sexy＆Beauty体现得淋漓尽致的美之巨人。\n\n在与某个来自领域外的生命体交战时，她一度被对方吸收。然而，其超乎常理的自我不仅拒绝了同化，还反过来将对方纳入自身，染成漆黑，并使其化为自己身体的一部分，实现了超常规的灵基构成。\n\n其身体内部压缩并构筑着外表看来难以想象……不，或许也并非完全无法想象，总之，是压倒性质的魔力能量。因此，即便从物理层面而言，她的身体也异常沉重。\n\n然而，无论是优雅精致，洗练俐落的举止，还是战斗中展现出的种种行动，都无疑令人感受到身为茶圣的非凡气魄。\n\n「那么，就让我们以炸药之名，建立一座茶席吧。」\n\n虽然已经反复强调过了，但在此还是要特意宣告一句……\n\n———此即Dynamite・Re/Q！"]
+  }
+}]
