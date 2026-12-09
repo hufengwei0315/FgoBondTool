@@ -35,22 +35,13 @@ fileNames = ["item.json",
 
 saveFile(urls,fileNames)
 
-file_name  = 'base/item/'+"item.json"
-object = open(file_name,encoding="utf-8")
-try:
-    all_the_text = object.read()  #结果为str类型
-    base_data = json.loads(all_the_text);
-finally:
-    object.close()
+file_name = 'base/item/' + "item.json"
+with open(file_name, encoding="utf-8") as f:
+    base_data = json.load(f)
 
-user_data_path =  'base/item/'+"item_names.json" 
-user_file_object = open(user_data_path,encoding="utf-8")
-
-try:
-    user_data_text = user_file_object.read()  #结果为str类型
-finally:
-    object.close()
-wiki_data = json.loads(user_data_text)
+user_data_path = 'base/item/' + "item_names.json"
+with open(user_data_path, encoding="utf-8") as f:
+    wiki_data = json.load(f)
 
 bond_item = []
 

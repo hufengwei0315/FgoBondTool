@@ -8,15 +8,7 @@ from openpyxl import Workbook
 from openpyxl.drawing.image import Image
 from io import BytesIO
 
-class SvtData:
-    def __init__(self,id,svtId,mcLink,bondPoint,bondLevel,bondLeft,treasureDeviceLv1):
-        self.id = id
-        self.svtId = svtId
-        self.mcLink = mcLink
-        self.bondPoint = bondPoint
-        self.bondLevel= bondLevel
-        self.bondLeft = bondLeft
-        self.treasureDeviceLv1 = treasureDeviceLv1
+
 class itemData:
     def __init__(self,itemName,itemId,count,url,background):
         self.itemName = itemName
@@ -25,10 +17,10 @@ class itemData:
         self.url = url
         self.background=background
 
-def sortData(list):
+def sortData(items):
     svtList = []
-    for j in range(len(list)):
-        svtList.append(itemData(list[j]["itemName"], list[j]["itemId"], list[j]["count"],list[j]["url"],list[j]["background"]))
+    for j in range(len(items)):
+        svtList.append(itemData(items[j]["itemName"], items[j]["itemId"], items[j]["count"],items[j]["url"],items[j]["background"]))
     svtList.sort(key=lambda x: x.count)
     return svtList;
 def download_image(url):
@@ -110,12 +102,8 @@ def insert_total_excel(list0):
 os.environ["http_proxy"] = "http://127.0.0.1:7991"
 os.environ["https_proxy"] = "http://127.0.0.1:7991"
 file_name  = "bond_servant.json"
-object = open(file_name,encoding="utf-8")
-try:
-    all_the_text = object.read()  #结果为str类型
-    svt_data = json.loads(all_the_text);
-finally:
-    object.close()
+with open(file_name, encoding="utf-8") as f:
+    svt_data = json.load(f)
 
 user_data_path = "result.json" 
 user_file_object = open(user_data_path,encoding="utf-8")
@@ -161,7 +149,7 @@ collection4 = user_dic['cache']['replaced']['userSvtAppendPassiveSkill']
 
 
 for key in range (len(collection)):
-    id = int(collection[key]['id'])
+    user_svt_id = int(collection[key]['id'])
     svt_id = int(collection[key]['svtId'])
     skillLv1 = (int)(collection[key]['skillLv1'])
     skillLv2 = (int)(collection[key]['skillLv2'])
@@ -181,7 +169,7 @@ for key in range (len(collection)):
     for key2 in range (len(collection3)):
         userSvtId = collection3[key2]['userSvtId']
         
-        if((int)(userSvtId) == id):
+        if((int)(userSvtId) == user_svt_id):
             appendPassiveSkillLvs = collection3[key2]['appendPassiveSkillLvs']
             appendPassiveSkillNums = collection3[key2]['appendPassiveSkillNums']
             #print(str(svt_id)+": "+ userSvtId+":"+ str(len(appendPassiveSkillNums)))
@@ -223,9 +211,9 @@ for index in range(len(list0)):
     
     #print(svtId)
     for key2 in range(len (servant_dic)):
-        id = servant_dic[key2]['id']
+        servant_id = servant_dic[key2]['id']
         #input("Press Enter to continue...")
-        if (id == svtId ):
+        if (servant_id == svtId ):
             #input("Press Enter to continue...")
             if list0[index]['appendSkillSeq'] is None:
                 skillMaterials = servant_dic[key2]['skillMaterials']

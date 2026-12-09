@@ -8,9 +8,9 @@ from bond_calc import bond_fields, need_columns, need_values
 
 
 class SvtData:
-    def __init__(self, id, svtId, mcLink, bondPoint, bondLevel, bondLeft,
+    def __init__(self, svt_id, svtId, mcLink, bondPoint, bondLevel, bondLeft,
                  treasureDeviceLv1, need=None):
-        self.id = id
+        self.id = svt_id
         self.svtId = svtId
         self.mcLink = mcLink
         self.bondPoint = bondPoint
@@ -28,14 +28,14 @@ def to_svt(d):
                    d.get("need"))
 
 
-def sortData(list):
-    svtList = [to_svt(d) for d in list]
+def sortData(items):
+    svtList = [to_svt(d) for d in items]
     svtList.sort(key=lambda x: x.bondLeft)
     return svtList
 
 
-def sortDatalv(list):
-    svtList = [to_svt(d) for d in list]
+def sortDatalv(items):
+    svtList = [to_svt(d) for d in items]
     svtList.sort(key=lambda x: x.bondLevel)
     return svtList
 
